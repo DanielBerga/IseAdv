@@ -1,0 +1,109 @@
+{
+  "meshes": [
+    {
+      "name": "isekai:tree-6",
+      "id": "2299aa21-2e16-4c46-ab9e-2b3d2e220c30",
+      "uniqueId": 38043379641878,
+      "type": "Mesh",
+      "position": [
+        300,
+        0,
+        -2200
+      ],
+      "rotationQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scaling": [
+        114.99999999999999,
+        114.99999999999999,
+        114.99999999999999
+      ],
+      "localMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "isEnabled": true,
+      "isVisible": true,
+      "infiniteDistance": false,
+      "pickable": true,
+      "receiveShadows": true,
+      "billboardMode": 0,
+      "visibility": 1,
+      "alwaysSelectAsActiveMesh": false,
+      "checkCollisions": false,
+      "ellipsoid": [
+        0.5,
+        1,
+        0.5
+      ],
+      "ellipsoidOffset": [
+        0,
+        0,
+        0
+      ],
+      "doNotSyncBoundingInfo": false,
+      "isBlocker": false,
+      "sideOrientation": 1,
+      "isUnIndexed": false,
+      "materialId": "default material",
+      "metadata": {
+        "scripts": []
+      },
+      "instances": [],
+      "animations": [],
+      "ranges": [],
+      "layerMask": 268435455,
+      "alphaIndex": 1.7976931348623157e+308,
+      "hasVertexAlpha": false,
+      "overlayAlpha": 1,
+      "overlayColor": [
+        0,
+        0,
+        0
+      ],
+      "applyFog": true
+    }
+  ],
+  "transformNodes": [],
+  "cameras": [],
+  "lights": [],
+  "materials": [],
+  "metadata": {
+    "scripts": []
+  },
+  "basePoseMatrix": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+  ]
+}

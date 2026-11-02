@@ -5,7 +5,7 @@ export interface Vector { x: number; y: number; z: number }
 export interface ObjectTransform { position: Vector; rotationY: number; scale: Vector }
 export interface LocalAsset { id: string; path: string }
 export type VisualObject = { id: string; kind: 'collider'; colliderId: string } |
-  { id: string; kind: 'asset'; assetId: string; transform: ObjectTransform };
+  { id: string; kind: 'asset'; assetId: string; transform: ObjectTransform; colliders?: string[] };
 export interface RegionContent {
   formatVersion: 1 | 2; id: string;
   bounds: { width: number; depth: number };
@@ -81,10 +81,10 @@ export function parseRegionContent(value: unknown, source: string, assetExists?:
   const l = object(p.light, 'presentation.light', ['direction', 'intensity']);
   const light = { direction: vector(l.direction, 'presentation.light.direction'), intensity: number(l.intensity, 'presentation.light.intensity', true) };
   if (Math.hypot(light.direction.x, light.direction.y, light.direction.z) === 0) fail('presentation.light.direction', 'direção não pode ser zero');
-  const colliderIds = new Set(colliders.map(c => c.id)), assetIds = new Set(assets.map(a => a.id)), visibleColliders = new Set<string>();
+  const colliderIds = new Set(colliders.map(c => c.id)), assetIds = new Set(assets.map(a => a.id)), visibleColliders = new Set<string>(), linkedColliders = new Set<string>();
   const objects = list(p.objects, 'presentation.objects').map((v, i): VisualObject => {
     const field = `presentation.objects[${i}]`;
-    const initial = object(v, field, ['id', 'kind', 'colliderId', 'assetId', 'transform']);
+    const initial = object(v, field, ['id', 'kind', 'colliderId', 'assetId', 'transform', 'colliders']);
     const objectId = id(initial.id, `${field}.id`), label = `${field}(${objectId})`;
     if (initial.kind === 'collider') {
       object(v, label, ['id', 'kind', 'colliderId']);
@@ -93,9 +93,16 @@ export function parseRegionContent(value: unknown, source: string, assetExists?:
       return { id: objectId, kind: 'collider', colliderId };
     }
     if (initial.kind !== 'asset') fail(`${label}.kind`, 'tipos suportados: collider, asset');
-    object(v, label, ['id', 'kind', 'assetId', 'transform']);
+    object(v, label, ['id', 'kind', 'assetId', 'transform', 'colliders']);
     const t = object(initial.transform, `${label}.transform`, ['position', 'rotationY', 'scale']);
-    return { id: objectId, kind: 'asset', assetId: reference(initial.assetId, `${label}.assetId`, assetIds), transform: { position: vector(t.position, `${label}.transform.position`), rotationY: number(t.rotationY, `${label}.transform.rotationY`), scale: vector(t.scale, `${label}.transform.scale`, true) } };
+    const bound = initial.colliders === undefined ? undefined : list(initial.colliders, `${label}.colliders`).map((cid, ci) => {
+      const ref = reference(cid, `${label}.colliders[${ci}]`, colliderIds);
+      if (linkedColliders.has(ref)) fail(`${label}.colliders[${ci}]`, `colisor já vinculado a outro objeto: ${ref}`);
+      linkedColliders.add(ref);
+      return ref;
+    });
+    if (bound && !bound.length) fail(`${label}.colliders`, 'lista de colisores vinculados não pode ser vazia');
+    return { id: objectId, kind: 'asset', assetId: reference(initial.assetId, `${label}.assetId`, assetIds), transform: { position: vector(t.position, `${label}.transform.position`), rotationY: number(t.rotationY, `${label}.transform.rotationY`), scale: vector(t.scale, `${label}.transform.scale`, true) }, ...(bound ? { colliders: bound } : {}) };
   });
   for (const colliderId of colliderIds) if (!visibleColliders.has(colliderId)) fail('presentation.objects', `falta representação do colisor ${colliderId}`);
   let prototype: AdventureSource | undefined;
@@ -112,6 +119,11 @@ export function parseRegionContent(value: unknown, source: string, assetExists?:
       if (found?.kind !== 'asset') fail(`prototype.${key}`, 'referência a decoração local esperada');
       if (Math.abs(found.transform.position.x) > bounds.width / 2 - 3 || Math.abs(found.transform.position.z) > bounds.depth / 2 - 3) fail(`prototype.${key}`, 'interação fora da região');
       if (colliders.some(c => Math.abs(found.transform.position.x - c.x) < c.width / 2 + MOVEMENT.radius && Math.abs(found.transform.position.z - c.z) < c.depth / 2 + MOVEMENT.radius)) fail(`prototype.${key}`, 'interação dentro de colisor');
+      if (key === 'hubId') {
+        const rx = found.transform.position.x, rz = found.transform.position.z - 3;
+        if (Math.abs(rx) > bounds.width / 2 - MOVEMENT.radius || Math.abs(rz) > bounds.depth / 2 - MOVEMENT.radius) fail('prototype.hubId', 'ponto de retorno seguro do farol (z - 3) fora dos limites úteis');
+        if (colliders.some(c => Math.abs(rx - c.x) < c.width / 2 + MOVEMENT.radius && Math.abs(rz - c.z) < c.depth / 2 + MOVEMENT.radius)) fail('prototype.hubId', 'ponto de retorno seguro do farol (z - 3) dentro de colisor');
+      }
       return found.id;
     };
     prototype = { hubId: point('hubId'), discoveryId: point('discoveryId'), sentinelId: point('sentinelId'), tuning };

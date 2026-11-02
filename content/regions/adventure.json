@@ -328,7 +328,10 @@
             "y": 1,
             "z": 1
           }
-        }
+        },
+        "colliders": [
+          "house-body-0"
+        ]
       },
       {
         "id": "visual-house-body-0",
@@ -351,7 +354,10 @@
             "y": 1,
             "z": 1
           }
-        }
+        },
+        "colliders": [
+          "house-body-1"
+        ]
       },
       {
         "id": "visual-house-body-1",
@@ -374,7 +380,10 @@
             "y": 1,
             "z": 1
           }
-        }
+        },
+        "colliders": [
+          "house-body-2"
+        ]
       },
       {
         "id": "visual-house-body-2",
@@ -397,7 +406,10 @@
             "y": 1,
             "z": 1
           }
-        }
+        },
+        "colliders": [
+          "house-body-3"
+        ]
       },
       {
         "id": "visual-house-body-3",
@@ -1068,7 +1080,11 @@
             "y": 0.9,
             "z": 0.9
           }
-        }
+        },
+        "colliders": [
+          "arch-left",
+          "arch-right"
+        ]
       },
       {
         "id": "visual-arch-left",

@@ -1,0 +1,109 @@
+{
+  "meshes": [
+    {
+      "name": "isekai:walk-plaza-4",
+      "id": "33f32173-ef89-4d0d-a46f-9efd1b2963f8",
+      "uniqueId": 57119331315593,
+      "type": "Mesh",
+      "position": [
+        -1800,
+        0,
+        -2200
+      ],
+      "rotationQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scaling": [
+        100,
+        100,
+        100
+      ],
+      "localMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "isEnabled": true,
+      "isVisible": true,
+      "infiniteDistance": false,
+      "pickable": true,
+      "receiveShadows": true,
+      "billboardMode": 0,
+      "visibility": 1,
+      "alwaysSelectAsActiveMesh": false,
+      "checkCollisions": false,
+      "ellipsoid": [
+        0.5,
+        1,
+        0.5
+      ],
+      "ellipsoidOffset": [
+        0,
+        0,
+        0
+      ],
+      "doNotSyncBoundingInfo": false,
+      "isBlocker": false,
+      "sideOrientation": 1,
+      "isUnIndexed": false,
+      "materialId": "default material",
+      "metadata": {
+        "scripts": []
+      },
+      "instances": [],
+      "animations": [],
+      "ranges": [],
+      "layerMask": 268435455,
+      "alphaIndex": 1.7976931348623157e+308,
+      "hasVertexAlpha": false,
+      "overlayAlpha": 1,
+      "overlayColor": [
+        0,
+        0,
+        0
+      ],
+      "applyFog": true
+    }
+  ],
+  "transformNodes": [],
+  "cameras": [],
+  "lights": [],
+  "materials": [],
+  "metadata": {
+    "scripts": []
+  },
+  "basePoseMatrix": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+  ]
+}

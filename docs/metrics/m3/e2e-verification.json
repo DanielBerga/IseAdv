@@ -1,0 +1,190 @@
+{
+  "executedAt": "2026-11-02T18:29:00.870Z",
+  "initialAdventureHash": "b66d83caf75e5868c704170bbc2871826f907807a954d79822900bb2a00356cb",
+  "appliedAdventureHash": "8f07c010769832c5354056740dc6517607a4a14fbb925b87b8a2dc56812711e1",
+  "restoredAdventureHash": "b66d83caf75e5868c704170bbc2871826f907807a954d79822900bb2a00356cb",
+  "technicalHashPreserved": "10f0cd0e74b042a3d4e69014f9c09a166d25e7917b5320b9b905b8ef3fb8ec87",
+  "initialRulesHash": "a9145cb84f5fd60c7975c0bf1086728bb376bfe8086b774721887745206d0059",
+  "appliedRulesHash": "da079017001114828b01969672735faecf8b065dcfd17010a4634d94a0d398d3",
+  "restoredRulesHash": "a9145cb84f5fd60c7975c0bf1086728bb376bfe8086b774721887745206d0059",
+  "editorReady": {
+    "visibleIsekaiCount": 51,
+    "hasHub": true,
+    "hasDiscovery": true,
+    "hasSentinel": true,
+    "hasTrailArch": true,
+    "hasHouse0": true
+  },
+  "editorEdited": {
+    "before": {
+      "isekai:flag-0": [
+        -1500,
+        0,
+        -1800
+      ],
+      "isekai:house-0": [
+        -2900,
+        0,
+        -2400
+      ],
+      "isekai:trail-arch": [
+        -500,
+        0,
+        200
+      ],
+      "isekai:discovery": [
+        1900,
+        0,
+        2800
+      ],
+      "isekai:sentinel": [
+        -400,
+        0,
+        2700
+      ],
+      "isekai:hub": [
+        -1800,
+        0,
+        -2600
+      ]
+    },
+    "after": {
+      "isekai:flag-0": [
+        -1350,
+        0,
+        -1650
+      ],
+      "isekai:house-0": [
+        -2700,
+        0,
+        -2200
+      ],
+      "isekai:trail-arch": [
+        -200,
+        0,
+        500
+      ],
+      "isekai:discovery": [
+        2400,
+        0,
+        3200
+      ],
+      "isekai:sentinel": [
+        -800,
+        0,
+        3000
+      ],
+      "isekai:hub": [
+        -1400,
+        0,
+        -2200
+      ]
+    }
+  },
+  "reopenedPositions": {
+    "flag0": [
+      -1350,
+      0,
+      -1650
+    ],
+    "house0": [
+      -2700,
+      0,
+      -2200
+    ],
+    "trailArch": [
+      -200,
+      0,
+      500
+    ],
+    "discovery": [
+      2400,
+      0,
+      3200
+    ],
+    "sentinel": [
+      -800,
+      0,
+      3000
+    ],
+    "hub": [
+      -1400,
+      0,
+      -2200
+    ]
+  },
+  "sessionCheck": {
+    "roomId": "58MFRGdGA",
+    "sessionA": "BDyC4o5-n",
+    "count": "2",
+    "status": "Conectado · visitante temporário",
+    "graphics": "WebGL 2 · resolução interna até 1280×720",
+    "contentStatus": "51 objetos GLB/glTF de teste carregados.",
+    "sessionB": "womRQlPyA"
+  },
+  "collisionAtMovedHouse0": {
+    "before": "Servidor: x -27.21 · z -25.29",
+    "after": "Servidor: x -27.21 · z -24.79"
+  },
+  "walkthroughMovedArchway": "Servidor: x -1.74 · z 5.26",
+  "oldDiscoveryRejected": {
+    "x": 19.12,
+    "z": 28.37,
+    "posText": "Servidor: x 19.12 · z 28.37",
+    "objective": "Siga a trilha de pedra até o relicário turquesa e descubra o Eco.",
+    "interaction": "Relicário: 6 m · nordeste",
+    "abilityStatus": "Vida 100/100 · Espaço: dash pronto · F: poder desconhecido",
+    "notice": "Aproxime-se do ponto indicado para interagir."
+  },
+  "newDiscoveryUnlocked": {
+    "x": 24.51,
+    "z": 32.25,
+    "posText": "Servidor: x 24.51 · z 32.25",
+    "objective": "Eco descoberto! Procure a sentinela à esquerda do relicário. Mire com a câmera e use F.",
+    "interaction": "F · Pulso na direção da câmera | Espaço · escapar da marca laranja",
+    "abilityStatus": "Vida 100/100 · Espaço: dash pronto · F: Eco pronto · Sentinela 180/180",
+    "notice": "Pulso do Eco descoberto! Use F mirando a sentinela. Espaço: dash para sair do círculo."
+  },
+  "chatCheck": {
+    "text": "M3A: <b>oi-m3</b>",
+    "boldTags": 0
+  },
+  "afterSentinelDefeat": {
+    "x": -7.84,
+    "z": 22.57,
+    "posText": "Servidor: x -7.84 · z 22.57",
+    "objective": "Sentinela superada. Volte ao farol do átrio e pressione E.",
+    "interaction": "Farol do átrio: sudoeste (estandarte azul)",
+    "abilityStatus": "Vida 100/100 · Espaço: dash pronto · F: 2.6s",
+    "notice": "Sentinela superada! Volte ao farol do átrio e pressione E."
+  },
+  "oldHubRejected": {
+    "x": -18.27,
+    "z": -26.38,
+    "posText": "Servidor: x -18.27 · z -26.38",
+    "objective": "Sentinela superada. Volte ao farol do átrio e pressione E.",
+    "interaction": "Farol do átrio: sudoeste (estandarte azul)",
+    "abilityStatus": "Vida 100/100 · Espaço: dash pronto · F: Eco pronto",
+    "notice": "Aproxime-se do ponto indicado para interagir."
+  },
+  "newHubCompleted": {
+    "x": -14.02,
+    "z": -22.14,
+    "posText": "Servidor: x -14.02 · z -22.14",
+    "objective": "Expedição concluída! O Eco permanece com você até encerrar esta sessão.",
+    "interaction": "Farol do átrio: sudoeste (estandarte azul)",
+    "abilityStatus": "Vida 100/100 · Espaço: dash pronto · F: Eco pronto",
+    "notice": "Expedição concluída! Você descobriu o Eco, superou a sentinela e voltou ao átrio."
+  },
+  "independentSessionB": {
+    "x": -20.1,
+    "z": -29,
+    "posText": "Servidor: x -20.10 · z -29.00",
+    "objective": "Siga a trilha de pedra até o relicário turquesa e descubra o Eco.",
+    "interaction": "Relicário: 75 m · nordeste",
+    "abilityStatus": "Vida 100/100 · Espaço: dash pronto · F: poder desconhecido",
+    "notice": "A luz turquesa espera no fim da trilha. Sem progresso permanente."
+  },
+  "consoleErrorsA": 0,
+  "consoleErrorsB": 0
+}

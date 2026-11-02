@@ -1,3 +1,19 @@
+# STATUS · M3 — Autoria visual da aventura (Jardim do Eco no Editor e Painel) · 02/11/2026
+
+**M3.0–M3.4 implementados, verificados fim a fim e entregues.** O **Jardim do Eco** (`content/regions/adventure.json`) agora é editável visualmente no **Babylon.js Editor 5.5.3** (`pilots/editor-m13/project/assets/adventure.scene`) e operado diretamente pela janela nativa **`ISEKAI-Painel.exe`** (`Abrir Painel.cmd`), mantendo o JSON como fonte única e preservando integralmente a região técnica (`technical.scene`, SHA-256 `10f0cd0e74b042a3d4e69014f9c09a166d25e7917b5320b9b905b8ef3fb8ec87`).
+
+- **Guias e relatórios de M3:** [Roteiro prático de 5 min](EDITAR_AVENTURA.md) · [Relatório consolidado M3](M3_REPORT.md) · [Revisão humana e pendências M3](M3_REVISAO.md) · [Referência geral e CLI](WORLD_EDIT.md) · [Arquitetura interna](WORLD_EDIT_INTERNALS.md) · [Auditoria de adoção](ADOPTION_REPORT.md).
+- **O que foi entregue em M3:**
+  - Seletor explícito de região (`adventure` | `technical`) no painel Windows e na CLI (`--region adventure|technical`), com estado/transações/arquivos da aventura isolados em `pilots/world-edit/regions/adventure/`.
+  - Cena derivada `adventure.scene` com os 9 GLBs reais noturnos (`house`, `arch`, `tree`, `rock`, `relic`, `beacon`, `sentinel`, `banner`, `paving`), **51 raízes `isekai:<id>`** e **11 guias auxiliares `guia:*`** (`doNotExport: true`). `Save CTRL+S` sem edições no Editor 5.5.3 é idempotente (`noOp: true`).
+  - Vínculo explícito `"colliders"` em obstáculos (`house-0..3` → `house-body-0..3`, `trail-arch` → `["arch-left", "arch-right"]`): mover o obstáculo em `X/Z` leva seus colisores mantendo o vão central aberto da arcada; rotações/escalas incompatíveis com AABB são recusadas com erro claro.
+  - Mover `isekai:discovery`, `isekai:sentinel` ou `isekai:hub` atualiza simultaneamente o visual e as coordenadas autoritativas do servidor, validando o ponto seguro de retorno `(hub.x, hub.z - 3)` contra limites e colisores.
+  - Painel `ISEKAI-Painel.exe` atualizado e testado com cliques reais Win32: selecionar região, **Abrir no Editor**, **Conferir alterações**, **Aplicar alterações**, **Reverter última aplicação** (com ressincronização automática da `.scene` quando o Editor está fechado), **Iniciar jogo**, **Abrir jogo**, **Reiniciar jogo** e **Parar jogo**.
+- **Verificações executadas:** `content:build` (`0`), `typecheck` (`0`), `build` (`0`), **`49/49` testes automatizados** (`0` falhas), `test-operator.mjs` (`0`) e ciclo prático completo fim a fim (`docs/metrics/m3/e2e-verification.json`, capturas em `artifacts/m3/`) com 2 sessões WebGL 2 no Microsoft Edge validando colisão movida, passagem pelo vão da arcada movida, rejeição pelo servidor nas posições antigas de relicário/farol, conclusão completa nas posições novas, retorno seguro no farol movido, progresso independente e reversão exata por hash.
+- **Pendências humanas:** experimentar o roteiro de 5 min em [EDITAR_AVENTURA.md](EDITAR_AVENTURA.md) no seu desktop e o teste físico de perda de foco no Windows (`segurar W → Alt+Tab real → soltar fora → voltar`), detalhados em [M3_REVISAO.md](M3_REVISAO.md).
+
+---
+
 # STATUS · Missão noturna — versão local entregue · 30/10/2026
 
 CONTINUAR encerrou a pausa. N0–N4 integrados; N5 executado com limites explícitos de GUI nativa/foco físico/vídeo/restauração limpa e avaliação humana. Tipos/build passaram; **45/45 testes**, TCP150ms, operação/encerramento, dois visitantes reais e ciclos completos B e A em execuções distintas. Fonte técnica SHA10f0cd0e74b042a3d4e69014f9c09a166d25e7917b5320b9b905b8ef3fb8ec87 preservada.

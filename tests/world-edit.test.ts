@@ -6,7 +6,8 @@ import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
 import { execFileSync } from 'node:child_process';
-import { parseRegionContent, regionRules, movePosition, MOVEMENT } from '@isekai/shared';
+import { parseRegionContent, regionRules, movePosition, MOVEMENT, Visitor } from '@isekai/shared';
+import { AdventureSession } from '../apps/server/src/AdventureSession.ts';
 import { authorObject, generateWorld, worldPatch, type Templates } from '../scripts/world-edit.ts';
 import { readEditorSnapshot, sha256, type EditorSnapshot } from '../scripts/editor-pilot.ts';
 import { WorldWorkspace, treeHash } from '../scripts/world-workspace.ts';
@@ -187,4 +188,161 @@ test('M2 salvar só a vista do Editor: no-op aceita a vista e libera composiçã
     assert.equal(w.status().boxes, 3);
   } finally { t.cleanup(); }
 });
+
+const adventureSource = readFileSync(join(root, 'content/regions/adventure.json'), 'utf8');
+function tempDualWorkspace() {
+  const base = tempWorkspace();
+  cpSync(join(root, 'apps/client/public/assets/night'), join(base.dir, 'apps/client/public/assets/night'), { recursive: true });
+  writeFileSync(join(base.dir, 'content/regions/adventure.json'), adventureSource);
+  const technical = base.workspace;
+  const adventure = new WorldWorkspace(base.dir, () => {}, 'adventure');
+  return { ...base, technical, adventure };
+}
+
+test('M3 aventura round-trip e isolamento de regiões: gera adventure.scene com 9 GLBs reais, guias e preserva technical.scene intacta', async () => {
+  const t = tempDualWorkspace();
+  try {
+    const techRes = await t.technical.edit();
+    const advRes = await t.adventure.edit();
+    assert.equal(techRes.scene, 'technical.scene');
+    assert.equal(advRes.scene, 'adventure.scene');
+    assert.equal(advRes.objects, 51);
+    assert(existsSync(t.technical.scene));
+    assert(existsSync(t.adventure.scene));
+    const advSnap = readEditorSnapshot(t.adventure.scene);
+    assert.equal(advSnap.entries.length, 185);
+    assert(advSnap.entries.some(e => e.node.name === 'isekai:hub'));
+    assert(advSnap.entries.some(e => e.node.name === 'isekai:discovery'));
+    assert(advSnap.entries.some(e => e.node.name === 'isekai:sentinel'));
+    assert(advSnap.entries.some(e => e.node.name === 'isekai:trail-arch'));
+    assert(advSnap.entries.some(e => e.node.name === 'guia:colisor:arch-left (segue trail-arch - nao exportar)'));
+    assert(advSnap.entries.some(e => e.node.name === 'guia:colisor:arch-right (segue trail-arch - nao exportar)'));
+    assert(advSnap.entries.some(e => e.node.name === 'guia:retorno-seguro:hub (z-3m - nao exportar)'));
+    const prev = await t.adventure.preview();
+    assert.equal(prev.noOp, true);
+    assert.equal(readFileSync(t.adventure.source, 'utf8'), adventureSource);
+    assert.equal(readFileSync(t.technical.source, 'utf8'), source);
+  } finally { t.cleanup(); }
+});
+
+test('M3 obstáculos com colisores vinculados e decorações: casa (1 colisor) e arcada (2 colunas mantendo vão central livre)', async () => {
+  const t = tempDualWorkspace(), w = t.adventure;
+  try {
+    await w.edit();
+    editFile(w, 'isekai:flag-0', node => {
+      node.position = [-1400, 0, -1750];
+      node.rotationQuaternion = [0, Math.sin(0.25), 0, Math.cos(0.25)];
+      node.scaling = [75, 75, 75];
+    });
+    editFile(w, 'isekai:house-0', node => { node.position = [-2600, 0, -2100]; });
+    editFile(w, 'isekai:trail-arch', node => { node.position = [-200, 0, 600]; });
+    const prev = await w.preview();
+    assert.equal(prev.noOp, false);
+    await w.apply();
+    const updated = parseRegionContent(JSON.parse(readFileSync(w.source, 'utf8')), 'adventure', w.assetExists);
+    const flag0 = updated.presentation.objects.find(o => o.id === 'flag-0');
+    assert(flag0?.kind === 'asset');
+    assert.deepEqual(flag0.transform.position, { x: -14, y: 0, z: -17.5 });
+    assert.deepEqual(flag0.transform.scale, { x: 0.75, y: 0.75, z: 0.75 });
+    const house0 = updated.presentation.objects.find(o => o.id === 'house-0');
+    const houseCol0 = updated.colliders.find(c => c.id === 'house-body-0')!;
+    assert(house0?.kind === 'asset');
+    assert.deepEqual(house0.transform.position, { x: -26, y: 0, z: -21 });
+    assert.equal(houseCol0.x, -26);
+    assert.equal(houseCol0.z, -21);
+    const archLeft = updated.colliders.find(c => c.id === 'arch-left')!;
+    const archRight = updated.colliders.find(c => c.id === 'arch-right')!;
+    assert.equal(archLeft.x, -6.5);
+    assert.equal(archLeft.z, 6);
+    assert.equal(archRight.x, 2.5);
+    assert.equal(archRight.z, 6);
+    const rules = regionRules(updated);
+    // Vão central em x = -2 permanece livre para passagem
+    let walkCenter = { x: -2, z: 4 };
+    for (let i = 0; i < 40; i++) walkCenter = movePosition(walkCenter, { x: 0, z: 1 }, 0.05, rules);
+    assert(walkCenter.z > 7.5, 'passagem central da arcada permanece livre');
+    // Coluna esquerda em x = -6.5 bloqueia avanço
+    let walkCol = { x: -6.5, z: 4 };
+    for (let i = 0; i < 40; i++) walkCol = movePosition(walkCol, { x: 0, z: 1 }, 0.05, rules);
+    assert(walkCol.z <= 6 - archLeft.depth / 2 - MOVEMENT.radius + 1e-6, 'coluna esquerda bloqueia avanço na nova posição');
+  } finally { t.cleanup(); }
+});
+
+test('M3 entidades interativas da aventura: mover discovery, sentinel e hub atualiza regras do servidor e ponto de retorno seguro', async () => {
+  const t = tempDualWorkspace(), w = t.adventure;
+  try {
+    await w.edit();
+    editFile(w, 'isekai:discovery', node => { node.position = [2200, 0, 3000]; });
+    editFile(w, 'isekai:sentinel', node => { node.position = [-800, 0, 2900]; });
+    editFile(w, 'isekai:hub', node => { node.position = [-1500, 0, -2200]; });
+    const prev = await w.preview();
+    assert(prev.changes.some(c => c.includes('interação discovery')));
+    assert(prev.changes.some(c => c.includes('interação sentinel')));
+    assert(prev.changes.some(c => c.includes('interação hub') && c.includes('retornoSeguro')));
+    await w.apply();
+    const updated = parseRegionContent(JSON.parse(readFileSync(w.source, 'utf8')), 'adventure', w.assetExists);
+    const rules = regionRules(updated), adv = rules.adventure!;
+    assert.deepEqual(adv.discovery, { id: 'discovery', x: 22, z: 30 });
+    assert.deepEqual(adv.sentinel, { id: 'sentinel', x: -8, z: 29 });
+    assert.deepEqual(adv.hub, { id: 'hub', x: -15, z: -22 });
+
+    const v = new Visitor({ nickname: 'M3', slot: 0, x: 19, z: 28, hp: adv.tuning.maxHP, enemyHP: adv.tuning.enemyHP, connected: true });
+    const session = new AdventureSession(v, rules);
+    // Posição antiga (19, 28) está a 3.6m da nova (22, 30) -> servidor rejeita
+    assert.match(session.action({ seq: 0, kind: 'interact', objectId: 'discovery', x: 0, z: 1 }, 1000), /Aproxime/);
+    assert.equal(v.quest, 0);
+    // Nova posição (22, 30) desbloqueia o poder
+    v.x = 22; v.z = 30;
+    session.action({ seq: 1, kind: 'interact', objectId: 'discovery', x: 0, z: 1 }, 2000);
+    assert.equal(v.quest, 1);
+    // Retorno seguro ao ser derrotado pela sentinela leva a (hub.x, hub.z - 3) = (-15, -25)
+    let time = 5000;
+    for (let i = 0; i < 3; i++) {
+      v.x = adv.sentinel.x; v.z = adv.sentinel.z - 4;
+      session.tick(time);
+      const impact = v.telegraphAt;
+      session.tick(impact);
+      time = impact + adv.tuning.attackIntervalMs + 1;
+    }
+    assert.equal(v.returns, 1);
+    assert.equal(v.x, -15);
+    assert.equal(v.z, -25);
+  } finally { t.cleanup(); }
+});
+
+test('M3 rejeição de edições inválidas na aventura e reversão isolada por região', async () => {
+  const t = tempDualWorkspace(), wAdv = t.adventure, wTech = t.technical;
+  try {
+    await wTech.edit();
+    await wAdv.edit();
+    const baseSnap = readEditorSnapshot(wAdv.scene);
+    const active = JSON.parse(readFileSync(join(wAdv.state, 'active.json'), 'utf8')).baseline;
+    const invalidCases: [RegExp, (s: EditorSnapshot) => void][] = [
+      [/house-0.*rotação/, s => { n(s, 'isekai:house-0').rotationQuaternion = [0, Math.sin(0.3), 0, Math.cos(0.3)]; }],
+      [/trail-arch.*escala/, s => { n(s, 'isekai:trail-arch').scaling = [100, 90, 90]; }],
+      [/house-0.*Position Y/, s => { n(s, 'isekai:house-0').position = [-2900, 50, -2400]; }],
+      [/discovery.*Position Y/, s => { n(s, 'isekai:discovery').position = [1900, 40, 2800]; }],
+      [/discoveryId.*fora da região/, s => { n(s, 'isekai:discovery').position = [4200, 0, 2800]; }],
+      [/discoveryId.*dentro de colisor/, s => { n(s, 'isekai:discovery').position = [-2900, 0, -2400]; }],
+      [/retorno seguro do farol.*dentro de colisor/, s => { n(s, 'isekai:hub').position = [0, 0, -3200]; }],
+      [/guia:colisor:arch-left.*fora do recorte/, s => { n(s, 'guia:colisor:arch-left (segue trail-arch - nao exportar)').position = [0, 0, 0]; }],
+    ];
+    for (const [pattern, mutate] of invalidCases) {
+      const candidate = structuredClone(baseSnap);
+      mutate(candidate);
+      assert.throws(() => worldPatch(active, candidate, wAdv.assetExists), pattern);
+    }
+    // Aplica uma mudança válida em adventure e verifica reversão isolada de technical
+    editFile(wTech, 'isekai:marker-b', node => { node.position = [210, 0, -350]; });
+    const techApplied = await wTech.apply();
+    editFile(wAdv, 'isekai:tree-0', node => { node.position = [-3000, 0, -200]; });
+    const advApplied = await wAdv.apply();
+    assert(techApplied.transaction && advApplied.transaction);
+    await assert.rejects(wTech.undo(advApplied.transaction), /não pertence à região technical/);
+    await wAdv.undo();
+    assert.equal(readFileSync(wAdv.source, 'utf8'), adventureSource);
+    assert.equal(JSON.parse(readFileSync(wTech.source, 'utf8')).presentation.objects[3].transform.position.x, 2.1);
+  } finally { t.cleanup(); }
+});
+
 

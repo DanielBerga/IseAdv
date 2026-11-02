@@ -1,50 +1,81 @@
-# Editar a área técnica
+# Editar regiões no Babylon.js Editor (Jardim do Eco e Área Técnica)
 
-29/10/2026 · M2. O Babylon.js Editor é a ferramenta de autoria visual aprovada. O JSON continua sendo a fonte única do jogo.
+02/11/2026 · M2 + M3. O Babylon.js Editor (`5.5.3`) é a ferramenta de autoria visual aprovada e o JSON em `content/regions/*.json` continua sendo a fonte única do jogo.
 
-No PowerShell, na pasta do projeto:
+- **Para editar o Jardim do Eco (`adventure.scene`) pelo painel Windows sem usar PowerShell:** veja o roteiro passo a passo de 5 minutos em **[EDITAR_AVENTURA.md](EDITAR_AVENTURA.md)**.
+- **Para editar a Área Técnica (`technical.scene`) ou usar a linha de comando (`world:*`):** siga as instruções abaixo.
+
+---
+
+## 1. Fluxo Visual pelo Painel (`ISEKAI-Painel.exe` / `Abrir Painel.cmd`)
+
+Dê duplo clique em **`Abrir Painel.cmd`** (ou execute `artifacts\operator\ISEKAI-Painel.exe`):
+
+1. Escolha a região ativa nos dois primeiros botões:
+   - **Região: Jardim do Eco** (`content/regions/adventure.json` ↔ `pilots/editor-m13/project/assets/adventure.scene`)
+   - **Região: Área técnica** (`content/regions/technical.json` ↔ `pilots/editor-m13/project/assets/technical.scene`)
+2. Com todas as janelas do `BabylonJS Editor` fechadas, clique em **Abrir no Editor**.
+3. No painel **Graph** do Editor, selecione sempre a raiz **`isekai:<id>`** (nunca os filhos `modelo:*`, `forma:*` ou `guia:*`), ajuste a transformação permitida e salve com **`Ctrl+S`**.
+4. No painel, clique em **Conferir alterações** (dry-run), depois em **Aplicar alterações** e em **Reiniciar jogo** (ou **Iniciar jogo**) + **Abrir jogo**.
+5. Para desfazer a última aplicação da região selecionada, clique em **Reverter última aplicação**. Se o Editor estiver fechado, a cena `.scene` também é sincronizada automaticamente com o JSON restaurado.
+
+---
+
+## 2. Comandos Equivalentes no PowerShell (`--region technical|adventure`)
+
+No PowerShell, na pasta do projeto (`C:\Users\vaniv\DAN\IseAdv`):
 
 ```powershell
-Set-Location C:\Users\vaniv\DAN\IseAdv
+# Região técnica (padrão dos scripts CLI para compatibilidade com M2):
 npm.cmd run world:edit
-```
-
-Antes de abrir por esse comando, **salve e feche todas as janelas do BabylonJS Editor, inclusive Dashboard**. O comando prepara a cena a partir do JSON atual ou reabre a cena salva, preservando edições pendentes. Não instala templates nem dependências. A cena correta é `technical.scene`; o exemplo antigo permanece preservado.
-
-Em uma cópia nova, com Node 24/npm instalados, execute `npm.cmd ci` uma vez na raiz. Os comandos de autoria não exigem build prévio dos contratos. A instalação oficial do Editor e o projeto separado existentes são reutilizados; se copiar o repositório para outra máquina, ajuste o caminho do Editor indicado abaixo.
-
-No Graph, selecione o **pai `isekai:ID`**. Mova/escale caixas e decorações; só as decorações aceitam giro no eixo Y. Os filhos `forma:` e `modelo:` conservam geometria/conversão e não devem ser editados. O piso é uma referência. As caixas têm pivô na base: Scale Y muda sua altura mantendo o chão; Position Y deve ficar 0. As unidades do projeto são mantidas; o comando converte automaticamente para o jogo. Não copiar valores entre Editor e JSON.
-
-Salve com Ctrl+S, espere o salvamento terminar e execute:
-
-```powershell
-npm.cmd run world:apply
-```
-
-Essa operação mostra o diff, valida a proposta inteira, protege conflitos, aplica e gera os dados. Não exige sessão, hash manual, typecheck ou build a cada ajuste. **No terminal onde o dev está rodando, Ctrl+C e `npm.cmd run dev`; recarregue as duas páginas.** O servidor lê o mapa ao iniciar. A ferramenta não encerra nem reinicia processos preexistentes. Para versão compilada, use `npm.cmd run build` e reinicie os terminais de servidor/preview. Isso ainda não é edição multiplayer ao vivo.
-
-Para outro ciclo: editar → Ctrl+S → `world:apply`. Pode manter o Editor aberto durante a aplicação; só a preparação/reabertura/regeneração exige fechá-lo. Para conferir uma reabertura: feche-o normalmente e repita `world:edit`. Se nada mudou, `world:apply` informa no-op e não reescreve a fonte.
-
-Inspeção e reversão opcionais:
-
-```powershell
 npm.cmd run world:preview
+npm.cmd run world:apply
 npm.cmd run world:status
 npm.cmd run world:undo -- --dry-run
 npm.cmd run world:undo
+
+# Jardim do Eco (região adventure explícita):
+npm.cmd run world:edit -- --region adventure
+npm.cmd run world:preview -- --region adventure
+npm.cmd run world:apply -- --region adventure
+npm.cmd run world:status -- --region adventure
+npm.cmd run world:undo -- --region adventure --dry-run
+npm.cmd run world:undo -- --region adventure
 ```
 
-`world:undo` seleciona a última transação aplicada; também aceita seu ID impresso. Recusa a reversão se houver mudança posterior no JSON. A cena é preservada. Depois de reverter, feche o Editor e execute `world:edit -- --from-source` para regenerar explicitamente. Cada transação conserva seu diff e cópia da cena quando aplicável.
+Antes de executar `world:edit`, **salve e feche todas as janelas do BabylonJS Editor, inclusive Dashboard**. O comando prepara a cena correspondente (`technical.scene` ou `adventure.scene`) a partir do JSON atual ou reabre a cena salva preservando edições pendentes. As cenas `example.scene`, `technical.scene` e `adventure.scene` coexistem no projeto isolado sem sobrescrever umas às outras.
 
-Se **JSON e cena mudaram desde a última aplicação**, a preparação recusa escolher um lado. Preserve/compare o trabalho e resolva a fonte, ou escolha explicitamente regenerar do JSON:
+---
+
+## 3. Regras de Edição por Tipo de Objeto (`isekai:<id>`)
+
+No Graph, selecione sempre o **pai `isekai:ID`**. As unidades do Editor (`100 unidades = 1 metro`) são convertidas automaticamente pelo adaptador:
+
+- **Decorações GLB sem colisor vinculado** (`marker-*` na área técnica; `tree-*`, `rock-*`, `flag-*`, `banner-*`, `monument-*`, `path-*`, `walk-plaza-*` na aventura):
+  - Aceitam translação `X/Y/Z`, rotação em `Y` (yaw) e escala positiva `X/Y/Z`.
+- **Caixas AABB da área técnica** (`isekai:block-west`, `isekai:block-east`, `isekai:box-*`):
+  - Têm pivô na base (`Position Y = 0`); `Scale X/Y/Z` define largura, altura e profundidade em metros; não aceitam rotação.
+- **Obstáculos GLB com colisor(es) AABB vinculado(s) na aventura** (`isekai:house-0..3` → `house-body-0..3`; `isekai:trail-arch` → `arch-left` e `arch-right`):
+  - Mover a raiz `isekai:<id>` em `X/Z` move automaticamente todos os seus colisores vinculados mantendo o deslocamento local de cada um (incluindo o vão central aberto da arcada `isekai:trail-arch`).
+  - Como os colisores do servidor são AABB alinhados aos eixos no chão, esses obstáculos exigem `Position Y = 0` e mantêm sua rotação e escala originais; rotações ou reescalas são recusadas na validação com mensagem clara.
+- **Entidades lógicas interativas do Jardim do Eco** (`isekai:discovery`, `isekai:sentinel`, `isekai:hub`):
+  - Mover a raiz `isekai:<id>` atualiza simultaneamente o modelo visual e a posição lógica autoritativa no bloco `adventure` do JSON (incluindo o ponto seguro de retorno do farol em `(hub.x, hub.z - 3)`, validado contra os limites úteis e colisores).
+- **Filhos técnicos (`forma:*`, `modelo:*`) e guias visuais (`guia:colisor:*`, `guia:interacao:*`, `guia:alcance:sentinel`, `guia:retorno-seguro:hub`):**
+  - Servem apenas para preservar a malha/conversão glTF e mostrar volumes de colisão/interação no Editor (`doNotExport: true`, sem virar geometria do jogo). Não devem ser movidos, escalados, reparentados ou removidos individualmente.
+
+---
+
+## 4. Conflitos, Regeneração Explícita e Composição Mínima
+
+Se **JSON e cena mudaram desde a última aplicação**, a preparação recusa escolher um lado silenciosamente. Para descartar a cena derivada (arquivando cópia completa em `pilots/world-edit/regions/<região>/archives/` ou `pilots/world-edit/archives/`) e regenerar a partir do JSON:
 
 ```powershell
+npm.cmd run world:edit -- --region adventure --from-source
+# ou para a área técnica:
 npm.cmd run world:edit -- --from-source
 ```
 
-Essa escolha guarda a cena anterior inteira em `pilots/world-edit/archives/` antes de substituí-la. Não mescla conflitos automaticamente. Arquivo ausente, pasta incompleta e erro de leitura nunca significam “apagar do jogo”.
-
-Composição mínima por comandos (com o Editor fechado e sem edições pendentes):
+Composição mínima por comandos na **área técnica** (com o Editor fechado e sem edições pendentes):
 
 ```powershell
 npm.cmd run world:add -- box -10 8
@@ -52,19 +83,8 @@ npm.cmd run world:add -- marker -8 -8
 npm.cmd run world:duplicate -- ID_EXISTENTE 8 -8
 npm.cmd run world:remove -- ID_EXISTENTE --dry-run
 npm.cmd run world:remove -- ID_EXISTENTE
-npm.cmd run world:edit
 ```
 
-X/Z desses comandos são metros. Novos IDs são automáticos, impressos no diff e continuam estáveis. Caixa recebe par colisor/visual; remova pelo ID do colisor, para excluir o par. GLB é a decoração ciana existente. Os comandos validam limites e entradas; podem recusar um ponto ocupado por spawn. **Add/Duplicate/Delete visual do Editor não está integrado**; use os comandos acima e depois ajuste visualmente. Não interpretar uma duplicação visual como objeto novo seguro.
+**Add/Duplicate/Delete visual direto na UI do Editor não faz parte do escopo M2/M3**; exclusões ou duplicações feitas diretamente no Graph são recusadas pelo validador para evitar perda acidental de objetos.
 
-Limites: apenas a região técnica, caixas AABB no chão e o GLB ciano de teste; sem pitch/roll, escalas negativas, pais novos, edição de geometria/material/scripts, terreno ou novos assets. Erros deixam a fonte intacta. A decoração `marker-a` da avaliação anterior permanece fora do piso por edição humana preservada.
-
-Piso, luz e materiais do Editor servem de referência de trabalho; seus controles não são importados para o jogo nesta etapa. A cena original `example.scene` continua disponível como histórico, mas a autoria corrente usa `technical.scene`.
-
-Instalação existente usada por padrão: `%USERPROFILE%\AppData\Local\Programs\BabylonJS Editor\BabylonJS Editor.exe`. Se necessário, configure só o caminho:
-
-```powershell
-$env:BABYLON_EDITOR_EXE='C:\caminho\BabylonJS Editor.exe'
-```
-
-Não há segredo nem serviço externo. Para jogar: `npm.cmd run dev`, abrir `http://127.0.0.1:5173` em duas janelas e entrar na mesma sala. Ctrl+C no terminal raiz encerra cliente/servidor. Detalhes internos ficam em [WORLD_EDIT_INTERNALS.md](WORLD_EDIT_INTERNALS.md).
+Instalação oficial existente usada por padrão: `%USERPROFILE%\AppData\Local\Programs\BabylonJS Editor\BabylonJS Editor.exe` (configurável via `$env:BABYLON_EDITOR_EXE` se necessário). Detalhes internos da arquitetura estão em [WORLD_EDIT_INTERNALS.md](WORLD_EDIT_INTERNALS.md).

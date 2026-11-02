@@ -1,8 +1,8 @@
 # ISEKAI ADVENTURES · Protótipo local
 
-**Missão noturna:** Jardim do Eco com descoberta, dash e desafio PvE individual. Dê duplo clique em **Jogar Local.cmd**, aguarde pronto e abra http://127.0.0.1:5190. Encerre com **Q+Enter** nessa janela. [Guia curto](docs/BOM_DIA.md), [revisão](docs/REVISAO_MANHA.md), [relatório](docs/NIGHT_REPORT.md). **Abrir Painel.cmd** oferece botões; compilado, com inspeção visual da GUI pendente. Servidor autoritativo, progresso temporário e apenas loopback.
+**Marco M3 + Missão noturna:** Jardim do Eco (`adventure.scene`) integrado ao **Babylon.js Editor 5.5.3** e ao painel nativo Windows (**`Abrir Painel.cmd`** / `ISEKAI-Painel.exe`), mantendo JSON como fonte única. Roteiro de 5 minutos para editar a aventura pelo painel: **[EDITAR_AVENTURA.md](docs/EDITAR_AVENTURA.md)** · [Relatório M3](docs/M3_REPORT.md) · [Revisão humana M3](docs/M3_REVISAO.md). Para jogar direto: dê duplo clique em **`Abrir Painel.cmd`** (ou **`Jogar Local.cmd`** → aguarde pronto e abra http://127.0.0.1:5190; encerre com **Q+Enter**). [Guia da aventura](docs/BOM_DIA.md), [revisão da manhã](docs/REVISAO_MANHA.md), [relatório noturno](docs/NIGHT_REPORT.md). Servidor autoritativo, progresso temporário e apenas loopback.
 
-Autoria visual M2: [guia curto de edição](docs/WORLD_EDIT.md). JSON continua fonte única; Editor aprovado e separado do runtime.
+Autoria visual M2/M3: [editar a aventura pelo painel](docs/EDITAR_AVENTURA.md) e [referência geral e CLI de edição](docs/WORLD_EDIT.md). JSON continua fonte única; Editor aprovado e separado do runtime.
 
 TypeScript, Babylon.js/WebGL 2 e Colyseus real. M1 acrescenta região versionada por dados e importação/lifecycle GLB à base de M0.6. Servidor continua controlando movimento, limites, colisões e sessões, com previsão/reconciliação local. M0.5 externo permanece preparado, sem ativação. Sem contas permanentes ou arte final; combate/progresso experimentais somente na aventura. Resultados e pendências em docs/STATUS.md.
 
@@ -32,7 +32,7 @@ npm.cmd run preview:client
 
 Abrir o mesmo endereço. Encerrar com Ctrl+C em cada terminal (S se perguntado). Preview é uma verificação local, não implantação. Para desenvolvimento separado, primeiro `npm.cmd run content:build`, depois `npm.cmd run dev:server` e `npm.cmd run dev:client` em terminais distintos. Alterar contratos exige reconstruir e recarregar as sessões.
 
-Região editável: `content/regions/technical.json`; `npm.cmd run content:build` valida e gera o artefato usado pelos dois lados. Os comandos raiz já incluem essa etapa. Após editar regras, reiniciar o processo raiz e recarregar as duas páginas; cliente com revisão canônica antiga é recusado. Fluxo completo, convenções, ownership de assets e decisão sobre Babylon.js Editor: [CONTENT_PIPELINE.md](docs/CONTENT_PIPELINE.md). Não editar `content/generated/technical.json`.
+Regiões editáveis: `content/regions/adventure.json` (Jardim do Eco) e `content/regions/technical.json` (Área técnica preservada); `npm.cmd run content:build` valida e gera os artefatos usados pelos dois lados. Os comandos raiz e o painel já incluem essa etapa. Após editar regras, reiniciar o processo raiz (ou clicar em **Reiniciar jogo** no painel) e recarregar as duas páginas; cliente com revisão canônica antiga é recusado. Fluxo completo, convenções, ownership de assets e decisão sobre Babylon.js Editor: [CONTENT_PIPELINE.md](docs/CONTENT_PIPELINE.md), [EDITAR_AVENTURA.md](docs/EDITAR_AVENTURA.md) e [WORLD_EDIT.md](docs/WORLD_EDIT.md). Não editar `content/generated/*.json`.
 
 ## Roteiro técnico de teste com duas sessões
 

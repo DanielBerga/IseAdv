@@ -45,16 +45,16 @@ for(const x of [-1,1]){ball([x,1.9,0],[.7,.9,.8],'gold');box([x,1.1,0],[.45,1.3,
 cylinder([0,2.5,0],[.12,5,.12],'gold');box([.75,3.9,0],[1.4,2,.06],'blue');box([.75,3.8,-.04],[.2,1.2,.06],'gold');save('banner');
 box([0,-.04,0],[3.5,.08,2.7],'stone');box([0,.01,0],[.12,.025,2.5],'trim');save('paving');
 const objects=[],colliders=[],assets=stats.map(s=>({id:`night-${s.name}`,path:`assets/night/${s.name}.glb`}));
-function add(id,asset,x,z,y=0,s=1,yaw=0){objects.push({id,kind:'asset',assetId:`night-${asset}`,transform:{position:{x,y,z},rotationY:yaw,scale:typeof s==='number'?{x:s,y:s,z:s}:s}});}
+function add(id,asset,x,z,y=0,s=1,yaw=0,linkedColliders){objects.push({id,kind:'asset',assetId:`night-${asset}`,transform:{position:{x,y,z},rotationY:yaw,scale:typeof s==='number'?{x:s,y:s,z:s}:s},...(linkedColliders?{colliders:linkedColliders}:{})});}
 function solid(id,x,z,width,depth,height){colliders.push({id,x,z,width,depth,height});objects.push({id:`visual-${id}`,kind:'collider',colliderId:id});}
 add('hub','beacon',-18,-26);add('discovery','relic',19,28);add('sentinel','sentinel',-4,27);
-for(const [i,x,z,yaw] of [[0,-29,-24,0],[1,-29,-12,0],[2,0,-35,0],[3,12,-35,0]]){add(`house-${i}`,'house',x,z,0,1,yaw);solid(`house-body-${i}`,x,z,5.7,4.6,4.5);}
+for(const [i,x,z,yaw] of [[0,-29,-24,0],[1,-29,-12,0],[2,0,-35,0],[3,12,-35,0]]){add(`house-${i}`,'house',x,z,0,1,yaw,[`house-body-${i}`]);solid(`house-body-${i}`,x,z,5.7,4.6,4.5);}
 for(let i=0;i<6;i++)add(`walk-plaza-${i}`,'paving',-18+(i%3-1)*4,-26+Math.floor(i/3)*4);
 const path=[[-18,-18],[-15,-12],[-11,-6],[-7,0],[-2,5],[4,10],[10,16],[15,22]];
 for(const [i,[x,z]]of path.entries()){add(`path-${i}`,'paving',x,z,0,.85,.6);if(i%2===0)add(`flag-${i}`,'banner',x+3,z,0,.65);}
 for(const [i,[x,z,s]] of [[-32,-3,1.3],[-27,10,1.1],[-20,18,1.5],[31,19,1.2],[31,34,1.5],[14,40,1.1],[3,-22,1.15],[26,1,1.3],[-33,35,1.3],[-1,40,1.2]].entries())add(`tree-${i}`,'tree',x,z,0,s);
 for(let i=0;i<8;i++)add(`rock-${i}`,'rock',-32+i*9,45,0,1.5+(i%3)*.35);
-add('trail-arch','arch',-5,2,0,.9); // colunas laterais sem fechar o caminho
+add('trail-arch','arch',-5,2,0,.9,0,['arch-left','arch-right']); // colunas laterais sem fechar o caminho
 solid('arch-left',-9.5,2,1.8,2,7.2);solid('arch-right',-.5,2,1.8,2,7.2);
 for(let i=0;i<5;i++)add(`monument-${i}`,'arch',-32+i*18,65,0,1.65);
 add('banner-hub','banner',-23,-26);add('banner-relic','banner',24,28);

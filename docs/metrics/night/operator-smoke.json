@@ -1,480 +1,798 @@
 {
-  "at": "2026-10-30T19:30:50.973Z",
+  "at": "2026-11-02T17:59:26.231Z",
   "passed": true,
   "checks": [
     "abrir offline informa erro",
     "porta ocupada preserva serviço preexistente",
+    "seleção explícita de região (adventure e technical)",
+    "preview escopado por região",
     "operação concorrente rejeitada",
     "início só após saúde",
-    "abrir emite URL fixa",
-    "reinício",
+    "abrir emite URL correspondente à região selecionada",
+    "reinício informa reinicialização de sessões/progresso temporário",
     "stop libera portas",
     "quit termina com código zero"
   ],
   "events": [
     {
-      "at": "2026-10-30T19:30:20.743Z",
+      "at": "2026-11-02T17:59:16.831Z",
       "type": "status",
       "message": "Pronto. Este painel usa somente 127.0.0.1; fechar para o jogo deste painel.",
       "busy": false,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:20.751Z",
+      "at": "2026-11-02T17:59:16.834Z",
       "type": "status",
-      "message": "Executando: open",
+      "message": "Executando: open (Jardim do Eco (adventure.scene))",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:20.751Z",
+      "at": "2026-11-02T17:59:16.834Z",
       "type": "error",
       "message": "Inicie o jogo primeiro.",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:20.793Z",
+      "at": "2026-11-02T17:59:16.838Z",
       "type": "log",
-      "message": "Error: Inicie o jogo primeiro.\n    at file:///C:/Users/vaniv/DAN/IseAdv/ops/operator.mjs:34:45\n    at action (file:///C:/Users/vaniv/DAN/IseAdv/ops/operator.mjs:37:286)\n    at Interface.<anonymous> (file:///C:/Users/vaniv/DAN/IseAdv/ops/operator.mjs:39:113)\n    at Interface.emit (node:events:509:28)\n    at [_onLine] [as _onLine] (node:internal/readline/interface:465:12)\n    at [_normalWrite] [as _normalWrite] (node:internal/readline/interface:647:22)\n    at Socket.ondata (node:internal/readline/interface:263:23)\n    at Socket.emit (node:events:509:28)\n    at addChunk (node:internal/streams/readable:563:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:514:3)",
+      "message": "Error: Inicie o jogo primeiro.\n    at file:///C:/Users/vaniv/DAN/IseAdv/ops/operator.mjs:192:28\n    at action (file:///C:/Users/vaniv/DAN/IseAdv/ops/operator.mjs:209:5)\n    at Interface.<anonymous> (file:///C:/Users/vaniv/DAN/IseAdv/ops/operator.mjs:217:10)\n    at Interface.emit (node:events:509:28)\n    at [_onLine] [as _onLine] (node:internal/readline/interface:465:12)\n    at [_normalWrite] [as _normalWrite] (node:internal/readline/interface:647:22)\n    at Socket.ondata (node:internal/readline/interface:263:23)\n    at Socket.emit (node:events:509:28)\n    at addChunk (node:internal/streams/readable:563:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:514:3)",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:20.793Z",
+      "at": "2026-11-02T17:59:16.839Z",
       "type": "error",
       "message": "Inicie o jogo primeiro.",
       "busy": false,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:20.796Z",
+      "at": "2026-11-02T17:59:16.840Z",
       "type": "status",
-      "message": "Executando: start",
+      "message": "Executando: start (Jardim do Eco (adventure.scene))",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:20.810Z",
+      "at": "2026-11-02T17:59:16.847Z",
       "type": "error",
       "message": "Porta 2577 ocupada. A instância preexistente foi preservada; feche-a no terminal correspondente ou use o jogo já aberto.",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:20.812Z",
+      "at": "2026-11-02T17:59:16.847Z",
       "type": "log",
-      "message": "Error: Porta 2577 ocupada. A instância preexistente foi preservada; feche-a no terminal correspondente ou use o jogo já aberto.\n    at Server.<anonymous> (file:///C:/Users/vaniv/DAN/IseAdv/ops/operator.mjs:13:103)\n    at Object.onceWrapper (node:events:631:26)\n    at Server.emit (node:events:509:28)\n    at emitErrorNT (node:net:2203:8)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)",
+      "message": "Error: Porta 2577 ocupada. A instância preexistente foi preservada; feche-a no terminal correspondente ou use o jogo já aberto.\n    at Server.<anonymous> (file:///C:/Users/vaniv/DAN/IseAdv/ops/operator.mjs:49:31)\n    at Object.onceWrapper (node:events:631:26)\n    at Server.emit (node:events:509:28)\n    at emitErrorNT (node:net:2203:8)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:20.812Z",
+      "at": "2026-11-02T17:59:16.847Z",
       "type": "error",
       "message": "Porta 2577 ocupada. A instância preexistente foi preservada; feche-a no terminal correspondente ou use o jogo já aberto.",
       "busy": false,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:20.889Z",
+      "at": "2026-11-02T17:59:16.881Z",
+      "type": "log",
+      "message": "Região ativa alterada para Área técnica (technical.scene).",
+      "busy": false,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "technical",
+      "regionName": "Área técnica (technical.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:16.881Z",
+      "type": "state",
+      "message": "Jogo parado · Região: Área técnica (technical.scene)",
+      "busy": false,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "technical",
+      "regionName": "Área técnica (technical.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:16.882Z",
       "type": "status",
-      "message": "Executando: start",
+      "message": "Executando: preview (Área técnica (technical.scene))",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "technical",
+      "regionName": "Área técnica (technical.scene)"
     },
     {
-      "at": "2026-10-30T19:30:20.889Z",
-      "type": "status",
-      "message": "Validando conteúdo e preparando o jogo…",
+      "at": "2026-11-02T17:59:17.228Z",
+      "type": "log",
+      "message": "{\"region\":\"technical\",\"scene\":\"technical.scene\",\"action\":\"dry-run; fonte intacta\",\"changes\":[],\"noOp\":true}",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "technical",
+      "regionName": "Área técnica (technical.scene)"
     },
     {
-      "at": "2026-10-30T19:30:20.913Z",
+      "at": "2026-11-02T17:59:17.228Z",
+      "type": "status",
+      "message": "Conferência (Área técnica (technical.scene)): sem alterações pendentes na cena (no-op).",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "technical",
+      "regionName": "Área técnica (technical.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:17.228Z",
+      "type": "state",
+      "message": "Conferência (Área técnica (technical.scene)): sem alterações pendentes na cena (no-op).",
+      "busy": false,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "technical",
+      "regionName": "Área técnica (technical.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:17.229Z",
+      "type": "log",
+      "message": "Região ativa alterada para Jardim do Eco (adventure.scene).",
+      "busy": false,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:17.229Z",
+      "type": "state",
+      "message": "Jogo parado · Região: Jardim do Eco (adventure.scene)",
+      "busy": false,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:17.230Z",
+      "type": "status",
+      "message": "Executando: preview (Jardim do Eco (adventure.scene))",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:17.692Z",
+      "type": "log",
+      "message": "{\"region\":\"adventure\",\"scene\":\"adventure.scene\",\"action\":\"dry-run; fonte intacta\",\"changes\":[],\"noOp\":true}",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:17.692Z",
+      "type": "status",
+      "message": "Conferência (Jardim do Eco (adventure.scene)): sem alterações pendentes na cena (no-op).",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:17.692Z",
+      "type": "state",
+      "message": "Conferência (Jardim do Eco (adventure.scene)): sem alterações pendentes na cena (no-op).",
+      "busy": false,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:17.692Z",
+      "type": "status",
+      "message": "Executando: start (Jardim do Eco (adventure.scene))",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:17.693Z",
       "type": "error",
       "message": "Outra operação está em andamento. Aguarde o resultado.",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:22.180Z",
-      "type": "log",
-      "message": "Conteúdo validado: technical-region-m01; 8 objetos; regras 36f5b8e235cb",
-      "busy": true,
-      "online": false,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:22.214Z",
-      "type": "log",
-      "message": "Conteúdo validado: garden-echo-prototype; 57 objetos; regras a9145cb84f5f",
-      "busy": true,
-      "online": false,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:23.925Z",
-      "type": "log",
-      "message": "vite v8.3.5 building client environment for production...",
-      "busy": true,
-      "online": false,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:23.984Z",
-      "type": "log",
-      "message": "transforming...",
-      "busy": true,
-      "online": false,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:25.337Z",
-      "type": "log",
-      "message": "✓ 1153 modules transformed.",
-      "busy": true,
-      "online": false,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:25.444Z",
-      "type": "log",
-      "message": "(!) outDir C:\\Users\\vaniv\\DAN\\IseAdv\\artifacts\\operator\\client is not inside project root and will not be emptied.\nUse --emptyOutDir to override.",
-      "busy": true,
-      "online": false,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:25.961Z",
-      "type": "log",
-      "message": "rendering chunks...",
-      "busy": true,
-      "online": false,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:39.346Z",
-      "type": "log",
-      "message": "computing gzip size...",
-      "busy": true,
-      "online": false,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:39.482Z",
-      "type": "log",
-      "message": "6 kB\nartifacts/operator/client/assets/pbrDebug-CLskE_ZH.js                                          38.06 kB │ gzip:   8.53 kB\nartifacts/operator/client/assets/animationGroup.pure-FYtibQEd.js                               42.15 kB │ gzip:  10.33 kB\nartifacts/operator/client/assets/pbrDebug-bjTeoVNh.js                                          45.35 kB │ gzip:  10.08 kB\nartifacts/operator/client/assets/oitFragment-zTT3RJk0.js                                       49.96 kB │ gzip:  10.30 kB\nartifacts/operator/client/assets/glTFLoaderAnimation.pure-BdSQQYip.js                          51.31 kB │ gzip:  11.93 kB\nartifacts/operator/client/assets/oitFragment-BANSnSuz.js                                       52.13 kB │ gzip:  10.56 kB\nartifacts/operator/client/assets/abstractEngine.pure-CXFODfQo.js                               59.90 kB │ gzip:  14.68 kB\nartifacts/operator/client/assets/brdfTextureTools-CDK1l35S.js                                  61.27 kB │ gzip:  44.77 kB\nartifacts/operator/client/assets/thinEngine.pure-DNFdyT5X.js                                   68.13 kB │ gzip:  17.09 kB\nartifacts/operator/client/assets/math.color.pure-BOhcSnVb.js                                   76.94 kB │ gzip:  18.43 kB\nartifacts/operator/client/assets/material.pure-CFYpknDS.js                                     79.14 kB │ gzip:  20.33 kB\nartifacts/operator/client/assets/openpbr.fragment-C7EGyeQ4.js                                  88.83 kB │ gzip:  17.72 kB\nartifacts/operator/client/assets/openpbr.fragment-BuXtEGBF.js                                  90.58 kB │ gzip:  17.73 kB\nartifacts/operator/client/assets/pbr.fragment-ywwgcet7.js                                      93.72 kB │ gzip:  16.73 kB\nartifacts/operator/client/assets/pbr.fragment-DIwcqsdR.js                                      97.53 kB │ gzip:  18.19 kB\nartifacts/operator/client/assets/openpbrMaterial.pure-BjShn9AR.js                             125.38 kB │ gzip:  27.28 kB\nartifacts/operator/client/assets/pbrMaterial.pure-XozKN2DA.js                                 135.88 kB │ gzip:  25.55 kB\nartifacts/operator/client/assets/index-CJKeD69i.js                                          1,696.97 kB │ gzip: 418.90 kB",
-      "busy": true,
-      "online": false,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:39.497Z",
-      "type": "log",
-      "message": "✓ built in 15.57s",
-      "busy": true,
-      "online": false,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:39.507Z",
-      "type": "log",
-      "message": "[plugin builtin:vite-reporter] \n(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.",
-      "busy": true,
-      "online": false,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:41.561Z",
-      "type": "log",
-      "message": "ISEKAI · servidor em http://127.0.0.1:2577 · acesso local",
-      "busy": true,
-      "online": false,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:42.067Z",
-      "type": "status",
-      "message": "Jogo pronto em http://127.0.0.1:5190 · Abra e escolha seu destino.",
-      "busy": true,
-      "online": true,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:42.067Z",
-      "type": "state",
-      "message": "Jogo pronto · http://127.0.0.1:5190",
-      "busy": false,
-      "online": true,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:42.127Z",
-      "type": "status",
-      "message": "Executando: open",
-      "busy": true,
-      "online": true,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:42.152Z",
-      "type": "open",
-      "message": "http://127.0.0.1:5190",
-      "busy": true,
-      "online": true,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:42.152Z",
-      "type": "state",
-      "message": "Jogo pronto · http://127.0.0.1:5190",
-      "busy": false,
-      "online": true,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:42.156Z",
-      "type": "status",
-      "message": "Executando: restart",
-      "busy": true,
-      "online": true,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:42.157Z",
-      "type": "status",
-      "message": "Encerrando somente o jogo deste painel…",
-      "busy": true,
-      "online": false,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:42.176Z",
-      "type": "log",
-      "message": "Encerrando servidor e sessões...",
-      "busy": true,
-      "online": false,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:42.202Z",
-      "type": "status",
-      "message": "Servidor próprio encerrado.",
-      "busy": true,
-      "online": false,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:42.204Z",
-      "type": "status",
-      "message": "Jogo parado. Nenhum processo preexistente foi encerrado.",
-      "busy": true,
-      "online": false,
-      "url": "http://127.0.0.1:5190"
-    },
-    {
-      "at": "2026-10-30T19:30:42.211Z",
+      "at": "2026-11-02T17:59:17.697Z",
       "type": "status",
       "message": "Validando conteúdo e preparando o jogo…",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:43.298Z",
+      "at": "2026-11-02T17:59:18.256Z",
       "type": "log",
       "message": "Conteúdo validado: technical-region-m01; 8 objetos; regras 36f5b8e235cb",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:43.319Z",
+      "at": "2026-11-02T17:59:18.275Z",
       "type": "log",
       "message": "Conteúdo validado: garden-echo-prototype; 57 objetos; regras a9145cb84f5f",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:45.094Z",
+      "at": "2026-11-02T17:59:19.209Z",
       "type": "log",
-      "message": "vite v8.3.5 building client environment for production...",
+      "message": "\u001b[36mvite v8.3.5 \u001b[32mbuilding client environment for production...\u001b[36m\u001b[39m",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:45.129Z",
+      "at": "2026-11-02T17:59:19.220Z",
       "type": "log",
       "message": "transforming...",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:46.155Z",
+      "at": "2026-11-02T17:59:20.064Z",
       "type": "log",
       "message": "✓ 1153 modules transformed.",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:46.194Z",
+      "at": "2026-11-02T17:59:20.088Z",
       "type": "log",
-      "message": "(!) outDir C:\\Users\\vaniv\\DAN\\IseAdv\\artifacts\\operator\\client is not inside project root and will not be emptied.\nUse --emptyOutDir to override.",
+      "message": "\u001b[33m\n\u001b[1m(!)\u001b[22m outDir \u001b[37m\u001b[2mC:\\Users\\vaniv\\DAN\\IseAdv\\artifacts\\operator\\client\u001b[22m\u001b[33m is not inside project root and will not be emptied.\nUse --emptyOutDir to override.\n\u001b[39m",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:46.583Z",
+      "at": "2026-11-02T17:59:20.399Z",
       "type": "log",
       "message": "rendering chunks...",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:48.394Z",
+      "at": "2026-11-02T17:59:21.219Z",
       "type": "log",
       "message": "computing gzip size...",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:48.508Z",
+      "at": "2026-11-02T17:59:21.267Z",
       "type": "log",
-      "message": "6 kB\nartifacts/operator/client/assets/pbrDebug-CLskE_ZH.js                                          38.06 kB │ gzip:   8.53 kB\nartifacts/operator/client/assets/animationGroup.pure-FYtibQEd.js                               42.15 kB │ gzip:  10.33 kB\nartifacts/operator/client/assets/pbrDebug-bjTeoVNh.js                                          45.35 kB │ gzip:  10.08 kB\nartifacts/operator/client/assets/oitFragment-zTT3RJk0.js                                       49.96 kB │ gzip:  10.30 kB\nartifacts/operator/client/assets/glTFLoaderAnimation.pure-BdSQQYip.js                          51.31 kB │ gzip:  11.93 kB\nartifacts/operator/client/assets/oitFragment-BANSnSuz.js                                       52.13 kB │ gzip:  10.56 kB\nartifacts/operator/client/assets/abstractEngine.pure-CXFODfQo.js                               59.90 kB │ gzip:  14.68 kB\nartifacts/operator/client/assets/brdfTextureTools-CDK1l35S.js                                  61.27 kB │ gzip:  44.77 kB\nartifacts/operator/client/assets/thinEngine.pure-DNFdyT5X.js                                   68.13 kB │ gzip:  17.09 kB\nartifacts/operator/client/assets/math.color.pure-BOhcSnVb.js                                   76.94 kB │ gzip:  18.43 kB\nartifacts/operator/client/assets/material.pure-CFYpknDS.js                                     79.14 kB │ gzip:  20.33 kB\nartifacts/operator/client/assets/openpbr.fragment-C7EGyeQ4.js                                  88.83 kB │ gzip:  17.72 kB\nartifacts/operator/client/assets/openpbr.fragment-BuXtEGBF.js                                  90.58 kB │ gzip:  17.73 kB\nartifacts/operator/client/assets/pbr.fragment-ywwgcet7.js                                      93.72 kB │ gzip:  16.73 kB\nartifacts/operator/client/assets/pbr.fragment-DIwcqsdR.js                                      97.53 kB │ gzip:  18.19 kB\nartifacts/operator/client/assets/openpbrMaterial.pure-BjShn9AR.js                             125.38 kB │ gzip:  27.28 kB\nartifacts/operator/client/assets/pbrMaterial.pure-XozKN2DA.js                                 135.88 kB │ gzip:  25.55 kB\nartifacts/operator/client/assets/index-CJKeD69i.js                                          1,696.97 kB │ gzip: 418.90 kB",
+      "message": "6 kB\nartifacts/operator/client/assets/pbrDebug-CLskE_ZH.js                                          38.06 kB │ gzip:   8.53 kB\nartifacts/operator/client/assets/animationGroup.pure-CR3G-dU-.js                               42.15 kB │ gzip:  10.32 kB\nartifacts/operator/client/assets/pbrDebug-bjTeoVNh.js                                          45.35 kB │ gzip:  10.08 kB\nartifacts/operator/client/assets/oitFragment-zTT3RJk0.js                                       49.96 kB │ gzip:  10.30 kB\nartifacts/operator/client/assets/glTFLoaderAnimation.pure-BdSQQYip.js                          51.31 kB │ gzip:  11.93 kB\nartifacts/operator/client/assets/oitFragment-BANSnSuz.js                                       52.13 kB │ gzip:  10.56 kB\nartifacts/operator/client/assets/abstractEngine.pure-CXFODfQo.js                               59.90 kB │ gzip:  14.68 kB\nartifacts/operator/client/assets/brdfTextureTools-CDK1l35S.js                                  61.27 kB │ gzip:  44.77 kB\nartifacts/operator/client/assets/thinEngine.pure-DNFdyT5X.js                                   68.13 kB │ gzip:  17.09 kB\nartifacts/operator/client/assets/math.color.pure-BOhcSnVb.js                                   76.94 kB │ gzip:  18.43 kB\nartifacts/operator/client/assets/material.pure-CFYpknDS.js                                     79.14 kB │ gzip:  20.33 kB\nartifacts/operator/client/assets/openpbr.fragment-C7EGyeQ4.js                                  88.83 kB │ gzip:  17.72 kB\nartifacts/operator/client/assets/openpbr.fragment-BuXtEGBF.js                                  90.58 kB │ gzip:  17.73 kB\nartifacts/operator/client/assets/pbr.fragment-ywwgcet7.js                                      93.72 kB │ gzip:  16.73 kB\nartifacts/operator/client/assets/pbr.fragment-DIwcqsdR.js                                      97.53 kB │ gzip:  18.19 kB\nartifacts/operator/client/assets/openpbrMaterial.pure-DzWIgWhR.js                             125.38 kB │ gzip:  27.28 kB\nartifacts/operator/client/assets/pbrMaterial.pure-0E1OzMML.js                                 135.88 kB │ gzip:  25.55 kB\nartifacts/operator/client/assets/index-BZFqsE1n.js                                          1,698.26 kB │ gzip: 419.33 kB",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:48.524Z",
+      "at": "2026-11-02T17:59:21.274Z",
       "type": "log",
-      "message": "✓ built in 3.42s",
+      "message": "\u001b[32m✓ built in 2.07s\u001b[39m",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:48.527Z",
+      "at": "2026-11-02T17:59:21.276Z",
       "type": "log",
-      "message": "[plugin builtin:vite-reporter] \n(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.",
+      "message": "\u001b[33m[plugin builtin:vite-reporter] \n(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\u001b[39m",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:50.577Z",
+      "at": "2026-11-02T17:59:22.284Z",
       "type": "log",
       "message": "ISEKAI · servidor em http://127.0.0.1:2577 · acesso local",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:50.760Z",
+      "at": "2026-11-02T17:59:22.452Z",
       "type": "status",
-      "message": "Jogo pronto em http://127.0.0.1:5190 · Abra e escolha seu destino.",
+      "message": "Jogo pronto em http://127.0.0.1:5190 · Região ativa: Jardim do Eco (adventure.scene)",
       "busy": true,
       "online": true,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:50.760Z",
+      "at": "2026-11-02T17:59:22.452Z",
       "type": "state",
-      "message": "Jogo pronto · http://127.0.0.1:5190",
+      "message": "Jogo pronto · http://127.0.0.1:5190 · Jardim do Eco (adventure.scene)",
       "busy": false,
       "online": true,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:50.761Z",
+      "at": "2026-11-02T17:59:22.470Z",
       "type": "status",
-      "message": "Executando: stop",
+      "message": "Executando: open (Jardim do Eco (adventure.scene))",
       "busy": true,
       "online": true,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:50.761Z",
+      "at": "2026-11-02T17:59:22.480Z",
+      "type": "open",
+      "message": "http://127.0.0.1:5190",
+      "busy": true,
+      "online": true,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:22.480Z",
+      "type": "state",
+      "message": "Jogo pronto · http://127.0.0.1:5190 · Jardim do Eco (adventure.scene)",
+      "busy": false,
+      "online": true,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:22.483Z",
+      "type": "log",
+      "message": "Região ativa alterada para Área técnica (technical.scene).",
+      "busy": false,
+      "online": true,
+      "url": "http://127.0.0.1:5190",
+      "region": "technical",
+      "regionName": "Área técnica (technical.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:22.483Z",
+      "type": "state",
+      "message": "Jogo pronto · http://127.0.0.1:5190 · Região: Área técnica (technical.scene)",
+      "busy": false,
+      "online": true,
+      "url": "http://127.0.0.1:5190",
+      "region": "technical",
+      "regionName": "Área técnica (technical.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:22.484Z",
+      "type": "status",
+      "message": "Executando: open (Área técnica (technical.scene))",
+      "busy": true,
+      "online": true,
+      "url": "http://127.0.0.1:5190",
+      "region": "technical",
+      "regionName": "Área técnica (technical.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:22.495Z",
+      "type": "open",
+      "message": "http://127.0.0.1:5190/?region=technical",
+      "busy": true,
+      "online": true,
+      "url": "http://127.0.0.1:5190",
+      "region": "technical",
+      "regionName": "Área técnica (technical.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:22.495Z",
+      "type": "state",
+      "message": "Jogo pronto · http://127.0.0.1:5190 · Área técnica (technical.scene)",
+      "busy": false,
+      "online": true,
+      "url": "http://127.0.0.1:5190",
+      "region": "technical",
+      "regionName": "Área técnica (technical.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:22.496Z",
+      "type": "log",
+      "message": "Região ativa alterada para Jardim do Eco (adventure.scene).",
+      "busy": false,
+      "online": true,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:22.496Z",
+      "type": "state",
+      "message": "Jogo pronto · http://127.0.0.1:5190 · Região: Jardim do Eco (adventure.scene)",
+      "busy": false,
+      "online": true,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:22.497Z",
+      "type": "status",
+      "message": "Executando: restart (Jardim do Eco (adventure.scene))",
+      "busy": true,
+      "online": true,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:22.497Z",
+      "type": "log",
+      "message": "Reiniciando instância do painel: sessões conectadas e progresso temporário em memória serão reiniciados.",
+      "busy": true,
+      "online": true,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:22.498Z",
       "type": "status",
       "message": "Encerrando somente o jogo deste painel…",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:50.768Z",
+      "at": "2026-11-02T17:59:22.512Z",
       "type": "log",
       "message": "Encerrando servidor e sessões...",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:50.857Z",
+      "at": "2026-11-02T17:59:22.528Z",
       "type": "status",
       "message": "Servidor próprio encerrado.",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:50.858Z",
+      "at": "2026-11-02T17:59:22.528Z",
       "type": "status",
       "message": "Jogo parado. Nenhum processo preexistente foi encerrado.",
       "busy": true,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:50.858Z",
+      "at": "2026-11-02T17:59:22.531Z",
+      "type": "status",
+      "message": "Validando conteúdo e preparando o jogo…",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:23.034Z",
+      "type": "log",
+      "message": "Conteúdo validado: technical-region-m01; 8 objetos; regras 36f5b8e235cb",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:23.052Z",
+      "type": "log",
+      "message": "Conteúdo validado: garden-echo-prototype; 57 objetos; regras a9145cb84f5f",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:23.866Z",
+      "type": "log",
+      "message": "\u001b[36mvite v8.3.5 \u001b[32mbuilding client environment for production...\u001b[36m\u001b[39m",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:23.887Z",
+      "type": "log",
+      "message": "transforming...",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:24.511Z",
+      "type": "log",
+      "message": "✓ 1153 modules transformed.",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:24.532Z",
+      "type": "log",
+      "message": "\u001b[33m\n\u001b[1m(!)\u001b[22m outDir \u001b[37m\u001b[2mC:\\Users\\vaniv\\DAN\\IseAdv\\artifacts\\operator\\client\u001b[22m\u001b[33m is not inside project root and will not be emptied.\nUse --emptyOutDir to override.\n\u001b[39m",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:24.734Z",
+      "type": "log",
+      "message": "rendering chunks...",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:25.371Z",
+      "type": "log",
+      "message": "computing gzip size...",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:25.411Z",
+      "type": "log",
+      "message": "6 kB\nartifacts/operator/client/assets/pbrDebug-CLskE_ZH.js                                          38.06 kB │ gzip:   8.53 kB\nartifacts/operator/client/assets/animationGroup.pure-CR3G-dU-.js                               42.15 kB │ gzip:  10.32 kB\nartifacts/operator/client/assets/pbrDebug-bjTeoVNh.js                                          45.35 kB │ gzip:  10.08 kB\nartifacts/operator/client/assets/oitFragment-zTT3RJk0.js                                       49.96 kB │ gzip:  10.30 kB\nartifacts/operator/client/assets/glTFLoaderAnimation.pure-BdSQQYip.js                          51.31 kB │ gzip:  11.93 kB\nartifacts/operator/client/assets/oitFragment-BANSnSuz.js                                       52.13 kB │ gzip:  10.56 kB\nartifacts/operator/client/assets/abstractEngine.pure-CXFODfQo.js                               59.90 kB │ gzip:  14.68 kB\nartifacts/operator/client/assets/brdfTextureTools-CDK1l35S.js                                  61.27 kB │ gzip:  44.77 kB\nartifacts/operator/client/assets/thinEngine.pure-DNFdyT5X.js                                   68.13 kB │ gzip:  17.09 kB\nartifacts/operator/client/assets/math.color.pure-BOhcSnVb.js                                   76.94 kB │ gzip:  18.43 kB\nartifacts/operator/client/assets/material.pure-CFYpknDS.js                                     79.14 kB │ gzip:  20.33 kB\nartifacts/operator/client/assets/openpbr.fragment-C7EGyeQ4.js                                  88.83 kB │ gzip:  17.72 kB\nartifacts/operator/client/assets/openpbr.fragment-BuXtEGBF.js                                  90.58 kB │ gzip:  17.73 kB\nartifacts/operator/client/assets/pbr.fragment-ywwgcet7.js                                      93.72 kB │ gzip:  16.73 kB\nartifacts/operator/client/assets/pbr.fragment-DIwcqsdR.js                                      97.53 kB │ gzip:  18.19 kB\nartifacts/operator/client/assets/openpbrMaterial.pure-DzWIgWhR.js                             125.38 kB │ gzip:  27.28 kB\nartifacts/operator/client/assets/pbrMaterial.pure-0E1OzMML.js                                 135.88 kB │ gzip:  25.55 kB\nartifacts/operator/client/assets/index-BZFqsE1n.js                                          1,698.26 kB │ gzip: 419.33 kB",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:25.417Z",
+      "type": "log",
+      "message": "\u001b[32m✓ built in 1.55s\u001b[39m",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:25.418Z",
+      "type": "log",
+      "message": "\u001b[33m[plugin builtin:vite-reporter] \n(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\u001b[39m",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:26.142Z",
+      "type": "log",
+      "message": "ISEKAI · servidor em http://127.0.0.1:2577 · acesso local",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:26.191Z",
+      "type": "status",
+      "message": "Jogo pronto em http://127.0.0.1:5190 · Região ativa: Jardim do Eco (adventure.scene)",
+      "busy": true,
+      "online": true,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:26.192Z",
       "type": "state",
-      "message": "Jogo parado",
+      "message": "Jogo reiniciado · http://127.0.0.1:5190 (sessões/progresso temporário reiniciados)",
+      "busy": false,
+      "online": true,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:26.192Z",
+      "type": "status",
+      "message": "Executando: stop (Jardim do Eco (adventure.scene))",
+      "busy": true,
+      "online": true,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:26.193Z",
+      "type": "status",
+      "message": "Encerrando somente o jogo deste painel…",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:26.195Z",
+      "type": "log",
+      "message": "Encerrando servidor e sessões...",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:26.211Z",
+      "type": "status",
+      "message": "Servidor próprio encerrado.",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:26.211Z",
+      "type": "status",
+      "message": "Jogo parado. Nenhum processo preexistente foi encerrado.",
+      "busy": true,
+      "online": false,
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
+    },
+    {
+      "at": "2026-11-02T17:59:26.211Z",
+      "type": "state",
+      "message": "Jogo parado · Jardim do Eco (adventure.scene)",
       "busy": false,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:50.893Z",
+      "at": "2026-11-02T17:59:26.216Z",
       "type": "status",
       "message": "Encerrando somente o jogo deste painel…",
       "busy": false,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:50.893Z",
+      "at": "2026-11-02T17:59:26.216Z",
       "type": "status",
       "message": "Jogo parado. Nenhum processo preexistente foi encerrado.",
       "busy": false,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     },
     {
-      "at": "2026-10-30T19:30:50.893Z",
+      "at": "2026-11-02T17:59:26.216Z",
       "type": "closed",
       "message": "Painel e processos próprios encerrados.",
       "busy": false,
       "online": false,
-      "url": "http://127.0.0.1:5190"
+      "url": "http://127.0.0.1:5190",
+      "region": "adventure",
+      "regionName": "Jardim do Eco (adventure.scene)"
     }
   ]
 }

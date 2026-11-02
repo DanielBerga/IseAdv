@@ -1,0 +1,47 @@
+colisor house-body-0
+- {"id":"house-body-0","x":-29,"z":-24,"width":5.7,"depth":4.6,"height":4.5}
++ {"id":"house-body-0","x":-27,"z":-22,"width":5.7,"depth":4.6,"height":4.5}
+
+colisor arch-left
+- {"id":"arch-left","x":-9.5,"z":2,"width":1.8,"depth":2,"height":7.2}
++ {"id":"arch-left","x":-6.5,"z":5,"width":1.8,"depth":2,"height":7.2}
+
+colisor arch-right
+- {"id":"arch-right","x":-0.5,"z":2,"width":1.8,"depth":2,"height":7.2}
++ {"id":"arch-right","x":2.5,"z":5,"width":1.8,"depth":2,"height":7.2}
+
+visual hub
+- {"id":"hub","kind":"asset","assetId":"night-beacon","transform":{"position":{"x":-18,"y":0,"z":-26},"rotationY":0,"scale":{"x":1,"y":1,"z":1}}}
++ {"id":"hub","kind":"asset","assetId":"night-beacon","transform":{"position":{"x":-14,"y":0,"z":-22},"rotationY":0,"scale":{"x":1,"y":1,"z":1}}}
+
+visual discovery
+- {"id":"discovery","kind":"asset","assetId":"night-relic","transform":{"position":{"x":19,"y":0,"z":28},"rotationY":0,"scale":{"x":1,"y":1,"z":1}}}
++ {"id":"discovery","kind":"asset","assetId":"night-relic","transform":{"position":{"x":24,"y":0,"z":32},"rotationY":0,"scale":{"x":1,"y":1,"z":1}}}
+
+visual sentinel
+- {"id":"sentinel","kind":"asset","assetId":"night-sentinel","transform":{"position":{"x":-4,"y":0,"z":27},"rotationY":0,"scale":{"x":1,"y":1,"z":1}}}
++ {"id":"sentinel","kind":"asset","assetId":"night-sentinel","transform":{"position":{"x":-8,"y":0,"z":30},"rotationY":0,"scale":{"x":1,"y":1,"z":1}}}
+
+visual house-0
+- {"id":"house-0","kind":"asset","assetId":"night-house","transform":{"position":{"x":-29,"y":0,"z":-24},"rotationY":0,"scale":{"x":1,"y":1,"z":1}},"colliders":["house-body-0"]}
++ {"id":"house-0","kind":"asset","assetId":"night-house","transform":{"position":{"x":-27,"y":0,"z":-22},"rotationY":0,"scale":{"x":1,"y":1,"z":1}},"colliders":["house-body-0"]}
+
+visual flag-0
+- {"id":"flag-0","kind":"asset","assetId":"night-banner","transform":{"position":{"x":-15,"y":0,"z":-18},"rotationY":0,"scale":{"x":0.65,"y":0.65,"z":0.65}}}
++ {"id":"flag-0","kind":"asset","assetId":"night-banner","transform":{"position":{"x":-13.5,"y":0,"z":-16.5},"rotationY":0,"scale":{"x":0.65,"y":0.65,"z":0.65}}}
+
+visual trail-arch
+- {"id":"trail-arch","kind":"asset","assetId":"night-arch","transform":{"position":{"x":-5,"y":0,"z":2},"rotationY":0,"scale":{"x":0.9,"y":0.9,"z":0.9}},"colliders":["arch-left","arch-right"]}
++ {"id":"trail-arch","kind":"asset","assetId":"night-arch","transform":{"position":{"x":-2,"y":0,"z":5},"rotationY":0,"scale":{"x":0.9,"y":0.9,"z":0.9}},"colliders":["arch-left","arch-right"]}
+
+interação hub (hub)
+- {"id":"hub","x":-18,"z":-26,"retornoSeguro":{"x":-18,"z":-29}}
++ {"id":"hub","x":-14,"z":-22,"retornoSeguro":{"x":-14,"z":-25}}
+
+interação discovery (discovery)
+- {"id":"discovery","x":19,"z":28}
++ {"id":"discovery","x":24,"z":32}
+
+interação sentinel (sentinel)
+- {"id":"sentinel","x":-4,"z":27}
++ {"id":"sentinel","x":-8,"z":30}
