@@ -1,0 +1,50 @@
+- banner:
+  - paragraph: EXPEDIÇÃO LOCAL · PROTÓTIPO
+  - heading "ISEKAI ADVENTURES" [level=1]
+  - button "Diagnóstico"
+- main:
+  - region "Acesso de visitante":
+    - heading "Área técnica" [level=2]
+    - text: Destino
+    - combobox "Destino":
+      - option "Protótipo de aventura"
+      - option "Área técnica preservada" [selected]
+    - paragraph: Área preservada de autoria e testes. Entre para conferir objetos, movimento e chat.
+    - generic: Apelido provisório
+    - textbox "Apelido provisório" [disabled]:
+      - /placeholder: Seu apelido
+      - text: Tecnica final
+    - generic: Sala específica (opcional)
+    - textbox "Sala específica (opcional)" [disabled]:
+      - /placeholder: ID da sala de outra janela
+    - generic: Chave de acesso (se solicitada)
+    - textbox "Chave de acesso (se solicitada)" [disabled]:
+      - /placeholder: Vazio para teste local aberto
+    - button "Entrar na região" [disabled]
+    - button "Sair da região"
+    - generic "Teste de conexão"
+    - status: Conectado · visitante temporário
+    - term: Sala
+    - definition: eZ14mJSeu
+    - term: Sua sessão
+    - definition: gLLpa0D9c
+    - heading "Visitantes 1" [level=3]
+    - list "Visitantes na sala":
+      - listitem: Tecnica final (você · claro) · gLLpa0D9c
+    - heading "Entrada e saída" [level=3]
+    - list "Eventos de presença":
+      - listitem: Tecnica final entrou (gLLpa0D9c).
+    - heading "Chat da sala" [level=3]
+    - paragraph: 4 objetos GLB/glTF de teste carregados.
+    - list "Mensagens da sala"
+    - generic: Mensagem
+    - textbox "Mensagem":
+      - /placeholder: Converse com a sala
+    - button "Enviar"
+  - region "Visualização da região":
+    - generic "Região 3D com personagens provisórios" [active]
+    - generic: WebGL 2 · resolução interna até 1280×720
+    - generic: 1 personagem na cena
+    - generic: "Servidor: x -2.00 · z 0.00"
+    - paragraph: Clique na cena · WASD para mover · Arraste para girar · Roda para aproximar
+- contentinfo: Área técnica preservada · Visitantes temporários · Sem poder ou desafio nesta região.

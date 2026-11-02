@@ -1,0 +1,152 @@
+{
+  "analyzedAt": "2026-10-30T19:25:58.055Z",
+  "source": "graphics-10min.json",
+  "scope": "Chromium performance.memory.usedJSHeapSize de uma aba; não inclui RSS do processo, memória nativa Babylon/WebGL, GPU ou sistema",
+  "initial": {
+    "elapsedMs": 12.700000047683716,
+    "active": true,
+    "heapBytes": 53417454,
+    "resources": {
+      "meshes": 228,
+      "materials": 49,
+      "textures": 1,
+      "geometries": 80,
+      "transformNodes": 51,
+      "observers": {
+        "pointer": 2,
+        "beforeRender": 0,
+        "sceneDispose": 10,
+        "contextRestored": 10,
+        "telemetry": 1
+      }
+    }
+  },
+  "final": {
+    "elapsedMs": 590675.6000000238,
+    "active": true,
+    "heapBytes": 32888388,
+    "resources": {
+      "meshes": 228,
+      "materials": 49,
+      "textures": 1,
+      "geometries": 80,
+      "transformNodes": 51,
+      "observers": {
+        "pointer": 2,
+        "beforeRender": 0,
+        "sceneDispose": 10,
+        "contextRestored": 10,
+        "telemetry": 1
+      }
+    }
+  },
+  "overall": {
+    "samples": 60,
+    "minBytes": 29429604,
+    "maxBytes": 55858844,
+    "meanBytes": 41261901.166666664
+  },
+  "windows": [
+    {
+      "minute": 1,
+      "samples": 6,
+      "minBytes": 33355790,
+      "maxBytes": 53417454,
+      "meanBytes": 42162371.333333336
+    },
+    {
+      "minute": 2,
+      "samples": 6,
+      "minBytes": 30250473,
+      "maxBytes": 45502857,
+      "meanBytes": 39654525.833333336
+    },
+    {
+      "minute": 3,
+      "samples": 6,
+      "minBytes": 29429604,
+      "maxBytes": 52293018,
+      "meanBytes": 40348838
+    },
+    {
+      "minute": 4,
+      "samples": 6,
+      "minBytes": 34665797,
+      "maxBytes": 52845733,
+      "meanBytes": 46816045.833333336
+    },
+    {
+      "minute": 5,
+      "samples": 6,
+      "minBytes": 30929736,
+      "maxBytes": 54481519,
+      "meanBytes": 42260524.5
+    },
+    {
+      "minute": 6,
+      "samples": 6,
+      "minBytes": 29570399,
+      "maxBytes": 55638765,
+      "meanBytes": 37742102.333333336
+    },
+    {
+      "minute": 7,
+      "samples": 6,
+      "minBytes": 30327467,
+      "maxBytes": 55002124,
+      "meanBytes": 38952000.333333336
+    },
+    {
+      "minute": 8,
+      "samples": 6,
+      "minBytes": 30043036,
+      "maxBytes": 53769011,
+      "meanBytes": 41423538.333333336
+    },
+    {
+      "minute": 9,
+      "samples": 6,
+      "minBytes": 31761889,
+      "maxBytes": 55858844,
+      "meanBytes": 41487117.166666664
+    },
+    {
+      "minute": 10,
+      "samples": 6,
+      "minBytes": 32888388,
+      "maxBytes": 51361785,
+      "meanBytes": 41771948
+    }
+  ],
+  "distinctResourceStates": [
+    {
+      "meshes": 228,
+      "materials": 49,
+      "textures": 1,
+      "geometries": 80,
+      "transformNodes": 51,
+      "observers": {
+        "pointer": 2,
+        "beforeRender": 0,
+        "sceneDispose": 10,
+        "contextRestored": 10,
+        "telemetry": 1
+      }
+    },
+    {
+      "meshes": 206,
+      "materials": 49,
+      "textures": 1,
+      "geometries": 59,
+      "transformNodes": 51,
+      "observers": {
+        "pointer": 2,
+        "beforeRender": 0,
+        "sceneDispose": 10,
+        "contextRestored": 10,
+        "telemetry": 1
+      }
+    }
+  ],
+  "interpretation": "59/60 amostras com 228 meshes/80 geometrias; uma amostra temporária com 206/59 durante o ciclo de sessão, seguida de retorno às contagens anteriores. Materiais, texturas, transformNodes e observadores constantes. Heap oscila entre 28,07 e 53,27 MiB; médias por minuto sem crescimento persistente observado. Isto não prova ausência de vazamento, nem cobre RSS/GPU."
+}

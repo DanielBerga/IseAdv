@@ -1,0 +1,29 @@
+{
+  "regionId": "technical-region-m01",
+  "rulesHash": "4f1902276abdaefc05b204166db6aba543cc51f037aa1044203f00f347b37d87",
+  "objects": [
+    "marker-a",
+    "marker-b"
+  ],
+  "assets": {
+    "containers": 1,
+    "instances": 2,
+    "references": 2,
+    "loadRequests": 14,
+    "loadFailures": 1
+  },
+  "resources": {
+    "meshes": 10,
+    "materials": 13,
+    "textures": 1,
+    "geometries": 7,
+    "transformNodes": 2,
+    "observers": {
+      "pointer": 2,
+      "beforeRender": 0,
+      "sceneDispose": 2,
+      "contextRestored": 2,
+      "telemetry": 1
+    }
+  }
+}

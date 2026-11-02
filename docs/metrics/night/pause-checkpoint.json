@@ -1,0 +1,51 @@
+{
+  "pausedAt": "2026-10-30T13:05:42.589Z",
+  "reason": "Pausa explícita do usuário para mudança de rede. Retomar só ao receber CONTINUAR.",
+  "technicalSHA256": "10f0cd0e74b042a3d4e69014f9c09a166d25e7917b5320b9b905b8ef3fb8ec87",
+  "technicalMatchesBefore": true,
+  "adventureSHA256": "ab4afcbf1a70a8ef2c7f503ee7fb3dd7082e57486c81eeef57b7fc43dc29fadc",
+  "beforeCheckpoint": "C:\\Users\\vaniv\\DAN\\IseAdv\\artifacts\\checkpoints\\night-2026-10-30-before.zip",
+  "pauseCheckpoint": "artifacts/checkpoints/night-2026-10-30-paused-1300z.zip",
+  "verification": {
+    "baselineTests": 37,
+    "firstIntegratedTests": 43,
+    "assetTestsSeparate": 2,
+    "combinedFinalSuitePending": true,
+    "typecheck": "passed",
+    "build": "Supervisor compilou servidor/cliente; build raiz final pendente"
+  },
+  "graphics": {
+    "wallMs": 600042,
+    "activeMs": 599982.9000000954,
+    "fps": 59.506695940824855,
+    "p95Ms": 18,
+    "p99Ms": 23.299999952316284,
+    "resolution": {
+      "minWidth": 1280,
+      "minHeight": 720,
+      "maxWidth": 1280,
+      "maxHeight": 720
+    },
+    "visitors": 2,
+    "resources": {
+      "meshes": 228,
+      "materials": 49,
+      "textures": 1,
+      "geometries": 80,
+      "transformNodes": 51,
+      "observers": {
+        "pointer": 2,
+        "beforeRender": 0,
+        "sceneDispose": 10,
+        "contextRestored": 10,
+        "telemetry": 1
+      }
+    }
+  },
+  "gameplay": {
+    "b": "Ciclo completo + reconexão mesma sessão sYFEBpZTv na sala 6IB_e4LPY; chat E/F/espaço não acionou habilidades",
+    "a": "Descoberta, dano/retorno seguro e desbloqueio preservado; sentinela superada na sessão 8g6dp8fMr; retorno final ainda não concluiu E (coluna no caminho)"
+  },
+  "runtime": "Supervisor próprio 29109 terminou exit0 por quit; servidor IPC e abas fechados; override viewport restaurado; sem portas próprias em escuta na conferência",
+  "gui": "C# compilado; automação de janela bloqueada por aprovação de aplicativo não disponível; não declarar GUI inspecionada"
+}

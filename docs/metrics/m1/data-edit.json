@@ -1,0 +1,32 @@
+{
+  "at": "2026-10-28T04:27:15.943Z",
+  "before": {
+    "collider": {
+      "id": "block-east",
+      "x": 8,
+      "z": 6,
+      "width": 2,
+      "depth": 2,
+      "height": 3
+    },
+    "asset": {
+      "id": "test-marker",
+      "path": "assets/test-marker-flat.glb"
+    }
+  },
+  "after": {
+    "collider": {
+      "id": "block-east",
+      "x": 7.5,
+      "z": 5.5,
+      "width": 3,
+      "depth": 2,
+      "height": 3
+    },
+    "asset": {
+      "id": "test-marker",
+      "path": "assets/test-marker-flat.glb"
+    }
+  },
+  "scope": "Somente dados de região e caminho de asset; sem mudança em movimento/rede nesta demonstração"
+}

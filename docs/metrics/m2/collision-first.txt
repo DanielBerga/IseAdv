@@ -1,0 +1,4 @@
+Browser tab: 1, Title: "ISEKAI ADVENTURES · Protótipo técnico", URL: "http://127.0.0.1:5183/".
+The following is a diff from the previous accessibility tree with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+~				110 text Servidor: x -10.00 · z -7.00
+The focused UI element is 45 image Description: Região 3D com personagens provisórios, ID: scene

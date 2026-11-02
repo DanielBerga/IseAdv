@@ -1,0 +1,24 @@
+{
+  "connections": [
+    {
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 5173,
+      "OwningProcess": 24240
+    },
+    {
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 2567,
+      "OwningProcess": 20828
+    }
+  ],
+  "at": "2026-10-29T18:58:37.4303399Z",
+  "isolatedLabStopped": true,
+  "editorProcesses": 0,
+  "method": "stdin q no harness próprio; servidor próprio encerrado via IPC m06-stop; nenhum Stop-Process usado",
+  "existingDevServer": {
+    "ProcessId": 20828,
+    "ParentProcessId": 20108,
+    "CreationDate": "2026-10-29T15:56:47.28276-03:00",
+    "CommandLine": "\"C:\\Program Files\\nodejs\\node.exe\" --env-file-if-exists=.env --import tsx src/index.ts"
+  }
+}

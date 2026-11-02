@@ -1,0 +1,3655 @@
+{
+  "at": "2026-10-28T03:38:30.216Z",
+  "build": "production",
+  "bundle": "/assets/index-CTYBfmz9.js",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+  "viewport": {
+    "width": 1628,
+    "height": 1040,
+    "dpr": 1
+  },
+  "simulation": "Relay TCP local bidirecional; RTT adicional dividido por dois por sentido; sem perda TCP simulada; seed 6006",
+  "connection": {
+    "online": true,
+    "roomId": "uyl6tTnfN",
+    "sessionId": "kth1ZcJsl",
+    "rttMs": 159,
+    "rttSampleId": 956
+  },
+  "info": {
+    "width": 1265,
+    "height": 718,
+    "realVisitors": 2,
+    "localTestFigures": 0,
+    "drawFigures": 2,
+    "quality": "auto",
+    "scale": 1,
+    "gl": {
+      "vendor": "Google Inc. (Intel)",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004628) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "lastInput": {
+      "seq": 18110,
+      "x": 0,
+      "z": 0,
+      "at": 908440.8999999762
+    },
+    "position": {
+      "x": 4.2695345878601065,
+      "z": 0.753483474254608
+    },
+    "canonical": {
+      "x": 4.269534587860107,
+      "z": 0.7534834742546082
+    },
+    "camera": {
+      "radius": 18,
+      "distance": 18,
+      "x": -2.5578563712303097,
+      "z": -13.288304219515275,
+      "targetX": 4.2695345878601065,
+      "targetZ": 0.753483474254608
+    }
+  },
+  "inputTrace": [
+    {
+      "time": 888549.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6419766758154878,
+      "z": -0.27904470557402816
+    },
+    {
+      "time": 888598.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6546758347477502,
+      "z": -0.247789328659118
+    },
+    {
+      "time": 888643.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6653341017160473,
+      "z": -0.21755581604199936
+    },
+    {
+      "time": 888691.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6748579324746045,
+      "z": -0.18592141075223736
+    },
+    {
+      "time": 888749.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6846175086386684,
+      "z": -0.14594131308640043
+    },
+    {
+      "time": 888800,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.691067091392531,
+      "z": -0.11147320392931735
+    },
+    {
+      "time": 888846.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6954938058302654,
+      "z": -0.07922966868767412
+    },
+    {
+      "time": 888893.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.698437473489039,
+      "z": -0.04674500643114751
+    },
+    {
+      "time": 888940.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6998732769887793,
+      "z": -0.013319014865498966
+    },
+    {
+      "time": 888990.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6996664551069461,
+      "z": 0.02160674890120635
+    },
+    {
+      "time": 889050.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6971561011050164,
+      "z": 0.06303467848773514
+    },
+    {
+      "time": 889097.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6933575212355891,
+      "z": 0.09620471789906956
+    },
+    {
+      "time": 889143.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6882258052952027,
+      "z": 0.1278485077181959
+    },
+    {
+      "time": 889190.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6815390678046293,
+      "z": 0.15970128069617034
+    },
+    {
+      "time": 889251.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6704351597969693,
+      "z": 0.2012875965081112
+    },
+    {
+      "time": 889297.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.660400399249403,
+      "z": 0.23210194456580746
+    },
+    {
+      "time": 889345.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6486874545816357,
+      "z": 0.26306764580312475
+    },
+    {
+      "time": 889392.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6356408056268692,
+      "z": 0.29319066530506155
+    },
+    {
+      "time": 889440.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.62077625671856,
+      "z": 0.32347618010371726
+    },
+    {
+      "time": 889489.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6041871731092898,
+      "z": 0.3534937903983674
+    },
+    {
+      "time": 889547.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5824860343860142,
+      "z": 0.388213884019177
+    },
+    {
+      "time": 889594.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.563769476981555,
+      "z": 0.41492647158736917
+    },
+    {
+      "time": 889640.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5439610788235787,
+      "z": 0.44057501600191584
+    },
+    {
+      "time": 889699.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5169885504683903,
+      "z": 0.47193520602365807
+    },
+    {
+      "time": 889751.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.49185979074575903,
+      "z": 0.49807022220520075
+    },
+    {
+      "time": 889797.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.4684363437932713,
+      "z": 0.5201609287649276
+    },
+    {
+      "time": 889844.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.4433721593725945,
+      "z": 0.5416836053392078
+    },
+    {
+      "time": 889891.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.41737659398741117,
+      "z": 0.5619579866782459
+    },
+    {
+      "time": 889939.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.3901647455501721,
+      "z": 0.5811811002861065
+    },
+    {
+      "time": 890002.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.3529818877836773,
+      "z": 0.6044863827222838
+    },
+    {
+      "time": 890048.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.32474992105491834,
+      "z": 0.6201108681315175
+    },
+    {
+      "time": 890094.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.2959547924224327,
+      "z": 0.6343585428148617
+    },
+    {
+      "time": 890141.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.2658888495585509,
+      "z": 0.6475361917919571
+    },
+    {
+      "time": 890190.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.2337871565539861,
+      "z": 0.6598057027871174
+    },
+    {
+      "time": 890251.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.19299456846134364,
+      "z": 0.6728693012349573
+    },
+    {
+      "time": 890298.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.1613725807812834,
+      "z": 0.6811452783158584
+    },
+    {
+      "time": 890344.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.12946751422179167,
+      "z": 0.6879230791020389
+    },
+    {
+      "time": 890391.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.0973506722781014,
+      "z": 0.6931975523665687
+    },
+    {
+      "time": 890440.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.06300187820952409,
+      "z": 0.6971590660258764
+    },
+    {
+      "time": 890501.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.020244424241257927,
+      "z": 0.6997071982530549
+    },
+    {
+      "time": 890546.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.010762328576229144,
+      "z": 0.6999172610270569
+    },
+    {
+      "time": 890592.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.043494716481250965,
+      "z": 0.6986474143931369
+    },
+    {
+      "time": 890640.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.07641019092987006,
+      "z": 0.6958171331047123
+    },
+    {
+      "time": 890699.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.11765167059719851,
+      "z": 0.6900420888653737
+    },
+    {
+      "time": 890748.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.15117229823801948,
+      "z": 0.683481482006232
+    },
+    {
+      "time": 890794.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.18264418149927486,
+      "z": 0.6757522496924889
+    },
+    {
+      "time": 890841.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.2141911520559933,
+      "z": 0.6664249022815146
+    },
+    {
+      "time": 890899.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.2523966701947668,
+      "z": 0.6529134099362595
+    },
+    {
+      "time": 890950,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.2849051419273931,
+      "z": 0.6393974195313366
+    },
+    {
+      "time": 890995.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.31394311154852717,
+      "z": 0.6256514386711094
+    },
+    {
+      "time": 891041.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.34207551637207434,
+      "z": 0.6107244395787503
+    },
+    {
+      "time": 891099.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.3770794110354945,
+      "z": 0.5897551337403724
+    },
+    {
+      "time": 891149.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.4061976578850505,
+      "z": 0.570090749555454
+    },
+    {
+      "time": 891196.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.43253349671727026,
+      "z": 0.5503769383045869
+    },
+    {
+      "time": 891243.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.45764926391537597,
+      "z": 0.5296764590178749
+    },
+    {
+      "time": 891289.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.4817248717744915,
+      "z": 0.5078790681981781
+    },
+    {
+      "time": 891349.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5112646804016734,
+      "z": 0.4781301356051244
+    },
+    {
+      "time": 891399.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5346126649689942,
+      "z": 0.45187309994593605
+    },
+    {
+      "time": 891447.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5554229695803473,
+      "z": 0.4260344174624258
+    },
+    {
+      "time": 891493.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5745460953568334,
+      "z": 0.39987095957348096
+    },
+    {
+      "time": 891541.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5929219972706748,
+      "z": 0.3720799714477438
+    },
+    {
+      "time": 891599.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6136283074022846,
+      "z": 0.3368386859530944
+    },
+    {
+      "time": 891649.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6297574867263916,
+      "z": 0.3056231468852754
+    },
+    {
+      "time": 891698.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6439162613406506,
+      "z": 0.274539338494648
+    },
+    {
+      "time": 891745.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6561769510422597,
+      "z": 0.24378640019673742
+    },
+    {
+      "time": 891793,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6669486041437193,
+      "z": 0.21255483864345315
+    },
+    {
+      "time": 891840,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.676198494813436,
+      "z": 0.18098507013575327
+    },
+    {
+      "time": 891895,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6851251634336094,
+      "z": 0.14353922958574727
+    },
+    {
+      "time": 891939.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6908097059630826,
+      "z": 0.11305728701503215
+    },
+    {
+      "time": 891998.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6962669949608036,
+      "z": 0.07219606449282599
+    },
+    {
+      "time": 892045,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6988821807753496,
+      "z": 0.03954361382943623
+    },
+    {
+      "time": 892092.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6999708829949252,
+      "z": 0.006384587637793427
+    },
+    {
+      "time": 892140.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6994737312361038,
+      "z": -0.027138520789512708
+    },
+    {
+      "time": 892199.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6966495692700673,
+      "z": -0.0684059766089903
+    },
+    {
+      "time": 892251.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.692162852171062,
+      "z": -0.10445375088727367
+    },
+    {
+      "time": 892297.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6866002467578836,
+      "z": -0.1363088447314163
+    },
+    {
+      "time": 892345.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6792860289431997,
+      "z": -0.16902807720192048
+    },
+    {
+      "time": 892393.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6704135484357107,
+      "z": -0.20135956414791656
+    },
+    {
+      "time": 892440.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6602127973624978,
+      "z": -0.23270106087302422
+    },
+    {
+      "time": 892501.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.644748410820925,
+      "z": -0.27257932193013396
+    },
+    {
+      "time": 892549.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6308663665024817,
+      "z": -0.3033906763889562
+    },
+    {
+      "time": 892595.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6163836358646337,
+      "z": -0.33176981996301974
+    },
+    {
+      "time": 892643.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5997909546431995,
+      "z": -0.3609027718488724
+    },
+    {
+      "time": 892691.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5817055816310708,
+      "z": -0.38938235232128526
+    },
+    {
+      "time": 892740.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5619352826886347,
+      "z": -0.4174071610186439
+    },
+    {
+      "time": 892799.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5363897596871594,
+      "z": -0.4497621879424184
+    },
+    {
+      "time": 892850,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5129073400351125,
+      "z": -0.47636756873039265
+    },
+    {
+      "time": 892896.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.49025977987310143,
+      "z": -0.49964522237161246
+    },
+    {
+      "time": 892943.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.46613927220219786,
+      "z": -0.5222204313417901
+    },
+    {
+      "time": 892991.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.44059982292349353,
+      "z": -0.5439409858061682
+    },
+    {
+      "time": 893049.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.4083280498338911,
+      "z": -0.5685667979392142
+    },
+    {
+      "time": 893099.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.37916591387676546,
+      "z": -0.5884158476400829
+    },
+    {
+      "time": 893146.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.35158618990399276,
+      "z": -0.6052992244078903
+    },
+    {
+      "time": 893192.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.323069878002693,
+      "z": -0.6209878049747234
+    },
+    {
+      "time": 893240.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.29277464240304213,
+      "z": -0.6358325320127705
+    },
+    {
+      "time": 893299.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.2547728572048685,
+      "z": -0.651989870497746
+    },
+    {
+      "time": 893347.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.22319591752978304,
+      "z": -0.6634633240790618
+    },
+    {
+      "time": 893390,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.19500736594278448,
+      "z": -0.6722887231153419
+    },
+    {
+      "time": 893442,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.1598005145179971,
+      "z": -0.681515807270663
+    },
+    {
+      "time": 893489.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.12705393829007308,
+      "z": -0.688372934364057
+    },
+    {
+      "time": 893550,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.08540875842415738,
+      "z": -0.6947699935838074
+    },
+    {
+      "time": 893596.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.05302127412158677,
+      "z": -0.6979890718990688
+    },
+    {
+      "time": 893643.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.02044919518642646,
+      "z": -0.6997012436863518
+    },
+    {
+      "time": 893691,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.013077134317983838,
+      "z": -0.6998778383103935
+    },
+    {
+      "time": 893740.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.04783059721135593,
+      "z": -0.6983639695534163
+    },
+    {
+      "time": 893799.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.08892694568494605,
+      "z": -0.6943195551651601
+    },
+    {
+      "time": 893847.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.1220705640130863,
+      "z": -0.6892740945382518
+    },
+    {
+      "time": 893894.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.15411487830172957,
+      "z": -0.6828239921722457
+    },
+    {
+      "time": 893941.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.18636299455769353,
+      "z": -0.6747361219465644
+    },
+    {
+      "time": 893989.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.2183237292209161,
+      "z": -0.6650825131207947
+    },
+    {
+      "time": 894049.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.25807217353102113,
+      "z": -0.6506909813797749
+    },
+    {
+      "time": 894095.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.28759277877795614,
+      "z": -0.6381930692155576
+    },
+    {
+      "time": 894142.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.31732161938057685,
+      "z": -0.6239447009741234
+    },
+    {
+      "time": 894199.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.35210989294372047,
+      "z": -0.6049947299697425
+    },
+    {
+      "time": 894252.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.3835480754240821,
+      "z": -0.585568846369479
+    },
+    {
+      "time": 894299.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.41091952856405606,
+      "z": -0.5666966922831771
+    },
+    {
+      "time": 894346.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.4368172540656441,
+      "z": -0.5469832598448973
+    },
+    {
+      "time": 894393.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.4622964979888688,
+      "z": -0.5256252923397311
+    },
+    {
+      "time": 894439.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.48602809053598145,
+      "z": -0.5037625385138794
+    },
+    {
+      "time": 894501.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5161656875688853,
+      "z": -0.47283504838002427
+    },
+    {
+      "time": 894547.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5374072802391268,
+      "z": -0.4485458896768364
+    },
+    {
+      "time": 894594,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5576339378190356,
+      "z": -0.42313637446151553
+    },
+    {
+      "time": 894640.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5765808724857016,
+      "z": -0.39693135109692096
+    },
+    {
+      "time": 894699.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5990916354332391,
+      "z": -0.3620624426171912
+    },
+    {
+      "time": 894751.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6170345101888095,
+      "z": -0.33055773056465615
+    },
+    {
+      "time": 894796.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6313101896286193,
+      "z": -0.3024027851576053
+    },
+    {
+      "time": 894843.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6448479722267012,
+      "z": -0.272343703277883
+    },
+    {
+      "time": 894890.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6570038050438346,
+      "z": -0.24148346559995307
+    },
+    {
+      "time": 894949.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6700024778857792,
+      "z": -0.2027231600654347
+    },
+    {
+      "time": 895001.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6797006883576585,
+      "z": -0.16735284355554014
+    },
+    {
+      "time": 895047.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6866907966379843,
+      "z": -0.13585194077631135
+    },
+    {
+      "time": 895094.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6922633707735658,
+      "z": -0.10378547820008553
+    },
+    {
+      "time": 895140.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6963178883997102,
+      "z": -0.07170354450491777
+    },
+    {
+      "time": 895199.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6993343537906954,
+      "z": -0.030519855965427257
+    },
+    {
+      "time": 895252.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6999717359280679,
+      "z": 0.006290381693280386
+    },
+    {
+      "time": 895295.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6990360342778106,
+      "z": 0.0367235997847651
+    },
+    {
+      "time": 895341.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6966147740843213,
+      "z": 0.06875941046467805
+    },
+    {
+      "time": 895401.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6912491911789466,
+      "z": 0.11033836909458163
+    },
+    {
+      "time": 895449.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6851588167982309,
+      "z": 0.14337850523578594
+    },
+    {
+      "time": 895498.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6773313856796197,
+      "z": 0.17669803047381785
+    },
+    {
+      "time": 895545.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.668281660652348,
+      "z": 0.2083257594147684
+    },
+    {
+      "time": 895592.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6577320205484937,
+      "z": 0.2395591558367073
+    },
+    {
+      "time": 895640.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6455341898321434,
+      "z": 0.27071315032291693
+    },
+    {
+      "time": 895699.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6284481524449883,
+      "z": 0.3083065352672252
+    },
+    {
+      "time": 895751.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6115399077293365,
+      "z": 0.3406155329024127
+    },
+    {
+      "time": 895798.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5948984436405934,
+      "z": 0.36891169912866645
+    },
+    {
+      "time": 895846,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.57659168430008,
+      "z": 0.3969156454411904
+    },
+    {
+      "time": 895892.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5574338331507708,
+      "z": 0.42339995472229147
+    },
+    {
+      "time": 895939.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5369257885723087,
+      "z": 0.4491221410329315
+    },
+    {
+      "time": 895990.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5135226895836659,
+      "z": 0.4757041594129254
+    },
+    {
+      "time": 896049.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.48457889761973205,
+      "z": 0.5051567004223989
+    },
+    {
+      "time": 896097.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.4597297734052878,
+      "z": 0.5278717035840458
+    },
+    {
+      "time": 896144.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.43453102739126614,
+      "z": 0.54880122652404
+    },
+    {
+      "time": 896191.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.4078688864582395,
+      "z": 0.5688962747806631
+    },
+    {
+      "time": 896240,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.3800437921703365,
+      "z": 0.5878492289973595
+    },
+    {
+      "time": 896299.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.3445367454741567,
+      "z": 0.609339339791939
+    },
+    {
+      "time": 896349.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.31365189025123197,
+      "z": 0.6257974846081031
+    },
+    {
+      "time": 896396.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.28403183406786775,
+      "z": 0.6397858370080125
+    },
+    {
+      "time": 896443.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.2535940702022184,
+      "z": 0.6524746243381769
+    },
+    {
+      "time": 896490.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.22246109711443932,
+      "z": 0.6637323152457165
+    },
+    {
+      "time": 896549.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.18307296723160643,
+      "z": 0.6756362103003473
+    },
+    {
+      "time": 896599.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.14887124795758713,
+      "z": 0.683986367942776
+    },
+    {
+      "time": 896645.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.11705445414145697,
+      "z": 0.6901436479209567
+    },
+    {
+      "time": 896693,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.08450038065411893,
+      "z": 0.6948895052147704
+    },
+    {
+      "time": 896739.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.05175968018454905,
+      "z": 0.6980837596644067
+    },
+    {
+      "time": 896799.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.010226598586101912,
+      "z": 0.699925293643085
+    },
+    {
+      "time": 896849.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.025117644459487765,
+      "z": 0.6995492148067973
+    },
+    {
+      "time": 896894.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.05663107927898538,
+      "z": 0.697705468560837
+    },
+    {
+      "time": 896942.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.0894874802499113,
+      "z": 0.6942564302032223
+    },
+    {
+      "time": 896989.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.12255808895767716,
+      "z": 0.6891875759407173
+    },
+    {
+      "time": 897049.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.16305139415249154,
+      "z": 0.6807453583131718
+    },
+    {
+      "time": 897099.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.19700505500073973,
+      "z": 0.6717060430755074
+    },
+    {
+      "time": 897146.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.22867689085706386,
+      "z": 0.6615941955518854
+    },
+    {
+      "time": 897192.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.2589876652735554,
+      "z": 0.6503271401657421
+    },
+    {
+      "time": 897239.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.2890007901918132,
+      "z": 0.6375566980814393
+    },
+    {
+      "time": 897299.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.3269588045457095,
+      "z": 0.618949061013942
+    },
+    {
+      "time": 897348.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.3564008706257502,
+      "z": 0.6024769036379795
+    },
+    {
+      "time": 897394.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.3840792312586441,
+      "z": 0.5852205944050234
+    },
+    {
+      "time": 897442.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.41182987524106207,
+      "z": 0.5660354704953844
+    },
+    {
+      "time": 897491.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.43862392483854434,
+      "z": 0.5455355648894313
+    },
+    {
+      "time": 897551,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.47049530916039556,
+      "z": 0.5182992996889575
+    },
+    {
+      "time": 897598.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.494425956724479,
+      "z": 0.4955229291537209
+    },
+    {
+      "time": 897645,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5170666083567743,
+      "z": 0.4718496821260158
+    },
+    {
+      "time": 897692,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5386643845635397,
+      "z": 0.4470354357350019
+    },
+    {
+      "time": 897739.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5594513541684979,
+      "z": 0.4207305340940135
+    },
+    {
+      "time": 897799.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5834800460690216,
+      "z": 0.38671829002426605
+    },
+    {
+      "time": 897845.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6006815462949175,
+      "z": 0.35935846035872293
+    },
+    {
+      "time": 897892.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6168384956115464,
+      "z": 0.3309233602084994
+    },
+    {
+      "time": 897940.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6320664329241289,
+      "z": 0.3008189228931046
+    },
+    {
+      "time": 898001.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6492817467768401,
+      "z": 0.26159742602406305
+    },
+    {
+      "time": 898049.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6609936631397921,
+      "z": 0.23040698185827396
+    },
+    {
+      "time": 898095.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6709692925252103,
+      "z": 0.19949989596042056
+    },
+    {
+      "time": 898142.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6796181589016008,
+      "z": 0.16768768020101643
+    },
+    {
+      "time": 898199.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6880030058894014,
+      "z": 0.12904210121951745
+    },
+    {
+      "time": 898251.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6938081020933846,
+      "z": 0.09289950198776946
+    },
+    {
+      "time": 898301.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6975607637770315,
+      "z": 0.05838647821888556
+    },
+    {
+      "time": 898346.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6994784092759506,
+      "z": 0.02701767859727588
+    },
+    {
+      "time": 898393.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6999747499630634,
+      "z": -0.0059455373303782585
+    },
+    {
+      "time": 898440.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.698926311846237,
+      "z": -0.03875578162051055
+    },
+    {
+      "time": 898500.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6952799702488734,
+      "z": -0.08115271388392103
+    },
+    {
+      "time": 898549.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6905509698264646,
+      "z": -0.11462703900794612
+    },
+    {
+      "time": 898595.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.684505602501824,
+      "z": -0.14646528647981658
+    },
+    {
+      "time": 898641.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6771175563285925,
+      "z": -0.17751567511517205
+    },
+    {
+      "time": 898701.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.665254559233985,
+      "z": -0.21779892428199976
+    },
+    {
+      "time": 898747.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6543866129305052,
+      "z": -0.2485521289736644
+    },
+    {
+      "time": 898795.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6418746659576368,
+      "z": -0.27927927456539303
+    },
+    {
+      "time": 898842,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6280754617033661,
+      "z": -0.3090650650042857
+    },
+    {
+      "time": 898899.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6094138210676828,
+      "z": -0.3444049864500892
+    },
+    {
+      "time": 898949.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5912518471588653,
+      "z": -0.37472823916970804
+    },
+    {
+      "time": 898997,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5728323029364601,
+      "z": -0.40232220012387016
+    },
+    {
+      "time": 899043.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5533404200152954,
+      "z": -0.42873579227456204
+    },
+    {
+      "time": 899090.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.532722457674624,
+      "z": -0.45409997036897976
+    },
+    {
+      "time": 899149.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5051645599287187,
+      "z": -0.4845707042238768
+    },
+    {
+      "time": 899199.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.48021294235713824,
+      "z": -0.509308874841878
+    },
+    {
+      "time": 899247.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.45538191237153924,
+      "z": -0.5316270439742882
+    },
+    {
+      "time": 899295.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.42940439713412537,
+      "z": -0.552864666359311
+    },
+    {
+      "time": 899342,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.40301438748869606,
+      "z": -0.5723455280484955
+    },
+    {
+      "time": 899399.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.3696349531540601,
+      "z": -0.5944493261892017
+    },
+    {
+      "time": 899449.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.3394017024587408,
+      "z": -0.6122144104544651
+    },
+    {
+      "time": 899498,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.3091962462678645,
+      "z": -0.6280108926554236
+    },
+    {
+      "time": 899543.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.28005501526438614,
+      "z": -0.6415365838557178
+    },
+    {
+      "time": 899589.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.25025849277750994,
+      "z": -0.6537359457707133
+    },
+    {
+      "time": 899649.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.2109412928239823,
+      "z": -0.6674606887163819
+    },
+    {
+      "time": 899698.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.17806331906891623,
+      "z": -0.6769737472030664
+    },
+    {
+      "time": 899745.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.14585524696622584,
+      "z": -0.6846358498738007
+    },
+    {
+      "time": 899791.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.11456411068620721,
+      "z": -0.690561412578692
+    },
+    {
+      "time": 899849.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.07427175382794135,
+      "z": -0.696048638087398
+    },
+    {
+      "time": 899899.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.039321111478588446,
+      "z": -0.6988947347005043
+    },
+    {
+      "time": 899947.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.005671757884266194,
+      "z": -0.6999770218817916
+    },
+    {
+      "time": 899995.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.027710937183676593,
+      "z": -0.6994512877680634
+    },
+    {
+      "time": 900043.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.061239791324628284,
+      "z": -0.6973160603044475
+    },
+    {
+      "time": 900090.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.09407268622480765,
+      "z": -0.6936500051945858
+    },
+    {
+      "time": 900149.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.13467322923511443,
+      "z": -0.686922936964101
+    },
+    {
+      "time": 900199.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.16897262384471298,
+      "z": -0.6792998251074653
+    },
+    {
+      "time": 900248.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.20217622357771306,
+      "z": -0.6701677212607711
+    },
+    {
+      "time": 900295.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.2337032016028977,
+      "z": -0.6598354443045291
+    },
+    {
+      "time": 900342.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.2642515234892908,
+      "z": -0.6482060878560064
+    },
+    {
+      "time": 900389.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.29416012874357017,
+      "z": -0.6351927413451496
+    },
+    {
+      "time": 900449.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.33184277649789545,
+      "z": -0.616344361283664
+    },
+    {
+      "time": 900496.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.36061385029919024,
+      "z": -0.5999647081057294
+    },
+    {
+      "time": 900542.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.38782103269231216,
+      "z": -0.5827476697520707
+    },
+    {
+      "time": 900599,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.4199979231300709,
+      "z": -0.5600015576464292
+    },
+    {
+      "time": 900649.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.4476767361391267,
+      "z": -0.5381315265990451
+    },
+    {
+      "time": 900699.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.4740126234495387,
+      "z": -0.5150370870944679
+    },
+    {
+      "time": 900744.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.4965557524593211,
+      "z": -0.4933886750823912
+    },
+    {
+      "time": 900790.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5190472610828749,
+      "z": -0.4696700339199487
+    },
+    {
+      "time": 900849.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5455316729784055,
+      "z": -0.43862876533280615
+    },
+    {
+      "time": 900899.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5670185889262316,
+      "z": -0.410475236539435
+    },
+    {
+      "time": 900946.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5856009781933889,
+      "z": -0.38349901478223664
+    },
+    {
+      "time": 900992.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6025450104750742,
+      "z": -0.35628571449272645
+    },
+    {
+      "time": 901040.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6188807546460345,
+      "z": -0.3270880791602695
+    },
+    {
+      "time": 901098.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6370328895836631,
+      "z": -0.29015357586748514
+    },
+    {
+      "time": 901150.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6512530023839848,
+      "z": -0.2566505929972606
+    },
+    {
+      "time": 901194.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6617749009555246,
+      "z": -0.22815341431875494
+    },
+    {
+      "time": 901240.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6715662227562289,
+      "z": -0.1974811597417106
+    },
+    {
+      "time": 901290.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6806786341016163,
+      "z": -0.16332971890491318
+    },
+    {
+      "time": 901349.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6890512508960184,
+      "z": -0.12332223497258021
+    },
+    {
+      "time": 901398.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6943181116071182,
+      "z": -0.08900763952788152
+    },
+    {
+      "time": 901446.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6977724284046174,
+      "z": -0.05579998349751557
+    },
+    {
+      "time": 901493.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6996235143955268,
+      "z": -0.022955132429414674
+    },
+    {
+      "time": 901540.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6999313906018723,
+      "z": 0.009800431119565392
+    },
+    {
+      "time": 901599,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6981509085337038,
+      "z": 0.050845933107416336
+    },
+    {
+      "time": 901649.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6947200152236386,
+      "z": 0.08581433707526546
+    },
+    {
+      "time": 901696.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6899092097256442,
+      "z": 0.11842838483968754
+    },
+    {
+      "time": 901741.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6838534331890498,
+      "z": 0.1494807075028406
+    },
+    {
+      "time": 901789.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6758752507569101,
+      "z": 0.1821884886986108
+    },
+    {
+      "time": 901849.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.663800975301901,
+      "z": 0.22218970540563965
+    },
+    {
+      "time": 901896.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6525529014126653,
+      "z": 0.25332728012970146
+    },
+    {
+      "time": 901942.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6401287278568897,
+      "z": 0.28325820689314557
+    },
+    {
+      "time": 901991.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6257375258226682,
+      "z": 0.3137714913393593
+    },
+    {
+      "time": 902039.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6098241434000023,
+      "z": 0.34367792208178477
+    },
+    {
+      "time": 902098.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5883461543866426,
+      "z": 0.37927404685589655
+    },
+    {
+      "time": 902149.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5685325859842078,
+      "z": 0.4083756832551485
+    },
+    {
+      "time": 902195.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5490656990062934,
+      "z": 0.4341967965965783
+    },
+    {
+      "time": 902242.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5280136765273074,
+      "z": 0.45956670614842837
+    },
+    {
+      "time": 902289.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5057421255144685,
+      "z": 0.48396787339668274
+    },
+    {
+      "time": 902350.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.47545189720037373,
+      "z": 0.5137562587925962
+    },
+    {
+      "time": 902398.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.44998540481417415,
+      "z": 0.5362025134724974
+    },
+    {
+      "time": 902445.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.424407588509603,
+      "z": 0.5566670448441002
+    },
+    {
+      "time": 902492.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.39801556192498155,
+      "z": 0.5758329727147804
+    },
+    {
+      "time": 902540.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.3698089050448405,
+      "z": 0.5943411257430669
+    },
+    {
+      "time": 902598.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.33448866125249466,
+      "z": 0.6149124616508547
+    },
+    {
+      "time": 902639.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.3091288297791116,
+      "z": 0.6280440801403967
+    },
+    {
+      "time": 902692.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.2754883575130763,
+      "z": 0.6435108117776634
+    },
+    {
+      "time": 902740.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.24422879671649092,
+      "z": 0.6560124197409793
+    },
+    {
+      "time": 902800.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.20445218376221877,
+      "z": 0.6694768887384089
+    },
+    {
+      "time": 902849.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.17168700737127718,
+      "z": 0.6786188705745626
+    },
+    {
+      "time": 902895.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.14016277237780853,
+      "z": 0.6858238820858943
+    },
+    {
+      "time": 902942.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.1078552993578079,
+      "z": 0.6916409721816931
+    },
+    {
+      "time": 902991.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.07391860648980164,
+      "z": 0.6960862300136427
+    },
+    {
+      "time": 903039.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.040573923773026536,
+      "z": 0.6988231226209252
+    },
+    {
+      "time": 903099.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.001543321316621955,
+      "z": 0.6999982986831566
+    },
+    {
+      "time": 903145.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.03400992789511822,
+      "z": 0.6991733152835345
+    },
+    {
+      "time": 903193.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.06737884085997504,
+      "z": 0.6967496622204894
+    },
+    {
+      "time": 903241.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.10059383326441983,
+      "z": 0.6927343507501054
+    },
+    {
+      "time": 903300.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.14140353576637493,
+      "z": 0.6855691358811068
+    },
+    {
+      "time": 903351.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.17589754953277537,
+      "z": 0.677539705160048
+    },
+    {
+      "time": 903395.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.20552943687418354,
+      "z": 0.6691469573854318
+    },
+    {
+      "time": 903441.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.2363455072436368,
+      "z": 0.6588936190355374
+    },
+    {
+      "time": 903499.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.27388483666008573,
+      "z": 0.6441949210042548
+    },
+    {
+      "time": 903550.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.3066830865850447,
+      "z": 0.6292419919257375
+    },
+    {
+      "time": 903599.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.33701280817554496,
+      "z": 0.6135326944227449
+    },
+    {
+      "time": 903645,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.364629879557011,
+      "z": 0.5975324685188577
+    },
+    {
+      "time": 903691.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.3921269674924832,
+      "z": 0.5798589840341779
+    },
+    {
+      "time": 903748.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.42452419704531025,
+      "z": 0.556578122210202
+    },
+    {
+      "time": 903800.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.4529327643432875,
+      "z": 0.5337151965087259
+    },
+    {
+      "time": 903849,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.4781218431424252,
+      "z": 0.5112724353122219
+    },
+    {
+      "time": 903896.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5017612639813662,
+      "z": 0.4880938782322737
+    },
+    {
+      "time": 903942.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5239535037357851,
+      "z": 0.46419039835286835
+    },
+    {
+      "time": 903999,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5491566481469807,
+      "z": 0.4340817616486244
+    },
+    {
+      "time": 904039.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5664463894327816,
+      "z": 0.4112644987092437
+    },
+    {
+      "time": 904099.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.589786723623659,
+      "z": 0.3770299996515788
+    },
+    {
+      "time": 904146.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6068493107339114,
+      "z": 0.3489038751028379
+    },
+    {
+      "time": 904192.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6224115330712179,
+      "z": 0.3203184095551428
+    },
+    {
+      "time": 904240.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6371510297461324,
+      "z": 0.28989405874119434
+    },
+    {
+      "time": 904289.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6503785295215445,
+      "z": 0.2588585875287768
+    },
+    {
+      "time": 904349.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6647523333669177,
+      "z": 0.21932700536695915
+    },
+    {
+      "time": 904398.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6746971810302502,
+      "z": 0.18650392464994833
+    },
+    {
+      "time": 904445,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6826836393180589,
+      "z": 0.15473541484563427
+    },
+    {
+      "time": 904490.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.689064485123691,
+      "z": 0.12324826709216907
+    },
+    {
+      "time": 904550.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6951904574808908,
+      "z": 0.0819159802938944
+    },
+    {
+      "time": 904598.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6983347173432822,
+      "z": 0.04825580330984131
+    },
+    {
+      "time": 904645.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.699826087109181,
+      "z": 0.015602813895350573
+    },
+    {
+      "time": 904693.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6997775992286415,
+      "z": -0.017644024988614893
+    },
+    {
+      "time": 904741,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6981301387034823,
+      "z": -0.051130318147422055
+    },
+    {
+      "time": 904789.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6948473323292712,
+      "z": -0.08477726555448294
+    },
+    {
+      "time": 904848.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6885764570068919,
+      "z": -0.12594626971782813
+    },
+    {
+      "time": 904897.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.68156513282898,
+      "z": -0.1595900050498615
+    },
+    {
+      "time": 904945.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6731803438442349,
+      "z": -0.19190681244228328
+    },
+    {
+      "time": 904992.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.663465304473168,
+      "z": -0.22319003060245854
+    },
+    {
+      "time": 905040,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6520939857355935,
+      "z": -0.25450625486904555
+    },
+    {
+      "time": 905098.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6360399122815152,
+      "z": -0.2923238443660085
+    },
+    {
+      "time": 905148.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6205701632525003,
+      "z": -0.3238713826208871
+    },
+    {
+      "time": 905196.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.6043155462179446,
+      "z": -0.353274285222272
+    },
+    {
+      "time": 905243.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5872790837041706,
+      "z": -0.3809242416066347
+    },
+    {
+      "time": 905290.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5684887450498763,
+      "z": -0.4084367108275364
+    },
+    {
+      "time": 905348.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5438567653602757,
+      "z": -0.440703776670745
+    },
+    {
+      "time": 905399.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.5209173449740437,
+      "z": -0.4675950381528798
+    },
+    {
+      "time": 905445.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.4987171859798583,
+      "z": -0.49120379518925894
+    },
+    {
+      "time": 905492.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.4752425809922667,
+      "z": -0.5139498897867464
+    },
+    {
+      "time": 905539.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.4503566994165862,
+      "z": -0.5358907008808779
+    },
+    {
+      "time": 905598.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.4179177163821793,
+      "z": -0.561555680528569
+    },
+    {
+      "time": 905647.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.38991088794916656,
+      "z": -0.5813514422951855
+    },
+    {
+      "time": 905693.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.3630051360748819,
+      "z": -0.5985209028791363
+    },
+    {
+      "time": 905740.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.33442265065077154,
+      "z": -0.6149483642808654
+    },
+    {
+      "time": 905789.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.30377471913972703,
+      "z": -0.6306511872751687
+    },
+    {
+      "time": 905848.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.26618880377905296,
+      "z": -0.6474129445282021
+    },
+    {
+      "time": 905897.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.23448857450177926,
+      "z": -0.6595567514839974
+    },
+    {
+      "time": 905943.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.20357677106021116,
+      "z": -0.669743606378365
+    },
+    {
+      "time": 905990.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.17222486305525764,
+      "z": -0.6784825690801479
+    },
+    {
+      "time": 906040.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.13809963165569575,
+      "z": -0.6862422981254953
+    },
+    {
+      "time": 906098.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.09753316560838811,
+      "z": -0.6931718990311182
+    },
+    {
+      "time": 906147.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.0638825264164367,
+      "z": -0.6970789215136642
+    },
+    {
+      "time": 906195,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": -0.03057180772692836,
+      "z": -0.6993320846152474
+    },
+    {
+      "time": 906242.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.0026684585827588796,
+      "z": -0.6999949137878018
+    },
+    {
+      "time": 906291.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.03681147700849387,
+      "z": -0.6990314121414382
+    },
+    {
+      "time": 906349.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.07727067161745269,
+      "z": -0.6957221020693447
+    },
+    {
+      "time": 906396.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.1099413751069565,
+      "z": -0.6913124431395629
+    },
+    {
+      "time": 906443.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.14216261142896844,
+      "z": -0.6854121328891808
+    },
+    {
+      "time": 906499.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.1802351407818775,
+      "z": -0.6763987684992757
+    },
+    {
+      "time": 906551.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.21514840470059163,
+      "z": -0.6661164792697973
+    },
+    {
+      "time": 906599.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.24705841257010497,
+      "z": -0.6549520141035828
+    },
+    {
+      "time": 906644.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.27639983222125103,
+      "z": -0.6431198432236904
+    },
+    {
+      "time": 906692.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.3070022907444223,
+      "z": -0.629086316396786
+    },
+    {
+      "time": 906740.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.33646500184438805,
+      "z": -0.6138332856190318
+    },
+    {
+      "time": 906800.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.3727267030346498,
+      "z": -0.5925156578900848
+    },
+    {
+      "time": 906849.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.4013009846349691,
+      "z": -0.5735481843149748
+    },
+    {
+      "time": 906895.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.4271949451062911,
+      "z": -0.5545308637719211
+    },
+    {
+      "time": 906941.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.4522424772624221,
+      "z": -0.5343002355975034
+    },
+    {
+      "time": 906999,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.4824033394212666,
+      "z": -0.5072346775558727
+    },
+    {
+      "time": 907050.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5079711295389757,
+      "z": -0.4816277935863929
+    },
+    {
+      "time": 907094.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5287101577409857,
+      "z": -0.45871239250606005
+    },
+    {
+      "time": 907140.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5491164265563673,
+      "z": -0.43413264112016
+    },
+    {
+      "time": 907199,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5735593639518799,
+      "z": -0.40128500597843797
+    },
+    {
+      "time": 907248.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5927867934101588,
+      "z": -0.3722953364715996
+    },
+    {
+      "time": 907296.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6097611849369825,
+      "z": -0.3437896120365579
+    },
+    {
+      "time": 907343,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6252085119126007,
+      "z": -0.3148242630929697
+    },
+    {
+      "time": 907390.3999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6394233794135076,
+      "z": -0.2848468744069513
+    },
+    {
+      "time": 907439.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6527343287214414,
+      "z": -0.25285943942943706
+    },
+    {
+      "time": 907498.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.666508627239325,
+      "z": -0.21393047893077444
+    },
+    {
+      "time": 907550.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6766195619167222,
+      "z": -0.1794044827523069
+    },
+    {
+      "time": 907595.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6840348208735775,
+      "z": -0.14864845721517816
+    },
+    {
+      "time": 907643,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.690309832443164,
+      "z": -0.1160703891278511
+    },
+    {
+      "time": 907689.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6950008256248859,
+      "z": -0.0835095945429441
+    },
+    {
+      "time": 907748.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6987114938076103,
+      "z": -0.04245289649879749
+    },
+    {
+      "time": 907801.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6999748063725847,
+      "z": -0.005868894934018968
+    },
+    {
+      "time": 907839.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.699684692498311,
+      "z": 0.021007881462537365
+    },
+    {
+      "time": 907894.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6974539719105285,
+      "z": 0.0596486132800059
+    },
+    {
+      "time": 907940.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6939733270628706,
+      "z": 0.09165708551601419
+    },
+    {
+      "time": 907998.6999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6875195926364385,
+      "z": 0.13159334991186125
+    },
+    {
+      "time": 908049.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6798673435446,
+      "z": 0.16667451869319688
+    },
+    {
+      "time": 908096.5,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6713650689705091,
+      "z": 0.19816393255641537
+    },
+    {
+      "time": 908144.6000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6610605700739706,
+      "z": 0.23021494889228403
+    },
+    {
+      "time": 908191.8000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6494622268211847,
+      "z": 0.26114903011971546
+    },
+    {
+      "time": 908239.3000000119,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6363297751759196,
+      "z": 0.2916923331604098
+    },
+    {
+      "time": 908289.1000000238,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6210206019420779,
+      "z": 0.3230068295926561
+    },
+    {
+      "time": 908348.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.6006062374478515,
+      "z": 0.3595443610164606
+    },
+    {
+      "time": 908399.1999999881,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0.5817691475310656,
+      "z": 0.3892873732616781
+    },
+    {
+      "time": 908440.8999999762,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0,
+      "z": 0
+    },
+    {
+      "time": 959333.5,
+      "type": "clear",
+      "held": [],
+      "focused": true,
+      "hidden": false
+    }
+  ]
+}

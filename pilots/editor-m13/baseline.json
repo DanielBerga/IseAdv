@@ -1,0 +1,14 @@
+{
+  "preparedAt": "2026-10-28T14:46:03.355Z",
+  "source": "content/regions/technical.json",
+  "backup": "pilots/editor-m13/source-before.json",
+  "sourceHash": "c847172fdc57738c19f849d8dd43cbe1c4c706fac4c89e9872df295e0a47ff31",
+  "scopeIds": {
+    "collider": "block-east",
+    "decoration": "marker-a"
+  },
+  "stage": "Demonstração concluída: salvo/reaberto no Editor real; patch validado aplicado; duas sessões verificadas",
+  "project": "pilots/editor-m13/project/project.bjseditor",
+  "unitConvention": "100 unidades do Editor por metro",
+  "resultHash": "02485196146c00ede6f111cb71a1a74a6e26cdbb78d4f9c928d7145749d719ce"
+}

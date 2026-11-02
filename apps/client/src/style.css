@@ -1,0 +1,35 @@
+:root { font-family: "Segoe UI", system-ui, sans-serif; color: #e7edf1; background: #111a23; font-synthesis: none; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { padding: 20px 28px 14px; border-bottom: 1px solid #30414e; }
+h1 { font-size: clamp(20px, 3vw, 28px); letter-spacing: .08em; margin: 4px 0; }
+.eyebrow { font-size: 11px; letter-spacing: .18em; color: #9edbc6; margin: 0; }
+main { display: grid; grid-template-columns: 290px minmax(0, 1fr); align-items: start; gap: 16px; padding: 20px; max-width: 1800px; margin: auto; }
+.panel { background: #1b2935; border: 1px solid #354552; border-radius: 10px; padding: 20px; }
+h2 { font-size: 21px; margin: 0 0 10px; } h3 { font-size: 14px; margin: 22px 0 8px; }
+p, li, dd, dt, label { font-size: 14px; line-height: 1.5; } p, dt { color: #b8c8d2; }
+form { display: grid; gap: 9px; margin-top: 22px; }
+input, button { font: inherit; border-radius: 6px; padding: 10px 12px; min-height: 44px; }
+input { min-width: 0; border: 1px solid #647c8e; background: #111d28; color: #fff; }
+button { border: 0; color: #10251e; background: #a2dfc7; cursor: pointer; font-weight: 650; }
+button:disabled { opacity: .5; cursor: wait; } :focus-visible { outline: 3px solid #f5cf85; outline-offset: 3px; }
+#leave { width: 100%; margin-top: 12px; background: #d6e0e5; }
+[hidden] { display: none !important; } #error { color: #ffb9b0; overflow-wrap: anywhere; }
+dl { display: grid; gap: 4px; } dd { margin: 0 0 8px; overflow-wrap: anywhere; font-family: monospace; }
+ul, ol { padding-left: 19px; } li { margin: 6px 0; overflow-wrap: anywhere; }
+.viewport { position: relative; height: clamp(400px, 70vh, 720px); overflow: hidden; border: 1px solid #354552; border-radius: 10px; background: #253c4b; }
+canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.scene-info { position: absolute; top: 16px; left: 16px; right: 16px; display: flex; gap: 10px; flex-wrap: wrap; pointer-events: none; }
+.scene-info span, .hint { background: #14212ce8; border: 1px solid #5b7280; border-radius: 6px; padding: 8px 12px; font-size: 12px; color: #e7edf1; }
+.hint { position: absolute; bottom: 12px; left: 16px; right: 16px; pointer-events: none; margin: 0; width: fit-content; }
+footer { padding: 0 24px 20px; color: #9aaeba; font-size: 12px; text-align: center; }
+#chat-messages { max-height: 180px; overflow-y: auto; padding: 0; list-style: none; }
+#chat-messages li { padding: 6px; background: #111d28; border-radius: 4px; white-space: pre-wrap; }
+.diagnostics { margin: 0 20px 20px; display: grid; gap: 12px; }
+pre { font-size: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
+#measurement-report { max-height: 240px; overflow: auto; }
+select { font: inherit; padding: 10px; border: 1px solid #647c8e; border-radius: 6px; background: #111d28; color: #fff; }
+summary { cursor: pointer; padding: 10px 0; }
+@media (max-width: 800px) { main { grid-template-columns: 1fr; padding: 12px; } .viewport { height: 400px; } }
+
+#adventure-hud {position:absolute;left:16px;right:16px;top:62px;max-width:600px;padding:14px 18px;background:#173a44ed;border:1px solid #c6b581;border-radius:8px;pointer-events:none} #adventure-hud strong{font-size:15px;color:#fae5af} #adventure-hud p{margin:7px 0;font-size:13px;color:#d6eae1} #ability-status{font-size:13px;color:#9de5d2} #adventure-hud.hurt{border:2px solid #ed714c} .adventure .viewport{height:calc(100vh - 155px);min-height:540px} .adventure .scene-info #graphics,.adventure .scene-info #position{display:none} .adventure .hint{font-size:11px} @media(max-width:800px){.adventure main{display:flex;flex-direction:column}.adventure .viewport{order:-1;width:100%;height:72vh;min-height:520px}.adventure .panel{width:100%}#adventure-hud{top:55px;padding:10px;max-width:none}}

@@ -1,0 +1,50 @@
+{
+  "name": "isekai-adventures",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/shared",
+    "apps/server",
+    "apps/client"
+  ],
+  "engines": {
+    "node": ">=24.0.0 <25",
+    "npm": ">=11 <13"
+  },
+  "scripts": {
+    "dev": "npm run content:build && concurrently --kill-others -n server,client \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "npm run dev -w @isekai/server",
+    "dev:client": "npm run dev -w @isekai/client",
+    "typecheck": "npm run content:build && npm run typecheck --workspaces && tsc -p tsconfig.tests.json",
+    "build": "npm run content:build && npm run build --workspaces",
+    "test": "npm run content:build && node --import tsx --test tests/*.test.ts",
+    "test:load": "npm run content:build && node --import tsx scripts/load-test.ts",
+    "lab:m06": "node --import tsx scripts/m06-lab.ts",
+    "package:local": "npm run typecheck && npm run build && node scripts/package.mjs",
+    "start:server": "npm run start -w @isekai/server",
+    "preview:client": "npm run preview -w @isekai/client",
+    "content:build": "npm run build -w @isekai/shared && node --import tsx scripts/content-build.ts",
+    "asset:test": "node scripts/create-test-glb.mjs",
+    "editor:prepare": "node --import tsx scripts/editor-pilot-cli.ts prepare",
+    "editor:preview": "node --import tsx scripts/editor-pilot-cli.ts preview",
+    "editor:apply": "node --import tsx scripts/editor-pilot-cli.ts apply",
+    "editor:revert-preview": "node --import tsx scripts/editor-pilot-cli.ts revert-preview",
+    "editor:revert": "node --import tsx scripts/editor-pilot-cli.ts revert",
+    "world:edit": "node --import tsx scripts/world-cli.ts edit",
+    "world:preview": "node --import tsx scripts/world-cli.ts preview",
+    "world:apply": "node --import tsx scripts/world-cli.ts apply",
+    "world:status": "node --import tsx scripts/world-cli.ts status",
+    "world:undo": "node --import tsx scripts/world-cli.ts undo",
+    "world:add": "node --import tsx scripts/world-cli.ts add",
+    "world:duplicate": "node --import tsx scripts/world-cli.ts duplicate",
+    "world:remove": "node --import tsx scripts/world-cli.ts remove"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "concurrently": "10.0.6",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vite": "8.3.5"
+  }
+}

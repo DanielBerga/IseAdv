@@ -1,0 +1,71 @@
+container adventure-hud
+				81 text Supere a sentinela com o Pulso do Eco. Escape das marcas usando Espaço.
+				82 text F · Pulso na direção da câmera | Espaço · escapar da marca laranja
+				83 text Vida 100/100 · Espaço: dash pronto · F: 2.6s · Sentinela 150/180
+				84 text Eco atingiu a sentinela. Saia do círculo antes do impacto!
+			58 container
+				59 text WASD para mover · Arraste para girar · Roda para aproximar
+				60 text Clique na cena para jogar · Espaço: dash · E: interagir · F: poder
+	61 text Protótipo experimental original · Direção D como referência · Progresso apenas nesta sessão.
+
+The focused UI element is 51 image Description: Região 3D com personagens provisórios, ID: scene
+
+container adventure-hud
+				81 text Supere a sentinela com o Pulso do Eco. Escape das marcas usando Espaço.
+				82 text F · Pulso na direção da câmera | Espaço · escapar da marca laranja
+				83 text Vida 100/100 · Espaço: 0.0s · F: 2.6s · Sentinela 120/180
+				84 text Eco atingiu a sentinela. Saia do círculo antes do impacto!
+			58 container
+				59 text WASD para mover · Arraste para girar · Roda para aproximar
+				60 text Clique na cena para jogar · Espaço: dash · E: interagir · F: poder
+	61 text Protótipo experimental original · Direção D como referência · Progresso apenas nesta sessão.
+
+The focused UI element is 51 image Description: Região 3D com personagens provisórios, ID: scene
+
+container adventure-hud
+				81 text Supere a sentinela com o Pulso do Eco. Escape das marcas usando Espaço.
+				82 text F · Pulso na direção da câmera | Espaço · escapar da marca laranja
+				83 text Vida 100/100 · Espaço: 0.8s · F: 2.6s · Sentinela 90/180
+				84 text Eco atingiu a sentinela. Saia do círculo antes do impacto!
+			58 container
+				59 text WASD para mover · Arraste para girar · Roda para aproximar
+				60 text Clique na cena para jogar · Espaço: dash · E: interagir · F: poder
+	61 text Protótipo experimental original · Direção D como referência · Progresso apenas nesta sessão.
+
+The focused UI element is 51 image Description: Região 3D com personagens provisórios, ID: scene
+
+container adventure-hud
+				81 text Supere a sentinela com o Pulso do Eco. Escape das marcas usando Espaço.
+				82 text F · Pulso na direção da câmera | Espaço · escapar da marca laranja
+				83 text Vida 100/100 · Espaço: 0.9s · F: 2.6s · Sentinela 60/180
+				84 text Eco atingiu a sentinela. Saia do círculo antes do impacto!
+			58 container
+				59 text WASD para mover · Arraste para girar · Roda para aproximar
+				60 text Clique na cena para jogar · Espaço: dash · E: interagir · F: poder
+	61 text Protótipo experimental original · Direção D como referência · Progresso apenas nesta sessão.
+
+The focused UI element is 51 image Description: Região 3D com personagens provisórios, ID: scene
+
+container adventure-hud
+				81 text Supere a sentinela com o Pulso do Eco. Escape das marcas usando Espaço.
+				82 text F · Pulso na direção da câmera | Espaço · escapar da marca laranja
+				83 text Vida 100/100 · Espaço: 0.8s · F: 2.6s · Sentinela 30/180
+				84 text Eco atingiu a sentinela. Saia do círculo antes do impacto!
+			58 container
+				59 text WASD para mover · Arraste para girar · Roda para aproximar
+				60 text Clique na cena para jogar · Espaço: dash · E: interagir · F: poder
+	61 text Protótipo experimental original · Direção D como referência · Progresso apenas nesta sessão.
+
+The focused UI element is 51 image Description: Região 3D com personagens provisórios, ID: scene
+
+container adventure-hud
+				81 text Sentinela superada. Volte ao farol do átrio e pressione E.
+				82 text Farol do átrio: sudoeste (estandarte azul)
+				83 text Vida 100/100 · Espaço: 0.8s · F: 2.6s
+				84 text Sentinela superada! Volte ao farol do átrio e pressione E.
+			58 container
+				59 text WASD para mover · Arraste para girar · Roda para aproximar
+				60 text Clique na cena para jogar · Espaço: dash · E: interagir · F: poder
+	61 text Protótipo experimental original · Direção D como referência · Progresso apenas nesta sessão.
+
+The focused UI element is 51 image Description: Região 3D com personagens provisórios, ID: scene

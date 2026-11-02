@@ -1,0 +1,92 @@
+{
+  "capturedAt": "2026-10-27T04:39:50.216Z",
+  "build": "production",
+  "durationWallMs": 30006.899999976158,
+  "activeIntervalMs": 29982.299999952316,
+  "excludedFrames": 2,
+  "frameIntervals": {
+    "samples": 1797,
+    "meanMs": 16.684641068420877,
+    "p50Ms": 16.69999998807907,
+    "p95Ms": 18.399999976158142,
+    "p99Ms": 21.600000023841858,
+    "fps": 59.935361863594785,
+    "over50Ms": 0
+  },
+  "cpuRender": {
+    "samples": 1797,
+    "meanMs": 0.7953255430618524,
+    "p95Ms": 1.4000000357627869,
+    "p99Ms": 2.399999976158142
+  },
+  "initial": {
+    "width": 1265,
+    "height": 718,
+    "realVisitors": 2,
+    "localTestFigures": 28,
+    "drawFigures": 30,
+    "quality": "auto",
+    "scale": 1,
+    "gl": {
+      "vendor": "Google Inc. (Intel)",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004628) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "camera": {
+      "radius": 24,
+      "distance": 24,
+      "x": 1.05420940868275e-15,
+      "z": -17.216546181588548,
+      "targetX": 0,
+      "targetZ": 0
+    }
+  },
+  "final": {
+    "width": 1265,
+    "height": 718,
+    "realVisitors": 2,
+    "localTestFigures": 28,
+    "drawFigures": 30,
+    "quality": "auto",
+    "scale": 1,
+    "gl": {
+      "vendor": "Google Inc. (Intel)",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004628) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "camera": {
+      "radius": 24,
+      "distance": 24,
+      "x": 1.05420940868275e-15,
+      "z": -17.216546181588548,
+      "targetX": 0,
+      "targetZ": 0
+    }
+  },
+  "resolutionRange": {
+    "minWidth": 1265,
+    "minHeight": 718,
+    "maxWidth": 1265,
+    "maxHeight": 718
+  },
+  "maxRealVisitors": 2,
+  "connection": {
+    "roomId": "2oirneTI9",
+    "online": true,
+    "rttMs": 0.699999988079071
+  },
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+  "viewport": {
+    "width": 1628,
+    "height": 1040,
+    "dpr": 1
+  },
+  "bundle": "/assets/index-DysmwXf5.js",
+  "jsHeap": {
+    "usedBytes": 13512399,
+    "totalBytes": 15300239,
+    "limitBytes": 4251189248,
+    "scope": "Heap JavaScript informado pelo navegador; não mede GPU, processo total ou RAM do sistema."
+  },
+  "conditions": "Somente frames com documento visível e foco são incluídos. Intervalo entre frames é tempo de agendamento, CPU render é medido em torno de scene.render; nenhum mede tempo de GPU diretamente. Figuras locais extras são teste gráfico, sem simular jogadores de rede."
+}

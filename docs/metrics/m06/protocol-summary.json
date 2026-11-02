@@ -1,0 +1,65 @@
+{
+  "startedAt": "2026-10-28T03:41:28.406Z",
+  "endedAt": "2026-10-28T03:46:28.827Z",
+  "clients": 30,
+  "requestedMovementMs": 300000,
+  "durationMs": 300421.3789,
+  "rtt": {
+    "samples": 17783,
+    "meanMs": 157.2355578473816,
+    "p95Ms": 159.73550000000978,
+    "p99Ms": 170.2100000000064
+  },
+  "unexpectedDisconnects": 0,
+  "pingTimeouts": 0,
+  "canonicalSnapshotsEqual": true,
+  "canonicalDistanceUnits": {
+    "min": 1183.0346192916263,
+    "max": 1198.2500014713912
+  },
+  "canonicalMovementUpdates": {
+    "min": 4747,
+    "max": 4793
+  },
+  "server": {
+    "pid": 30340,
+    "samples": 60,
+    "rssBytes": {
+      "first": 82964480,
+      "last": 98476032,
+      "min": 82964480,
+      "maxSampled": 98476032
+    },
+    "heapUsedBytes": {
+      "first": 22344192,
+      "last": 24674328,
+      "min": 19327192,
+      "maxSampled": 27736072
+    }
+  },
+  "harness": {
+    "samples": 31,
+    "rssBytes": {
+      "first": 109146112,
+      "last": 122007552,
+      "min": 99770368,
+      "maxSampled": 122007552
+    },
+    "heapUsedBytes": {
+      "first": 22822952,
+      "last": 35011888,
+      "min": 22822952,
+      "maxSampled": 35011888
+    },
+    "eventLoopMs": {
+      "mean": 15.653575623970818,
+      "p95": 16.908287,
+      "max": 24.821759
+    },
+    "cpuMs": {
+      "user": 12281,
+      "system": 4141
+    }
+  },
+  "scope": "Servidor compilado em processo diferente do harness, ambos no mesmo notebook. Timer solicitado de 50 ms; taxa efetiva de envio não instrumentada. Atualizações canônicas observadas não equivalem a taxa de comandos. Memória é amostrada, não pico absoluto nem prova de vazamento."
+}

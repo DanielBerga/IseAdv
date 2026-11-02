@@ -1,0 +1,131 @@
+{
+  "method": "Uma sequência de 8,05 s por perfil, onset de 0,02 unidade; canônica = último snapshot recebido e atrasado. Simulação local, não internet.",
+  "results": [
+    {
+      "profile": {
+        "addedRttMs": 0,
+        "perDirectionMs": 0,
+        "jitterPerDirectionMs": 0,
+        "seed": 6006
+      },
+      "before": {
+        "responseMs": 82.60000002384186,
+        "observedRttMs": 1.6444444523917303,
+        "finalErrorUnits": 4.449557262054371e-16,
+        "postStopTravelUnits": 0.4063701249929746
+      },
+      "after": {
+        "responseMs": 34.19999998807907,
+        "observedRttMs": 1.9000000092718337,
+        "finalErrorUnits": 4.440892098549873e-16,
+        "postStopTravelUnits": 0.12288106472419624,
+        "p95DeviationFromDelayedCanonicalUnits": 0.5693287491975602
+      }
+    },
+    {
+      "profile": {
+        "addedRttMs": 50,
+        "perDirectionMs": 25,
+        "jitterPerDirectionMs": 0,
+        "seed": 6006
+      },
+      "before": {
+        "responseMs": 175.30000001192093,
+        "observedRttMs": 65.60000000397365,
+        "finalErrorUnits": 4.440892162381818e-16,
+        "postStopTravelUnits": 0.8971842178196676
+      },
+      "after": {
+        "responseMs": 17.69999998807907,
+        "observedRttMs": 62.788888884915245,
+        "finalErrorUnits": 4.440892098523896e-16,
+        "postStopTravelUnits": 0.0837199187054458,
+        "p95DeviationFromDelayedCanonicalUnits": 0.9942429392510032
+      }
+    },
+    {
+      "profile": {
+        "addedRttMs": 100,
+        "perDirectionMs": 50,
+        "jitterPerDirectionMs": 0,
+        "seed": 6006
+      },
+      "before": {
+        "responseMs": 233.5,
+        "observedRttMs": 122.90000000927184,
+        "finalErrorUnits": 4.440892234055976e-16,
+        "postStopTravelUnits": 1.0814393093481696
+      },
+      "after": {
+        "responseMs": 48.09999996423721,
+        "observedRttMs": 120.55555554893282,
+        "finalErrorUnits": 4.440892098551307e-16,
+        "postStopTravelUnits": 0.12521238881868524,
+        "p95DeviationFromDelayedCanonicalUnits": 1.1243234768100099
+      }
+    },
+    {
+      "profile": {
+        "addedRttMs": 150,
+        "perDirectionMs": 75,
+        "jitterPerDirectionMs": 0,
+        "seed": 6006
+      },
+      "before": {
+        "responseMs": 290.80000001192093,
+        "observedRttMs": 158.16250000149012,
+        "finalErrorUnits": 2.22045298555656e-16,
+        "postStopTravelUnits": 1.4118411576087948
+      },
+      "after": {
+        "responseMs": 23.5,
+        "observedRttMs": 163.6666666732894,
+        "finalErrorUnits": 4.440892098523221e-16,
+        "postStopTravelUnits": 0.12417201005797594,
+        "p95DeviationFromDelayedCanonicalUnits": 1.3773476310600237
+      }
+    },
+    {
+      "profile": {
+        "addedRttMs": 250,
+        "perDirectionMs": 125,
+        "jitterPerDirectionMs": 0,
+        "seed": 6006
+      },
+      "before": {
+        "responseMs": 349.60000002384186,
+        "observedRttMs": 268.08750001341105,
+        "finalErrorUnits": 4.441151300012547e-16,
+        "postStopTravelUnits": 1.910750171947553
+      },
+      "after": {
+        "responseMs": 34,
+        "observedRttMs": 279.1625000163913,
+        "finalErrorUnits": 4.440892098550841e-16,
+        "postStopTravelUnits": 0.12465500913375477,
+        "p95DeviationFromDelayedCanonicalUnits": 1.9722458874310584
+      }
+    },
+    {
+      "profile": {
+        "addedRttMs": 150,
+        "perDirectionMs": 75,
+        "jitterPerDirectionMs": 15,
+        "seed": 6006
+      },
+      "before": {
+        "responseMs": 249.4000000357628,
+        "observedRttMs": 172.1555555595292,
+        "finalErrorUnits": 4.47545209131181e-16,
+        "postStopTravelUnits": 1.6057095132887444
+      },
+      "after": {
+        "responseMs": 54.39999997615814,
+        "observedRttMs": 179.67500001192093,
+        "finalErrorUnits": 4.440892098601416e-16,
+        "postStopTravelUnits": 0.25706649653521413,
+        "p95DeviationFromDelayedCanonicalUnits": 1.4431873468006184
+      }
+    }
+  ]
+}

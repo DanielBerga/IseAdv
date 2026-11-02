@@ -1,0 +1,1229 @@
+{
+  "formatVersion": 2,
+  "id": "garden-echo-prototype",
+  "bounds": {
+    "width": 88,
+    "depth": 104
+  },
+  "spawns": [
+    {
+      "id": "spawn-01",
+      "x": -21.5,
+      "z": -29
+    },
+    {
+      "id": "spawn-02",
+      "x": -20.1,
+      "z": -29
+    },
+    {
+      "id": "spawn-03",
+      "x": -18.7,
+      "z": -29
+    },
+    {
+      "id": "spawn-04",
+      "x": -17.3,
+      "z": -29
+    },
+    {
+      "id": "spawn-05",
+      "x": -15.9,
+      "z": -29
+    },
+    {
+      "id": "spawn-06",
+      "x": -14.5,
+      "z": -29
+    },
+    {
+      "id": "spawn-07",
+      "x": -21.5,
+      "z": -30.3
+    },
+    {
+      "id": "spawn-08",
+      "x": -20.1,
+      "z": -30.3
+    },
+    {
+      "id": "spawn-09",
+      "x": -18.7,
+      "z": -30.3
+    },
+    {
+      "id": "spawn-10",
+      "x": -17.3,
+      "z": -30.3
+    },
+    {
+      "id": "spawn-11",
+      "x": -15.9,
+      "z": -30.3
+    },
+    {
+      "id": "spawn-12",
+      "x": -14.5,
+      "z": -30.3
+    },
+    {
+      "id": "spawn-13",
+      "x": -21.5,
+      "z": -31.6
+    },
+    {
+      "id": "spawn-14",
+      "x": -20.1,
+      "z": -31.6
+    },
+    {
+      "id": "spawn-15",
+      "x": -18.7,
+      "z": -31.6
+    },
+    {
+      "id": "spawn-16",
+      "x": -17.3,
+      "z": -31.6
+    },
+    {
+      "id": "spawn-17",
+      "x": -15.9,
+      "z": -31.6
+    },
+    {
+      "id": "spawn-18",
+      "x": -14.5,
+      "z": -31.6
+    },
+    {
+      "id": "spawn-19",
+      "x": -21.5,
+      "z": -32.9
+    },
+    {
+      "id": "spawn-20",
+      "x": -20.1,
+      "z": -32.9
+    },
+    {
+      "id": "spawn-21",
+      "x": -18.7,
+      "z": -32.9
+    },
+    {
+      "id": "spawn-22",
+      "x": -17.3,
+      "z": -32.9
+    },
+    {
+      "id": "spawn-23",
+      "x": -15.9,
+      "z": -32.9
+    },
+    {
+      "id": "spawn-24",
+      "x": -14.5,
+      "z": -32.9
+    },
+    {
+      "id": "spawn-25",
+      "x": -21.5,
+      "z": -34.2
+    },
+    {
+      "id": "spawn-26",
+      "x": -20.1,
+      "z": -34.2
+    },
+    {
+      "id": "spawn-27",
+      "x": -18.7,
+      "z": -34.2
+    },
+    {
+      "id": "spawn-28",
+      "x": -17.3,
+      "z": -34.2
+    },
+    {
+      "id": "spawn-29",
+      "x": -15.9,
+      "z": -34.2
+    },
+    {
+      "id": "spawn-30",
+      "x": -14.5,
+      "z": -34.2
+    }
+  ],
+  "colliders": [
+    {
+      "id": "house-body-0",
+      "x": -29,
+      "z": -24,
+      "width": 5.7,
+      "depth": 4.6,
+      "height": 4.5
+    },
+    {
+      "id": "house-body-1",
+      "x": -29,
+      "z": -12,
+      "width": 5.7,
+      "depth": 4.6,
+      "height": 4.5
+    },
+    {
+      "id": "house-body-2",
+      "x": 0,
+      "z": -35,
+      "width": 5.7,
+      "depth": 4.6,
+      "height": 4.5
+    },
+    {
+      "id": "house-body-3",
+      "x": 12,
+      "z": -35,
+      "width": 5.7,
+      "depth": 4.6,
+      "height": 4.5
+    },
+    {
+      "id": "arch-left",
+      "x": -9.5,
+      "z": 2,
+      "width": 1.8,
+      "depth": 2,
+      "height": 7.2
+    },
+    {
+      "id": "arch-right",
+      "x": -0.5,
+      "z": 2,
+      "width": 1.8,
+      "depth": 2,
+      "height": 7.2
+    }
+  ],
+  "assets": [
+    {
+      "id": "night-house",
+      "path": "assets/night/house.glb"
+    },
+    {
+      "id": "night-arch",
+      "path": "assets/night/arch.glb"
+    },
+    {
+      "id": "night-tree",
+      "path": "assets/night/tree.glb"
+    },
+    {
+      "id": "night-rock",
+      "path": "assets/night/rock.glb"
+    },
+    {
+      "id": "night-relic",
+      "path": "assets/night/relic.glb"
+    },
+    {
+      "id": "night-beacon",
+      "path": "assets/night/beacon.glb"
+    },
+    {
+      "id": "night-sentinel",
+      "path": "assets/night/sentinel.glb"
+    },
+    {
+      "id": "night-banner",
+      "path": "assets/night/banner.glb"
+    },
+    {
+      "id": "night-paving",
+      "path": "assets/night/paving.glb"
+    }
+  ],
+  "presentation": {
+    "background": "#92c5df",
+    "ground": "#a8b98b",
+    "colliderColor": "#dfcba7",
+    "light": {
+      "direction": {
+        "x": -0.4,
+        "y": 1,
+        "z": -0.6
+      },
+      "intensity": 1.1
+    },
+    "objects": [
+      {
+        "id": "hub",
+        "kind": "asset",
+        "assetId": "night-beacon",
+        "transform": {
+          "position": {
+            "x": -18,
+            "y": 0,
+            "z": -26
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "discovery",
+        "kind": "asset",
+        "assetId": "night-relic",
+        "transform": {
+          "position": {
+            "x": 19,
+            "y": 0,
+            "z": 28
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "sentinel",
+        "kind": "asset",
+        "assetId": "night-sentinel",
+        "transform": {
+          "position": {
+            "x": -4,
+            "y": 0,
+            "z": 27
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "house-0",
+        "kind": "asset",
+        "assetId": "night-house",
+        "transform": {
+          "position": {
+            "x": -29,
+            "y": 0,
+            "z": -24
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "visual-house-body-0",
+        "kind": "collider",
+        "colliderId": "house-body-0"
+      },
+      {
+        "id": "house-1",
+        "kind": "asset",
+        "assetId": "night-house",
+        "transform": {
+          "position": {
+            "x": -29,
+            "y": 0,
+            "z": -12
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "visual-house-body-1",
+        "kind": "collider",
+        "colliderId": "house-body-1"
+      },
+      {
+        "id": "house-2",
+        "kind": "asset",
+        "assetId": "night-house",
+        "transform": {
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": -35
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "visual-house-body-2",
+        "kind": "collider",
+        "colliderId": "house-body-2"
+      },
+      {
+        "id": "house-3",
+        "kind": "asset",
+        "assetId": "night-house",
+        "transform": {
+          "position": {
+            "x": 12,
+            "y": 0,
+            "z": -35
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "visual-house-body-3",
+        "kind": "collider",
+        "colliderId": "house-body-3"
+      },
+      {
+        "id": "walk-plaza-0",
+        "kind": "asset",
+        "assetId": "night-paving",
+        "transform": {
+          "position": {
+            "x": -22,
+            "y": 0,
+            "z": -26
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "walk-plaza-1",
+        "kind": "asset",
+        "assetId": "night-paving",
+        "transform": {
+          "position": {
+            "x": -18,
+            "y": 0,
+            "z": -26
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "walk-plaza-2",
+        "kind": "asset",
+        "assetId": "night-paving",
+        "transform": {
+          "position": {
+            "x": -14,
+            "y": 0,
+            "z": -26
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "walk-plaza-3",
+        "kind": "asset",
+        "assetId": "night-paving",
+        "transform": {
+          "position": {
+            "x": -22,
+            "y": 0,
+            "z": -22
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "walk-plaza-4",
+        "kind": "asset",
+        "assetId": "night-paving",
+        "transform": {
+          "position": {
+            "x": -18,
+            "y": 0,
+            "z": -22
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "walk-plaza-5",
+        "kind": "asset",
+        "assetId": "night-paving",
+        "transform": {
+          "position": {
+            "x": -14,
+            "y": 0,
+            "z": -22
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "path-0",
+        "kind": "asset",
+        "assetId": "night-paving",
+        "transform": {
+          "position": {
+            "x": -18,
+            "y": 0,
+            "z": -18
+          },
+          "rotationY": 0.6,
+          "scale": {
+            "x": 0.85,
+            "y": 0.85,
+            "z": 0.85
+          }
+        }
+      },
+      {
+        "id": "flag-0",
+        "kind": "asset",
+        "assetId": "night-banner",
+        "transform": {
+          "position": {
+            "x": -15,
+            "y": 0,
+            "z": -18
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 0.65,
+            "y": 0.65,
+            "z": 0.65
+          }
+        }
+      },
+      {
+        "id": "path-1",
+        "kind": "asset",
+        "assetId": "night-paving",
+        "transform": {
+          "position": {
+            "x": -15,
+            "y": 0,
+            "z": -12
+          },
+          "rotationY": 0.6,
+          "scale": {
+            "x": 0.85,
+            "y": 0.85,
+            "z": 0.85
+          }
+        }
+      },
+      {
+        "id": "path-2",
+        "kind": "asset",
+        "assetId": "night-paving",
+        "transform": {
+          "position": {
+            "x": -11,
+            "y": 0,
+            "z": -6
+          },
+          "rotationY": 0.6,
+          "scale": {
+            "x": 0.85,
+            "y": 0.85,
+            "z": 0.85
+          }
+        }
+      },
+      {
+        "id": "flag-2",
+        "kind": "asset",
+        "assetId": "night-banner",
+        "transform": {
+          "position": {
+            "x": -8,
+            "y": 0,
+            "z": -6
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 0.65,
+            "y": 0.65,
+            "z": 0.65
+          }
+        }
+      },
+      {
+        "id": "path-3",
+        "kind": "asset",
+        "assetId": "night-paving",
+        "transform": {
+          "position": {
+            "x": -7,
+            "y": 0,
+            "z": 0
+          },
+          "rotationY": 0.6,
+          "scale": {
+            "x": 0.85,
+            "y": 0.85,
+            "z": 0.85
+          }
+        }
+      },
+      {
+        "id": "path-4",
+        "kind": "asset",
+        "assetId": "night-paving",
+        "transform": {
+          "position": {
+            "x": -2,
+            "y": 0,
+            "z": 5
+          },
+          "rotationY": 0.6,
+          "scale": {
+            "x": 0.85,
+            "y": 0.85,
+            "z": 0.85
+          }
+        }
+      },
+      {
+        "id": "flag-4",
+        "kind": "asset",
+        "assetId": "night-banner",
+        "transform": {
+          "position": {
+            "x": 1,
+            "y": 0,
+            "z": 5
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 0.65,
+            "y": 0.65,
+            "z": 0.65
+          }
+        }
+      },
+      {
+        "id": "path-5",
+        "kind": "asset",
+        "assetId": "night-paving",
+        "transform": {
+          "position": {
+            "x": 4,
+            "y": 0,
+            "z": 10
+          },
+          "rotationY": 0.6,
+          "scale": {
+            "x": 0.85,
+            "y": 0.85,
+            "z": 0.85
+          }
+        }
+      },
+      {
+        "id": "path-6",
+        "kind": "asset",
+        "assetId": "night-paving",
+        "transform": {
+          "position": {
+            "x": 10,
+            "y": 0,
+            "z": 16
+          },
+          "rotationY": 0.6,
+          "scale": {
+            "x": 0.85,
+            "y": 0.85,
+            "z": 0.85
+          }
+        }
+      },
+      {
+        "id": "flag-6",
+        "kind": "asset",
+        "assetId": "night-banner",
+        "transform": {
+          "position": {
+            "x": 13,
+            "y": 0,
+            "z": 16
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 0.65,
+            "y": 0.65,
+            "z": 0.65
+          }
+        }
+      },
+      {
+        "id": "path-7",
+        "kind": "asset",
+        "assetId": "night-paving",
+        "transform": {
+          "position": {
+            "x": 15,
+            "y": 0,
+            "z": 22
+          },
+          "rotationY": 0.6,
+          "scale": {
+            "x": 0.85,
+            "y": 0.85,
+            "z": 0.85
+          }
+        }
+      },
+      {
+        "id": "tree-0",
+        "kind": "asset",
+        "assetId": "night-tree",
+        "transform": {
+          "position": {
+            "x": -32,
+            "y": 0,
+            "z": -3
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.3,
+            "y": 1.3,
+            "z": 1.3
+          }
+        }
+      },
+      {
+        "id": "tree-1",
+        "kind": "asset",
+        "assetId": "night-tree",
+        "transform": {
+          "position": {
+            "x": -27,
+            "y": 0,
+            "z": 10
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.1,
+            "y": 1.1,
+            "z": 1.1
+          }
+        }
+      },
+      {
+        "id": "tree-2",
+        "kind": "asset",
+        "assetId": "night-tree",
+        "transform": {
+          "position": {
+            "x": -20,
+            "y": 0,
+            "z": 18
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.5,
+            "y": 1.5,
+            "z": 1.5
+          }
+        }
+      },
+      {
+        "id": "tree-3",
+        "kind": "asset",
+        "assetId": "night-tree",
+        "transform": {
+          "position": {
+            "x": 31,
+            "y": 0,
+            "z": 19
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.2,
+            "y": 1.2,
+            "z": 1.2
+          }
+        }
+      },
+      {
+        "id": "tree-4",
+        "kind": "asset",
+        "assetId": "night-tree",
+        "transform": {
+          "position": {
+            "x": 31,
+            "y": 0,
+            "z": 34
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.5,
+            "y": 1.5,
+            "z": 1.5
+          }
+        }
+      },
+      {
+        "id": "tree-5",
+        "kind": "asset",
+        "assetId": "night-tree",
+        "transform": {
+          "position": {
+            "x": 14,
+            "y": 0,
+            "z": 40
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.1,
+            "y": 1.1,
+            "z": 1.1
+          }
+        }
+      },
+      {
+        "id": "tree-6",
+        "kind": "asset",
+        "assetId": "night-tree",
+        "transform": {
+          "position": {
+            "x": 3,
+            "y": 0,
+            "z": -22
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.15,
+            "y": 1.15,
+            "z": 1.15
+          }
+        }
+      },
+      {
+        "id": "tree-7",
+        "kind": "asset",
+        "assetId": "night-tree",
+        "transform": {
+          "position": {
+            "x": 26,
+            "y": 0,
+            "z": 1
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.3,
+            "y": 1.3,
+            "z": 1.3
+          }
+        }
+      },
+      {
+        "id": "tree-8",
+        "kind": "asset",
+        "assetId": "night-tree",
+        "transform": {
+          "position": {
+            "x": -33,
+            "y": 0,
+            "z": 35
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.3,
+            "y": 1.3,
+            "z": 1.3
+          }
+        }
+      },
+      {
+        "id": "tree-9",
+        "kind": "asset",
+        "assetId": "night-tree",
+        "transform": {
+          "position": {
+            "x": -1,
+            "y": 0,
+            "z": 40
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.2,
+            "y": 1.2,
+            "z": 1.2
+          }
+        }
+      },
+      {
+        "id": "rock-0",
+        "kind": "asset",
+        "assetId": "night-rock",
+        "transform": {
+          "position": {
+            "x": -32,
+            "y": 0,
+            "z": 45
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.5,
+            "y": 1.5,
+            "z": 1.5
+          }
+        }
+      },
+      {
+        "id": "rock-1",
+        "kind": "asset",
+        "assetId": "night-rock",
+        "transform": {
+          "position": {
+            "x": -23,
+            "y": 0,
+            "z": 45
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.85,
+            "y": 1.85,
+            "z": 1.85
+          }
+        }
+      },
+      {
+        "id": "rock-2",
+        "kind": "asset",
+        "assetId": "night-rock",
+        "transform": {
+          "position": {
+            "x": -14,
+            "y": 0,
+            "z": 45
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 2.2,
+            "y": 2.2,
+            "z": 2.2
+          }
+        }
+      },
+      {
+        "id": "rock-3",
+        "kind": "asset",
+        "assetId": "night-rock",
+        "transform": {
+          "position": {
+            "x": -5,
+            "y": 0,
+            "z": 45
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.5,
+            "y": 1.5,
+            "z": 1.5
+          }
+        }
+      },
+      {
+        "id": "rock-4",
+        "kind": "asset",
+        "assetId": "night-rock",
+        "transform": {
+          "position": {
+            "x": 4,
+            "y": 0,
+            "z": 45
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.85,
+            "y": 1.85,
+            "z": 1.85
+          }
+        }
+      },
+      {
+        "id": "rock-5",
+        "kind": "asset",
+        "assetId": "night-rock",
+        "transform": {
+          "position": {
+            "x": 13,
+            "y": 0,
+            "z": 45
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 2.2,
+            "y": 2.2,
+            "z": 2.2
+          }
+        }
+      },
+      {
+        "id": "rock-6",
+        "kind": "asset",
+        "assetId": "night-rock",
+        "transform": {
+          "position": {
+            "x": 22,
+            "y": 0,
+            "z": 45
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.5,
+            "y": 1.5,
+            "z": 1.5
+          }
+        }
+      },
+      {
+        "id": "rock-7",
+        "kind": "asset",
+        "assetId": "night-rock",
+        "transform": {
+          "position": {
+            "x": 31,
+            "y": 0,
+            "z": 45
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.85,
+            "y": 1.85,
+            "z": 1.85
+          }
+        }
+      },
+      {
+        "id": "trail-arch",
+        "kind": "asset",
+        "assetId": "night-arch",
+        "transform": {
+          "position": {
+            "x": -5,
+            "y": 0,
+            "z": 2
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 0.9,
+            "y": 0.9,
+            "z": 0.9
+          }
+        }
+      },
+      {
+        "id": "visual-arch-left",
+        "kind": "collider",
+        "colliderId": "arch-left"
+      },
+      {
+        "id": "visual-arch-right",
+        "kind": "collider",
+        "colliderId": "arch-right"
+      },
+      {
+        "id": "monument-0",
+        "kind": "asset",
+        "assetId": "night-arch",
+        "transform": {
+          "position": {
+            "x": -32,
+            "y": 0,
+            "z": 65
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.65,
+            "y": 1.65,
+            "z": 1.65
+          }
+        }
+      },
+      {
+        "id": "monument-1",
+        "kind": "asset",
+        "assetId": "night-arch",
+        "transform": {
+          "position": {
+            "x": -14,
+            "y": 0,
+            "z": 65
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.65,
+            "y": 1.65,
+            "z": 1.65
+          }
+        }
+      },
+      {
+        "id": "monument-2",
+        "kind": "asset",
+        "assetId": "night-arch",
+        "transform": {
+          "position": {
+            "x": 4,
+            "y": 0,
+            "z": 65
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.65,
+            "y": 1.65,
+            "z": 1.65
+          }
+        }
+      },
+      {
+        "id": "monument-3",
+        "kind": "asset",
+        "assetId": "night-arch",
+        "transform": {
+          "position": {
+            "x": 22,
+            "y": 0,
+            "z": 65
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.65,
+            "y": 1.65,
+            "z": 1.65
+          }
+        }
+      },
+      {
+        "id": "monument-4",
+        "kind": "asset",
+        "assetId": "night-arch",
+        "transform": {
+          "position": {
+            "x": 40,
+            "y": 0,
+            "z": 65
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1.65,
+            "y": 1.65,
+            "z": 1.65
+          }
+        }
+      },
+      {
+        "id": "banner-hub",
+        "kind": "asset",
+        "assetId": "night-banner",
+        "transform": {
+          "position": {
+            "x": -23,
+            "y": 0,
+            "z": -26
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "id": "banner-relic",
+        "kind": "asset",
+        "assetId": "night-banner",
+        "transform": {
+          "position": {
+            "x": 24,
+            "y": 0,
+            "z": 28
+          },
+          "rotationY": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      }
+    ]
+  },
+  "prototype": {
+    "hubId": "hub",
+    "discoveryId": "discovery",
+    "sentinelId": "sentinel",
+    "tuning": {
+      "dashDistance": 3.5,
+      "dashCooldownMs": 2200,
+      "powerRange": 11,
+      "powerCooldownMs": 2800,
+      "maxHP": 100,
+      "enemyHP": 180,
+      "powerDamage": 30,
+      "attackDamage": 35,
+      "windupMs": 1200,
+      "attackRadius": 2.5,
+      "attackIntervalMs": 3200
+    }
+  }
+}

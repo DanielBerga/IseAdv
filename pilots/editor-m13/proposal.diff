@@ -1,0 +1,6 @@
+block-east
+- {"id":"block-east","x":7.5,"z":5.5,"width":3,"depth":2,"height":3}
++ {"id":"block-east","x":7,"z":5,"width":3.5,"depth":2,"height":3}
+marker-a.transform
+- {"position":{"x":-1.5,"y":0,"z":-3.5},"rotationY":0,"scale":{"x":1,"y":1,"z":1}}
++ {"position":{"x":-3,"y":0,"z":-3},"rotationY":0.5235987755982988,"scale":{"x":1,"y":1,"z":1}}

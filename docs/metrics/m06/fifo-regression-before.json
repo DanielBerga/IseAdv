@@ -1,0 +1,9 @@
+{
+  "phase": "Após o ensaio gráfico, antes da correção de ACK de rejeição",
+  "command": "node --import tsx --test --test-name-pattern=\"reconciliação também\" tests/m06-network.test.ts",
+  "exitCode": 1,
+  "scenario": "20 comandos em rajada, último é zero; parar e aguardar 700 ms",
+  "actualPendingCommands": 14,
+  "expectedPendingCommands": 0,
+  "reason": "Comandos recusados por fila cheia não eram resolvidos na confirmação final; previsão continuava repetindo-os após parar."
+}

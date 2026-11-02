@@ -1,0 +1,1359 @@
+{
+  "at": "2026-10-28T03:21:00.617Z",
+  "build": "production",
+  "bundle": "/assets/index-CTYBfmz9.js",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+  "viewport": {
+    "width": 834,
+    "height": 572,
+    "dpr": 1
+  },
+  "simulation": "Relay TCP local bidirecional; RTT adicional dividido por dois por sentido; sem perda TCP simulada; seed 6006",
+  "connection": {
+    "online": true,
+    "roomId": "uyl6tTnfN",
+    "sessionId": "rv9hEqNW0",
+    "rttMs": 156.60000002384186,
+    "rttSampleId": 101
+  },
+  "info": {
+    "width": 471,
+    "height": 398,
+    "realVisitors": 2,
+    "localTestFigures": 0,
+    "drawFigures": 2,
+    "quality": "auto",
+    "scale": 1,
+    "gl": {
+      "vendor": "Google Inc. (Intel)",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004628) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "lastInput": {
+      "seq": 108,
+      "x": 0,
+      "z": 0,
+      "at": 103618.80000001192
+    },
+    "position": {
+      "x": 2,
+      "z": 6.499999999999999
+    },
+    "canonical": {
+      "x": 2,
+      "z": 6.5
+    },
+    "camera": {
+      "radius": 18,
+      "distance": 18.000000000000004,
+      "x": 2.000000000000001,
+      "z": -9.113618060692307,
+      "targetX": 2,
+      "targetZ": 6.499999999999999
+    }
+  },
+  "inputTrace": [
+    {
+      "time": 912.3000000119209,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0,
+      "z": 0
+    },
+    {
+      "time": 1350.2000000476837,
+      "type": "clear",
+      "held": [],
+      "focused": true,
+      "hidden": false
+    },
+    {
+      "time": 1564.300000011921,
+      "type": "clear",
+      "held": [],
+      "focused": true,
+      "hidden": false
+    },
+    {
+      "time": 1935.9000000357628,
+      "type": "clear",
+      "held": [],
+      "focused": true,
+      "hidden": false
+    },
+    {
+      "time": 2534.7000000476837,
+      "type": "clear",
+      "held": [],
+      "focused": true,
+      "hidden": false
+    },
+    {
+      "time": 23607.900000035763,
+      "type": "keydown",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false
+    },
+    {
+      "time": 23626.100000023842,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 23676.5,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 23723.200000047684,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 23776.400000035763,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 23826.700000047684,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 23877.400000035763,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 23925,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 23977.600000023842,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 24026.200000047684,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 24076.200000047684,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 24128.700000047684,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 24173.600000023842,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 24226.200000047684,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 24276.30000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 24325.900000035763,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 24377.5,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 24425,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 24476,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 24526,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 24576.200000047684,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 24628.700000047684,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.68848562996515e-17,
+      "z": 1
+    },
+    {
+      "time": 24673.400000035763,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 24729,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.68848562996515e-17,
+      "z": 1
+    },
+    {
+      "time": 24779.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 24829.900000035763,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 24874.600000023842,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.68848562996515e-17,
+      "z": 1
+    },
+    {
+      "time": 24924.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 24972.700000047684,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.68848562996515e-17,
+      "z": 1
+    },
+    {
+      "time": 25024,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25081,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25132.100000023842,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25176.30000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25227.600000023842,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25280.100000023842,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25333.400000035763,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25376.5,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25430,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25476,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25525.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25576.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25624.400000035763,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25672.600000023842,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25726.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25775.600000023842,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25826,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25873.400000035763,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25924.400000035763,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 25975.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26025.600000023842,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26074.600000023842,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26125.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26177.700000047684,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26225.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26274.100000023842,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26327,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26375.900000035763,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26428.100000023842,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26476.30000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26525.5,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26575.600000023842,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26626.400000035763,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26677.600000023842,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26724.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26775.700000047684,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26826.30000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26876.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26932.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 26976.200000047684,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 27027.600000023842,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 27075.700000047684,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 27125.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 27179.400000035763,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 27226.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 27273.600000023842,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 27326,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 27376,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 27427.30000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 27475.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 27526.30000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 27575.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 27619.200000047684,
+      "type": "keyup",
+      "held": [],
+      "focused": true,
+      "hidden": false
+    },
+    {
+      "time": 27627.700000047684,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0,
+      "z": 0
+    },
+    {
+      "time": 28156.100000023842,
+      "type": "clear",
+      "held": [],
+      "focused": true,
+      "hidden": false
+    },
+    {
+      "time": 89435.80000001192,
+      "type": "clear",
+      "held": [],
+      "focused": true,
+      "hidden": false
+    },
+    {
+      "time": 89443.90000003576,
+      "type": "clear",
+      "held": [],
+      "focused": true,
+      "hidden": false
+    },
+    {
+      "time": 89720.90000003576,
+      "type": "clear",
+      "held": [],
+      "focused": true,
+      "hidden": false
+    },
+    {
+      "time": 89879,
+      "type": "clear",
+      "held": [],
+      "focused": true,
+      "hidden": false
+    },
+    {
+      "time": 90269.90000003576,
+      "type": "clear",
+      "held": [],
+      "focused": true,
+      "hidden": false
+    },
+    {
+      "time": 102336.30000001192,
+      "type": "keydown",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false
+    },
+    {
+      "time": 102340.30000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 102374.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 102427.30000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 102477.5,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 102527.40000003576,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 102578.60000002384,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 102625.20000004768,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 102673.30000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 102727.20000004768,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 102776.40000003576,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 102823.40000003576,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 102876,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 102924.5,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 102976.60000002384,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 103026.70000004768,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 103073.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 103126,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 103173.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 103236.5,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 103282.30000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 103323.20000004768,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 103374.90000003576,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.68848562996515e-17,
+      "z": 1
+    },
+    {
+      "time": 103438.80000001192,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 103484.70000004768,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.688485629965151e-17,
+      "z": 1
+    },
+    {
+      "time": 103529.70000004768,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.68848562996515e-17,
+      "z": 1
+    },
+    {
+      "time": 103573.20000004768,
+      "type": "intent",
+      "held": [
+        "KeyW"
+      ],
+      "focused": true,
+      "hidden": false,
+      "x": -5.68848562996515e-17,
+      "z": 1
+    },
+    {
+      "time": 103618.70000004768,
+      "type": "clear",
+      "held": [],
+      "focused": true,
+      "hidden": false
+    },
+    {
+      "time": 103618.80000001192,
+      "type": "intent",
+      "held": [],
+      "focused": true,
+      "hidden": false,
+      "x": 0,
+      "z": 0
+    },
+    {
+      "time": 105719.10000002384,
+      "type": "clear",
+      "held": [],
+      "focused": true,
+      "hidden": false
+    }
+  ]
+}

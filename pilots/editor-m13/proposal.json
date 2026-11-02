@@ -1,0 +1,56 @@
+{
+  "formatVersion": 1,
+  "baselineHash": "c847172fdc57738c19f849d8dd43cbe1c4c706fac4c89e9872df295e0a47ff31",
+  "targetHash": "02485196146c00ede6f111cb71a1a74a6e26cdbb78d4f9c928d7145749d719ce",
+  "sceneHash": "29ee7ba44130e2e634229c028f5e58ef11d706a7928fde6cc5385c1299cbfb7d",
+  "changes": {
+    "collider": {
+      "id": "block-east",
+      "before": {
+        "id": "block-east",
+        "x": 7.5,
+        "z": 5.5,
+        "width": 3,
+        "depth": 2,
+        "height": 3
+      },
+      "after": {
+        "id": "block-east",
+        "x": 7,
+        "z": 5,
+        "width": 3.5,
+        "depth": 2,
+        "height": 3
+      }
+    },
+    "decoration": {
+      "id": "marker-a",
+      "before": {
+        "position": {
+          "x": -1.5,
+          "y": 0,
+          "z": -3.5
+        },
+        "rotationY": 0,
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      },
+      "after": {
+        "position": {
+          "x": -3,
+          "y": 0,
+          "z": -3
+        },
+        "rotationY": 0.5235987755982988,
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      }
+    }
+  }
+}

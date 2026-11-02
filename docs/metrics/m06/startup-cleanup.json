@@ -1,0 +1,7 @@
+{
+  "at": "2026-10-28T03:17:09.867Z",
+  "exitCode": 1,
+  "ownPortsClosed": true,
+  "occupiedPortPreserved": true,
+  "output": "ISEKAI · servidor em http://127.0.0.1:3588 · acesso local\nFalha ao iniciar laboratório: listen EADDRINUSE: address already in use 127.0.0.1:3582\nEncerrando servidor e sessões...\n"
+}

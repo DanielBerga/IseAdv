@@ -1,0 +1,576 @@
+{
+  "capturedAt": "2026-10-28T03:16:21.2041713Z",
+  "cpu": {
+    "Name": "12th Gen Intel(R) Core(TM) i5-1235U",
+    "NumberOfCores": 10,
+    "NumberOfLogicalProcessors": 12
+  },
+  "computer": {
+    "TotalPhysicalMemory": 8301043712
+  },
+  "os": {
+    "Caption": "Microsoft Windows 11 Home Single Language",
+    "BuildNumber": "26200",
+    "FreePhysicalMemory": 868288
+  },
+  "gpu": {
+    "Name": "Intel(R) UHD Graphics",
+    "DriverVersion": "32.0.101.7088"
+  },
+  "power": {
+    "lineStatus": "Online",
+    "batteryStatus": "High, Charging",
+    "batteryFraction": 0.93
+  },
+  "concurrentProcesses": [
+    {
+      "Name": "7zr",
+      "Count": 1
+    },
+    {
+      "Name": "AggregatorHost",
+      "Count": 1
+    },
+    {
+      "Name": "AppActions",
+      "Count": 1
+    },
+    {
+      "Name": "ApplicationFrameHost",
+      "Count": 1
+    },
+    {
+      "Name": "AppProvisioningPlugin",
+      "Count": 1
+    },
+    {
+      "Name": "AppVShNotify",
+      "Count": 1
+    },
+    {
+      "Name": "audiodg",
+      "Count": 1
+    },
+    {
+      "Name": "AutoModeDetect",
+      "Count": 1
+    },
+    {
+      "Name": "BatteryWidgetHost",
+      "Count": 1
+    },
+    {
+      "Name": "browser_assistant",
+      "Count": 2
+    },
+    {
+      "Name": "CastSrv",
+      "Count": 1
+    },
+    {
+      "Name": "ChatGPT",
+      "Count": 18
+    },
+    {
+      "Name": "cmd",
+      "Count": 2
+    },
+    {
+      "Name": "codex",
+      "Count": 11
+    },
+    {
+      "Name": "codex-code-mode-host",
+      "Count": 1
+    },
+    {
+      "Name": "codex-computer-use",
+      "Count": 1
+    },
+    {
+      "Name": "codex-computer-use-swift",
+      "Count": 1
+    },
+    {
+      "Name": "codex-windows-sandbox-service",
+      "Count": 1
+    },
+    {
+      "Name": "conhost",
+      "Count": 24
+    },
+    {
+      "Name": "CoreTelemetryPlugin",
+      "Count": 1
+    },
+    {
+      "Name": "cowork-svc",
+      "Count": 1
+    },
+    {
+      "Name": "crashpad_handler",
+      "Count": 1
+    },
+    {
+      "Name": "CredentialEnrollmentManager",
+      "Count": 1
+    },
+    {
+      "Name": "CrossDeviceResume",
+      "Count": 1
+    },
+    {
+      "Name": "CrossDeviceService",
+      "Count": 1
+    },
+    {
+      "Name": "csrss",
+      "Count": 2
+    },
+    {
+      "Name": "ctfmon",
+      "Count": 1
+    },
+    {
+      "Name": "dasHost",
+      "Count": 1
+    },
+    {
+      "Name": "DAX3API",
+      "Count": 2
+    },
+    {
+      "Name": "DefenderAiPlatformHost",
+      "Count": 1
+    },
+    {
+      "Name": "DefenderSessionHelper",
+      "Count": 1
+    },
+    {
+      "Name": "dllhost",
+      "Count": 2
+    },
+    {
+      "Name": "dwm",
+      "Count": 1
+    },
+    {
+      "Name": "EdgeGameAssist",
+      "Count": 1
+    },
+    {
+      "Name": "ElevocControlService",
+      "Count": 1
+    },
+    {
+      "Name": "explorer",
+      "Count": 1
+    },
+    {
+      "Name": "FileCoAuth",
+      "Count": 1
+    },
+    {
+      "Name": "FnHotkeyCapsLKNumLK",
+      "Count": 1
+    },
+    {
+      "Name": "FnHotkeyUtility",
+      "Count": 1
+    },
+    {
+      "Name": "fontdrvhost",
+      "Count": 2
+    },
+    {
+      "Name": "Gemini",
+      "Count": 6
+    },
+    {
+      "Name": "GeminiAppLauncher",
+      "Count": 1
+    },
+    {
+      "Name": "GeminiCrashpadHandler",
+      "Count": 1
+    },
+    {
+      "Name": "GooglePlayGamesServices",
+      "Count": 1
+    },
+    {
+      "Name": "HPE-26.10.561.2-CIP",
+      "Count": 1
+    },
+    {
+      "Name": "Idle",
+      "Count": 1
+    },
+    {
+      "Name": "IntelAudioService",
+      "Count": 1
+    },
+    {
+      "Name": "IntelCpHDCPSvc",
+      "Count": 1
+    },
+    {
+      "Name": "IntelGraphicsSoftware.Service",
+      "Count": 1
+    },
+    {
+      "Name": "IntelGraphicsSoftware.Service.Graphics",
+      "Count": 1
+    },
+    {
+      "Name": "ipf_helper",
+      "Count": 1
+    },
+    {
+      "Name": "ipf_uf",
+      "Count": 1
+    },
+    {
+      "Name": "ipfsvc",
+      "Count": 1
+    },
+    {
+      "Name": "jhi_service",
+      "Count": 1
+    },
+    {
+      "Name": "Lenovo.Modern.ImController",
+      "Count": 1
+    },
+    {
+      "Name": "Lenovo.Modern.ImController.PluginHost.Device",
+      "Count": 2
+    },
+    {
+      "Name": "LenovoNow.Task",
+      "Count": 1
+    },
+    {
+      "Name": "LenovoUtilityService",
+      "Count": 1
+    },
+    {
+      "Name": "LenovoVantage-(GenericMessagingAddin)",
+      "Count": 1
+    },
+    {
+      "Name": "LenovoVantage-(GenericTelemetryAddin)",
+      "Count": 1
+    },
+    {
+      "Name": "LenovoVantage-(VantageCoreAddin)",
+      "Count": 1
+    },
+    {
+      "Name": "LenovoVantageService",
+      "Count": 1
+    },
+    {
+      "Name": "LNBITSSvc",
+      "Count": 1
+    },
+    {
+      "Name": "Locator",
+      "Count": 1
+    },
+    {
+      "Name": "LsaIso",
+      "Count": 1
+    },
+    {
+      "Name": "lsass",
+      "Count": 1
+    },
+    {
+      "Name": "mc-fw-host",
+      "Count": 2
+    },
+    {
+      "Name": "mc-neo-host",
+      "Count": 1
+    },
+    {
+      "Name": "mc-wps-secdashboardservice",
+      "Count": 1
+    },
+    {
+      "Name": "Memory Compression",
+      "Count": 1
+    },
+    {
+      "Name": "MessagingPlugin",
+      "Count": 1
+    },
+    {
+      "Name": "MicrosoftEdgeUpdate",
+      "Count": 1
+    },
+    {
+      "Name": "MicrosoftStartFeedProvider",
+      "Count": 1
+    },
+    {
+      "Name": "MoNotificationUx",
+      "Count": 1
+    },
+    {
+      "Name": "MpDefenderCoreService",
+      "Count": 1
+    },
+    {
+      "Name": "ms-teams",
+      "Count": 2
+    },
+    {
+      "Name": "msedge",
+      "Count": 7
+    },
+    {
+      "Name": "msedgewebview2",
+      "Count": 18
+    },
+    {
+      "Name": "MsMpEng",
+      "Count": 1
+    },
+    {
+      "Name": "NgcIso",
+      "Count": 1
+    },
+    {
+      "Name": "NisSrv",
+      "Count": 1
+    },
+    {
+      "Name": "node",
+      "Count": 7
+    },
+    {
+      "Name": "node_repl",
+      "Count": 3
+    },
+    {
+      "Name": "OfficeClickToRun",
+      "Count": 1
+    },
+    {
+      "Name": "OneDrive",
+      "Count": 1
+    },
+    {
+      "Name": "OneDrive.Sync.Service",
+      "Count": 1
+    },
+    {
+      "Name": "opera",
+      "Count": 18
+    },
+    {
+      "Name": "opera_crashreporter",
+      "Count": 1
+    },
+    {
+      "Name": "PhoneExperienceHost",
+      "Count": 1
+    },
+    {
+      "Name": "PresentMonService",
+      "Count": 1
+    },
+    {
+      "Name": "PushNotificationsLongRunningTask",
+      "Count": 1
+    },
+    {
+      "Name": "pwsh",
+      "Count": 1
+    },
+    {
+      "Name": "Registry",
+      "Count": 1
+    },
+    {
+      "Name": "RtkAudUService64",
+      "Count": 2
+    },
+    {
+      "Name": "RuntimeBroker",
+      "Count": 5
+    },
+    {
+      "Name": "SamsungDeX",
+      "Count": 1
+    },
+    {
+      "Name": "SearchFilterHost",
+      "Count": 3
+    },
+    {
+      "Name": "SearchHost",
+      "Count": 1
+    },
+    {
+      "Name": "SearchIndexer",
+      "Count": 1
+    },
+    {
+      "Name": "SearchProtocolHost",
+      "Count": 1
+    },
+    {
+      "Name": "Secure System",
+      "Count": 1
+    },
+    {
+      "Name": "SecurityHealthService",
+      "Count": 1
+    },
+    {
+      "Name": "SecurityHealthSystray",
+      "Count": 1
+    },
+    {
+      "Name": "servicehost",
+      "Count": 1
+    },
+    {
+      "Name": "services",
+      "Count": 1
+    },
+    {
+      "Name": "sgcrypto",
+      "Count": 1
+    },
+    {
+      "Name": "sggui",
+      "Count": 1
+    },
+    {
+      "Name": "sgpm",
+      "Count": 1
+    },
+    {
+      "Name": "sgvpn",
+      "Count": 1
+    },
+    {
+      "Name": "ShellExperienceHost",
+      "Count": 1
+    },
+    {
+      "Name": "ShellHost",
+      "Count": 1
+    },
+    {
+      "Name": "sihost",
+      "Count": 1
+    },
+    {
+      "Name": "smartscreen",
+      "Count": 1
+    },
+    {
+      "Name": "smss",
+      "Count": 1
+    },
+    {
+      "Name": "spoolsv",
+      "Count": 1
+    },
+    {
+      "Name": "ss_conn_service",
+      "Count": 1
+    },
+    {
+      "Name": "ss_conn_service2",
+      "Count": 1
+    },
+    {
+      "Name": "StudioMCP",
+      "Count": 1
+    },
+    {
+      "Name": "svchost",
+      "Count": 102
+    },
+    {
+      "Name": "System",
+      "Count": 1
+    },
+    {
+      "Name": "taskhostw",
+      "Count": 3
+    },
+    {
+      "Name": "TextInputHost",
+      "Count": 1
+    },
+    {
+      "Name": "UDClientService",
+      "Count": 1
+    },
+    {
+      "Name": "uihost",
+      "Count": 1
+    },
+    {
+      "Name": "unsecapp",
+      "Count": 3
+    },
+    {
+      "Name": "updater",
+      "Count": 6
+    },
+    {
+      "Name": "vmcompute",
+      "Count": 1
+    },
+    {
+      "Name": "WidgetBoard",
+      "Count": 1
+    },
+    {
+      "Name": "WidgetService",
+      "Count": 1
+    },
+    {
+      "Name": "wininit",
+      "Count": 1
+    },
+    {
+      "Name": "winlogon",
+      "Count": 1
+    },
+    {
+      "Name": "wlanext",
+      "Count": 1
+    },
+    {
+      "Name": "WmiApSrv",
+      "Count": 1
+    },
+    {
+      "Name": "WmiPrvSE",
+      "Count": 2
+    },
+    {
+      "Name": "WMIRegistrationService",
+      "Count": 1
+    },
+    {
+      "Name": "WUDFHost",
+      "Count": 5
+    },
+    {
+      "Name": "YourPhoneAppProxyHost",
+      "Count": 1
+    }
+  ],
+  "memoryScope": "RAM física do host e memória livre do sistema; não RAM total do jogo/GPU. Processos concorrentes listados apenas por nome/quantidade, sem títulos ou linhas de comando."
+}

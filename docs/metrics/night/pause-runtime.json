@@ -1,0 +1,6 @@
+{
+  "ownSupervisorStopped": true,
+  "at": "2026-10-30T13:03:26.1705773Z",
+  "ports": [],
+  "method": "Comando quit no supervisor próprio; servidor encerrado por IPC, abas de teste fechadas. Nenhum processo encerrado indiscriminadamente."
+}

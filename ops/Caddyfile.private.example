@@ -1,0 +1,27 @@
+# SOMENTE modelo local para futura aprovação. Variáveis devem ser definidas fora deste arquivo.
+# Tailscale Serve termina HTTPS/WSS e encaminha apenas na tailnet para este loopback.
+{
+    admin off
+    auto_https off
+}
+http://127.0.0.1:8080 {
+    bind 127.0.0.1
+    basic_auth {
+        {$GUEST_USER} {$GUEST_PASSWORD_HASH}
+    }
+    request_body {
+        max_size 4KB
+    }
+    @game path /matchmake/* /__healthcheck
+    handle @game {
+        reverse_proxy 127.0.0.1:2567
+    }
+    @socket header Upgrade websocket
+    handle @socket {
+        reverse_proxy 127.0.0.1:2567
+    }
+    handle {
+        root * {$CLIENT_DIST}
+        file_server
+    }
+}

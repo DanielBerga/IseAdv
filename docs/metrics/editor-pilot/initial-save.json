@@ -1,0 +1,136 @@
+{
+  "capturedAt": "2026-10-28T15:20:27.702Z",
+  "summary": [
+    {
+      "file": "meshes/0fe36208-15f6-4366-a95f-7a324d858364.json",
+      "sha256": "c2cbb638653cf8020ab0ab3d1d2feebae79f6c41e6c0ee85ecb61a3fafe8f0e0",
+      "entities": [
+        {
+          "name": "reference-floor",
+          "id": "0fe36208-15f6-4366-a95f-7a324d858364",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            0.0234375,
+            1,
+            0.01953125
+          ],
+          "boundingBoxMinimum": [
+            -51200,
+            0,
+            -51200
+          ],
+          "boundingBoxMaximum": [
+            51200,
+            0,
+            51200
+          ],
+          "metadata": {
+            "type": "Ground",
+            "width": 102400,
+            "height": 102400,
+            "minHeight": 0,
+            "maxHeight": 150,
+            "smoothFactor": 0,
+            "heightMapTexturePath": null,
+            "alphaFilter": 0,
+            "colorFilter": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "meshes/c04fac55-2089-4c99-bb08-39044d112145.json",
+      "sha256": "ce17180d0432b0463f8682ee9914d7cf03479ada7c91c131f272ef9de2271625",
+      "entities": [
+        {
+          "name": "isekai:block-east",
+          "id": "c04fac55-2089-4c99-bb08-39044d112145",
+          "position": [
+            750,
+            150,
+            550
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            3,
+            3,
+            2
+          ],
+          "boundingBoxMinimum": [
+            -50,
+            -50,
+            -50
+          ],
+          "boundingBoxMaximum": [
+            50,
+            50,
+            50
+          ],
+          "metadata": {
+            "type": "Box",
+            "width": 100,
+            "depth": 100,
+            "height": 100,
+            "scripts": [
+              {
+                "enabled": true,
+                "key": "scripts/box.ts",
+                "values": {
+                  "_speed": {
+                    "type": "number",
+                    "value": 0.04
+                  }
+                },
+                "_id": "ac6fef75-a559-4c8a-b2ce-75fbb2716281",
+                "debugOnly": false
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "nodes/660f3299-ac2e-4c8c-980a-bbf72c1b6f24.json",
+      "sha256": "5353c62e9666ca856621582fc2375e435efcfa3e1a3a2fc8281413b9d8b02c91",
+      "entities": [
+        {
+          "name": "isekai:marker-a",
+          "id": "660f3299-ac2e-4c8c-980a-bbf72c1b6f24",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ],
+          "metadata": {}
+        }
+      ]
+    }
+  ]
+}

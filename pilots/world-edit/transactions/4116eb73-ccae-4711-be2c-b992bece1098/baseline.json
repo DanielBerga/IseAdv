@@ -1,0 +1,5602 @@
+{
+  "id": "271e63f0-f015-4b2e-a81a-79bdb0392b20",
+  "baseline": {
+    "version": 1,
+    "sourceText": "{\n  \"formatVersion\": 1,\n  \"id\": \"technical-region-m01\",\n  \"bounds\": {\n    \"width\": 24,\n    \"depth\": 20\n  },\n  \"spawns\": [\n    {\n      \"id\": \"spawn-01\",\n      \"x\": -2,\n      \"z\": 0\n    },\n    {\n      \"id\": \"spawn-02\",\n      \"x\": 2,\n      \"z\": 0\n    },\n    {\n      \"id\": \"spawn-03\",\n      \"x\": -2,\n      \"z\": 3\n    },\n    {\n      \"id\": \"spawn-04\",\n      \"x\": 2,\n      \"z\": 3\n    },\n    {\n      \"id\": \"spawn-05\",\n      \"x\": -5,\n      \"z\": 0\n    },\n    {\n      \"id\": \"spawn-06\",\n      \"x\": 5,\n      \"z\": 0\n    },\n    {\n      \"id\": \"spawn-07\",\n      \"x\": -5,\n      \"z\": 3\n    },\n    {\n      \"id\": \"spawn-08\",\n      \"x\": 5,\n      \"z\": 3\n    },\n    {\n      \"id\": \"spawn-09\",\n      \"x\": -6,\n      \"z\": -6\n    },\n    {\n      \"id\": \"spawn-10\",\n      \"x\": -4,\n      \"z\": -6\n    },\n    {\n      \"id\": \"spawn-11\",\n      \"x\": -2,\n      \"z\": -6\n    },\n    {\n      \"id\": \"spawn-12\",\n      \"x\": 0,\n      \"z\": -6\n    },\n    {\n      \"id\": \"spawn-13\",\n      \"x\": 2,\n      \"z\": -6\n    },\n    {\n      \"id\": \"spawn-14\",\n      \"x\": 4,\n      \"z\": -6\n    },\n    {\n      \"id\": \"spawn-15\",\n      \"x\": 6,\n      \"z\": -6\n    },\n    {\n      \"id\": \"spawn-16\",\n      \"x\": -6,\n      \"z\": -4\n    },\n    {\n      \"id\": \"spawn-17\",\n      \"x\": -4,\n      \"z\": -4\n    },\n    {\n      \"id\": \"spawn-18\",\n      \"x\": -2,\n      \"z\": -4\n    },\n    {\n      \"id\": \"spawn-19\",\n      \"x\": 0,\n      \"z\": -4\n    },\n    {\n      \"id\": \"spawn-20\",\n      \"x\": 2,\n      \"z\": -4\n    },\n    {\n      \"id\": \"spawn-21\",\n      \"x\": 4,\n      \"z\": -4\n    },\n    {\n      \"id\": \"spawn-22\",\n      \"x\": 6,\n      \"z\": -4\n    },\n    {\n      \"id\": \"spawn-23\",\n      \"x\": -6,\n      \"z\": -2\n    },\n    {\n      \"id\": \"spawn-24\",\n      \"x\": -4,\n      \"z\": -2\n    },\n    {\n      \"id\": \"spawn-25\",\n      \"x\": -2,\n      \"z\": -2\n    },\n    {\n      \"id\": \"spawn-26\",\n      \"x\": 0,\n      \"z\": -2\n    },\n    {\n      \"id\": \"spawn-27\",\n      \"x\": 2,\n      \"z\": -2\n    },\n    {\n      \"id\": \"spawn-28\",\n      \"x\": 4,\n      \"z\": -2\n    },\n    {\n      \"id\": \"spawn-29\",\n      \"x\": 6,\n      \"z\": -2\n    },\n    {\n      \"id\": \"spawn-30\",\n      \"x\": 0,\n      \"z\": 6\n    }\n  ],\n  \"colliders\": [\n    {\n      \"id\": \"block-west\",\n      \"x\": -8,\n      \"z\": 6,\n      \"width\": 2,\n      \"depth\": 2,\n      \"height\": 2\n    },\n    {\n      \"id\": \"block-east\",\n      \"x\": 6.5,\n      \"z\": 5,\n      \"width\": 3.5,\n      \"depth\": 2,\n      \"height\": 3.25\n    },\n    {\n      \"id\": \"box-2921410f\",\n      \"x\": -10,\n      \"z\": -8,\n      \"width\": 1,\n      \"depth\": 1,\n      \"height\": 1\n    },\n    {\n      \"id\": \"copy-a490a544\",\n      \"x\": 10,\n      \"z\": -8,\n      \"width\": 1,\n      \"depth\": 1,\n      \"height\": 1\n    }\n  ],\n  \"assets\": [\n    {\n      \"id\": \"test-marker\",\n      \"path\": \"assets/test-marker-flat.glb\"\n    }\n  ],\n  \"presentation\": {\n    \"background\": \"#314a5c\",\n    \"ground\": \"#647f75\",\n    \"colliderColor\": \"#a9b7ae\",\n    \"light\": {\n      \"direction\": {\n        \"x\": 0.3,\n        \"y\": 1,\n        \"z\": -0.4\n      },\n      \"intensity\": 0.95\n    },\n    \"objects\": [\n      {\n        \"id\": \"visual-west\",\n        \"kind\": \"collider\",\n        \"colliderId\": \"block-west\"\n      },\n      {\n        \"id\": \"visual-east\",\n        \"kind\": \"collider\",\n        \"colliderId\": \"block-east\"\n      },\n      {\n        \"id\": \"marker-a\",\n        \"kind\": \"asset\",\n        \"assetId\": \"test-marker\",\n        \"transform\": {\n          \"position\": {\n            \"x\": 40.30127018922193,\n            \"y\": 0,\n            \"z\": -27.999999999999996\n          },\n          \"rotationY\": 0.5235987755982988,\n          \"scale\": {\n            \"x\": 3.0599999999999983,\n            \"y\": 2.1899999999999995,\n            \"z\": 0.32999999999999974\n          }\n        }\n      },\n      {\n        \"id\": \"marker-b\",\n        \"kind\": \"asset\",\n        \"assetId\": \"test-marker\",\n        \"transform\": {\n          \"position\": {\n            \"x\": 1.5,\n            \"y\": 0,\n            \"z\": -3.5\n          },\n          \"rotationY\": 0.7853981633974483,\n          \"scale\": {\n            \"x\": 0.7,\n            \"y\": 1.3,\n            \"z\": 0.7\n          }\n        }\n      },\n      {\n        \"id\": \"visual-box-2921410f\",\n        \"kind\": \"collider\",\n        \"colliderId\": \"box-2921410f\"\n      },\n      {\n        \"id\": \"visual-copy-a490a544\",\n        \"kind\": \"collider\",\n        \"colliderId\": \"copy-a490a544\"\n      },\n      {\n        \"id\": \"marker-2b5ddd16\",\n        \"kind\": \"asset\",\n        \"assetId\": \"test-marker\",\n        \"transform\": {\n          \"position\": {\n            \"x\": -8,\n            \"y\": 0,\n            \"z\": -8\n          },\n          \"rotationY\": 0,\n          \"scale\": {\n            \"x\": 1,\n            \"y\": 1,\n            \"z\": 1\n          }\n        }\n      },\n      {\n        \"id\": \"copy-a210e6a9\",\n        \"kind\": \"asset\",\n        \"assetId\": \"test-marker\",\n        \"transform\": {\n          \"position\": {\n            \"x\": 8,\n            \"y\": 0,\n            \"z\": -8\n          },\n          \"rotationY\": 0,\n          \"scale\": {\n            \"x\": 1,\n            \"y\": 1,\n            \"z\": 1\n          }\n        }\n      }\n    ]\n  }\n}\n",
+    "snapshot": {
+      "entries": [
+        {
+          "node": {
+            "name": "isekai:marker-2b5ddd16",
+            "id": "13ba4651-cd42-49be-ad6c-4ec8bdafe225",
+            "uniqueId": 21690764610882,
+            "type": "Mesh",
+            "position": [
+              -800,
+              0,
+              -800
+            ],
+            "rotationQuaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              100,
+              100,
+              100
+            ],
+            "localMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+              0.5,
+              1,
+              0.5
+            ],
+            "ellipsoidOffset": [
+              0,
+              0,
+              0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "materialId": "default material",
+            "metadata": {
+              "scripts": []
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 1,
+            "overlayColor": [
+              0,
+              0,
+              0
+            ],
+            "applyFog": true
+          },
+          "support": {
+            "transformNodes": [],
+            "cameras": [],
+            "lights": [],
+            "materials": [],
+            "metadata": {
+              "scripts": []
+            },
+            "basePoseMatrix": [
+              -1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "node": {
+            "name": "modelo:marker-b (editar o pai)",
+            "id": "2dd3834d-deac-42ea-a6de-8715d6fed5ca",
+            "uniqueId": 50386464267948,
+            "type": "Mesh",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotationQuaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "localMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+              0.5,
+              1,
+              0.5
+            ],
+            "ellipsoidOffset": [
+              0,
+              0,
+              0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "geometryUniqueId": 1793201308598,
+            "geometryId": "352e4457-749a-4c69-bf96-afb17421e4a3",
+            "subMeshes": null,
+            "materialUniqueId": 1793201308599,
+            "materialId": "2615e394-4e4d-4f6b-94d7-3b7e6b0e1987",
+            "metadata": {
+              "scripts": [],
+              "parentId": 266021678476449
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 1,
+            "overlayColor": [
+              0,
+              0,
+              0
+            ],
+            "applyFog": true,
+            "delayLoadingFile": "assets/technical.scene/geometries/352e4457-749a-4c69-bf96-afb17421e4a3.babylonbinarymeshdata",
+            "boundingBoxMaximum": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "boundingBoxMinimum": [
+              -0.5,
+              0,
+              -0.5
+            ],
+            "_binaryInfo": {
+              "positionsAttrDesc": {
+                "count": 72,
+                "stride": 3,
+                "offset": 0,
+                "dataType": 1
+              },
+              "normalsAttrDesc": {
+                "count": 72,
+                "stride": 3,
+                "offset": 288,
+                "dataType": 1
+              },
+              "indicesAttrDesc": {
+                "count": 36,
+                "stride": 1,
+                "offset": 576,
+                "dataType": 0
+              },
+              "subMeshesAttrDesc": {
+                "count": 1,
+                "stride": 5,
+                "offset": 720,
+                "dataType": 0
+              }
+            },
+            "positions": null,
+            "normals": null,
+            "indices": null
+          },
+          "support": {
+            "transformNodes": [],
+            "cameras": [],
+            "lights": [],
+            "materials": [
+              {
+                "tags": null,
+                "directIntensity": 1,
+                "emissiveIntensity": 1,
+                "environmentIntensity": 1,
+                "specularIntensity": 1,
+                "disableBumpMap": false,
+                "ambientTextureStrength": 1,
+                "ambientTextureImpactOnAnalyticalLights": 0,
+                "metallic": 0,
+                "roughness": 1,
+                "metallicF0Factor": 1,
+                "metallicReflectanceColor": [
+                  1,
+                  1,
+                  1
+                ],
+                "useOnlyMetallicFromMetallicReflectanceTexture": false,
+                "ambient": [
+                  0,
+                  0,
+                  0
+                ],
+                "albedo": [
+                  0.2,
+                  0.75,
+                  0.9
+                ],
+                "baseWeight": 1,
+                "reflectivity": [
+                  1,
+                  1,
+                  1
+                ],
+                "reflection": [
+                  1,
+                  1,
+                  1
+                ],
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "microSurface": 1,
+                "useLightmapAsShadowmap": false,
+                "useAlphaFromAlbedoTexture": false,
+                "forceAlphaTest": false,
+                "alphaCutOff": 0.4,
+                "useSpecularOverAlpha": true,
+                "useMicroSurfaceFromReflectivityMapAlpha": false,
+                "useRoughnessFromMetallicTextureAlpha": true,
+                "useRoughnessFromMetallicTextureGreen": false,
+                "useMetallnessFromMetallicTextureBlue": false,
+                "useAmbientOcclusionFromMetallicTextureRed": false,
+                "useAmbientInGrayScale": false,
+                "useAutoMicroSurfaceFromReflectivityMap": false,
+                "usePhysicalLightFalloff": true,
+                "useGLTFLightFalloff": false,
+                "useRadianceOverAlpha": true,
+                "useObjectSpaceNormalMap": false,
+                "useParallax": false,
+                "useParallaxOcclusion": false,
+                "parallaxScaleBias": 0.05,
+                "disableLighting": false,
+                "forceIrradianceInFragment": false,
+                "maxSimultaneousLights": 8,
+                "invertNormalMapX": false,
+                "invertNormalMapY": false,
+                "twoSidedLighting": false,
+                "useAlphaFresnel": false,
+                "useLinearAlphaFresnel": false,
+                "forceNormalForward": false,
+                "enableSpecularAntiAliasing": true,
+                "useHorizonOcclusion": true,
+                "useRadianceOcclusion": true,
+                "unlit": false,
+                "applyDecalMapAfterDetailMap": false,
+                "_imageProcessingConfiguration": {
+                  "tags": null,
+                  "colorCurves": {
+                    "tags": null,
+                    "_globalHue": 30,
+                    "_globalDensity": 0,
+                    "_globalSaturation": 0,
+                    "_globalExposure": 0,
+                    "_highlightsHue": 30,
+                    "_highlightsDensity": 0,
+                    "_highlightsSaturation": 0,
+                    "_highlightsExposure": 0,
+                    "_midtonesHue": 30,
+                    "_midtonesDensity": 0,
+                    "_midtonesSaturation": 0,
+                    "_midtonesExposure": 0
+                  },
+                  "_colorCurvesEnabled": false,
+                  "_colorGradingEnabled": false,
+                  "_colorGradingWithGreenDepth": true,
+                  "_colorGradingBGR": true,
+                  "_exposure": 1,
+                  "_toneMappingEnabled": false,
+                  "_toneMappingType": 0,
+                  "_contrast": 1,
+                  "_whiteBalanceEnabled": false,
+                  "_temperature": 6500,
+                  "_tint": 0,
+                  "vignetteStretch": 0,
+                  "vignetteCenterX": 0,
+                  "vignetteCenterY": 0,
+                  "vignetteWeight": 1.5,
+                  "vignetteColor": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "vignetteCameraFov": 0.5,
+                  "_vignetteBlendMode": 0,
+                  "_vignetteEnabled": false,
+                  "_ditheringEnabled": false,
+                  "_ditheringIntensity": 0.00392156862745098,
+                  "_skipFinalColorClamp": false,
+                  "_applyByPostProcess": false,
+                  "_isEnabled": true,
+                  "outputTextureWidth": 0,
+                  "outputTextureHeight": 0
+                },
+                "pointsCloud": false,
+                "fillMode": 0,
+                "transparencyMode": 0,
+                "id": "2615e394-4e4d-4f6b-94d7-3b7e6b0e1987",
+                "name": "test-cyan",
+                "metadata": {},
+                "checkReadyOnEveryCall": false,
+                "checkReadyOnlyOnce": false,
+                "state": "",
+                "alpha": 1,
+                "backFaceCulling": true,
+                "textureRepetitionMode": 0,
+                "textureRepetitionHexTilingParams": [
+                  1,
+                  0.6,
+                  7,
+                  0.5
+                ],
+                "cullBackFaces": true,
+                "_alphaMode": [
+                  2
+                ],
+                "_needDepthPrePass": false,
+                "disableDepthWrite": false,
+                "disableColorWrite": false,
+                "forceDepthWrite": false,
+                "depthFunction": 0,
+                "separateCullingPass": false,
+                "fogEnabled": true,
+                "pointSize": 1,
+                "zOffset": 0,
+                "zOffsetUnits": 0,
+                "_isVertexOutputInvariant": false,
+                "stencil": {
+                  "tags": null,
+                  "func": 519,
+                  "backFunc": 519,
+                  "funcRef": 1,
+                  "funcMask": 255,
+                  "opStencilFail": 7680,
+                  "opDepthFail": 7680,
+                  "opStencilDepthPass": 7681,
+                  "backOpStencilFail": 7680,
+                  "backOpDepthFail": 7680,
+                  "backOpStencilDepthPass": 7681,
+                  "mask": 255,
+                  "enabled": false
+                },
+                "uniqueId": 1793201308599,
+                "plugins": {
+                  "PBRBRDFConfiguration": {
+                    "tags": null,
+                    "useEnergyConservation": true,
+                    "useSmithVisibilityHeightCorrelated": true,
+                    "useSphericalHarmonics": true,
+                    "useSpecularGlossinessInputEnergyConservation": true,
+                    "mixIblRadianceWithIrradiance": true,
+                    "useLegacySpecularEnergyConservation": true,
+                    "baseDiffuseModel": 0,
+                    "dielectricSpecularModel": 0,
+                    "conductorSpecularModel": 0,
+                    "name": "PBRBRDF",
+                    "priority": 90,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRClearCoatConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "indexOfRefraction": 1.5,
+                    "useRoughnessFromMainTexture": true,
+                    "remapF0OnInterfaceChange": true,
+                    "isTintEnabled": false,
+                    "intensity": 1,
+                    "roughness": 0,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "tintThickness": 1,
+                    "name": "PBRClearCoat",
+                    "priority": 100,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRIridescenceConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "intensity": 1,
+                    "minimumThickness": 100,
+                    "maximumThickness": 400,
+                    "indexOfRefraction": 1.3,
+                    "name": "PBRIridescence",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRAnisotropicConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "legacy": false,
+                    "intensity": 1,
+                    "direction": [
+                      1,
+                      0
+                    ],
+                    "name": "PBRAnisotropic",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSheenConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "linkSheenWithAlbedo": false,
+                    "useRoughnessFromMainTexture": true,
+                    "albedoScaling": false,
+                    "intensity": 1,
+                    "color": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "name": "Sheen",
+                    "priority": 120,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSubSurfaceConfiguration": {
+                    "tags": null,
+                    "isRefractionEnabled": false,
+                    "isTranslucencyEnabled": false,
+                    "isDispersionEnabled": false,
+                    "isScatteringEnabled": false,
+                    "useAlbedoToTintRefraction": false,
+                    "useAlbedoToTintTranslucency": false,
+                    "indexOfRefraction": 1.5,
+                    "invertRefractionY": false,
+                    "linkRefractionWithTransparency": false,
+                    "useMaskFromThicknessTexture": false,
+                    "useGltfStyleTextures": true,
+                    "_scatteringDiffusionProfileIndex": 0,
+                    "refractionIntensity": 1,
+                    "translucencyIntensity": 1,
+                    "_volumeIndexOfRefraction": -1,
+                    "minimumThickness": 0,
+                    "maximumThickness": 1,
+                    "useThicknessAsDepth": false,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "dispersion": 0,
+                    "diffusionDistance": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "applyAlbedoAfterSubSurface": false,
+                    "legacyTranslucency": false,
+                    "name": "PBRSubSurface",
+                    "priority": 130,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": true
+                  },
+                  "DetailMapConfiguration": {
+                    "tags": null,
+                    "normalBlendMethod": 0,
+                    "isEnabled": false,
+                    "diffuseBlendLevel": 1,
+                    "roughnessBlendLevel": 1,
+                    "bumpLevel": 1,
+                    "name": "DetailMap",
+                    "priority": 140,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  }
+                },
+                "customType": "BABYLON.PBRMaterial"
+              }
+            ],
+            "geometries": {
+              "boxes": [],
+              "spheres": [],
+              "cylinders": [],
+              "toruses": [],
+              "grounds": [],
+              "planes": [],
+              "torusKnots": [],
+              "vertexData": []
+            },
+            "metadata": {
+              "scripts": [],
+              "parentId": 266021678476449
+            },
+            "basePoseMatrix": [
+              -1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "node": {
+            "name": "isekai:copy-a490a544",
+            "id": "3a57cc19-13f3-475f-abdf-17ab41b2482c",
+            "uniqueId": 64148760761331,
+            "type": "Mesh",
+            "position": [
+              1000,
+              0,
+              -800
+            ],
+            "rotationQuaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "localMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+              0.5,
+              1,
+              0.5
+            ],
+            "ellipsoidOffset": [
+              0,
+              0,
+              0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "materialId": "default material",
+            "metadata": {
+              "scripts": []
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 1,
+            "overlayColor": [
+              0,
+              0,
+              0
+            ],
+            "applyFog": true
+          },
+          "support": {
+            "transformNodes": [],
+            "cameras": [],
+            "lights": [],
+            "materials": [],
+            "metadata": {
+              "scripts": []
+            },
+            "basePoseMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "node": {
+            "name": "forma:copy-a490a544 (editar o pai)",
+            "id": "3c3826df-98e0-483c-aaeb-6c328c657138",
+            "uniqueId": 66211868023008,
+            "type": "Mesh",
+            "position": [
+              0,
+              50,
+              0
+            ],
+            "rotationQuaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "localMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+              0.5,
+              1,
+              0.5
+            ],
+            "ellipsoidOffset": [
+              0,
+              0,
+              0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "geometryUniqueId": 1715251501026,
+            "geometryId": "0ba89c0a-1fc1-414a-af14-ffbc7ee3200d",
+            "subMeshes": null,
+            "materialUniqueId": 1711813856778,
+            "materialId": "9f2b8769-ac8e-4289-b8a4-171c5b7d3139",
+            "metadata": {
+              "type": "Box",
+              "width": 100,
+              "depth": 100,
+              "height": 100,
+              "scripts": [],
+              "parentId": 64148760761331
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 0,
+            "overlayColor": [
+              0,
+              0,
+              0
+            ],
+            "renderOverlay": false,
+            "applyFog": true,
+            "delayLoadingFile": "assets/technical.scene/geometries/0ba89c0a-1fc1-414a-af14-ffbc7ee3200d.babylonbinarymeshdata",
+            "boundingBoxMaximum": [
+              50,
+              50,
+              50
+            ],
+            "boundingBoxMinimum": [
+              -50,
+              -50,
+              -50
+            ],
+            "_binaryInfo": {
+              "positionsAttrDesc": {
+                "count": 72,
+                "stride": 3,
+                "offset": 0,
+                "dataType": 1
+              },
+              "normalsAttrDesc": {
+                "count": 72,
+                "stride": 3,
+                "offset": 288,
+                "dataType": 1
+              },
+              "uvsAttrDesc": {
+                "count": 48,
+                "stride": 2,
+                "offset": 576,
+                "dataType": 1
+              },
+              "indicesAttrDesc": {
+                "count": 36,
+                "stride": 1,
+                "offset": 768,
+                "dataType": 0
+              },
+              "subMeshesAttrDesc": {
+                "count": 1,
+                "stride": 5,
+                "offset": 912,
+                "dataType": 0
+              }
+            },
+            "positions": null,
+            "normals": null,
+            "uvs": null,
+            "hasUVs": true,
+            "indices": null
+          },
+          "support": {
+            "transformNodes": [],
+            "cameras": [],
+            "lights": [],
+            "materials": [
+              {
+                "tags": null,
+                "directIntensity": 1,
+                "emissiveIntensity": 1,
+                "environmentIntensity": 1,
+                "specularIntensity": 1,
+                "disableBumpMap": false,
+                "albedoTexture": {
+                  "tags": null,
+                  "isBlocking": true,
+                  "url": "assets/amiga.jpg",
+                  "uOffset": 0,
+                  "vOffset": 0,
+                  "uScale": 1,
+                  "vScale": 1,
+                  "uAng": 0,
+                  "vAng": 0,
+                  "wAng": 0,
+                  "uRotationCenter": 0.5,
+                  "vRotationCenter": 0.5,
+                  "wRotationCenter": 0.5,
+                  "homogeneousRotationInUVTransform": false,
+                  "wrapU": 1,
+                  "wrapV": 1,
+                  "isCube": false,
+                  "is3D": false,
+                  "is2DArray": false,
+                  "gammaSpace": true,
+                  "lodGenerationOffset": 0,
+                  "lodGenerationScale": 0,
+                  "linearSpecularLOD": false,
+                  "name": "assets/amiga.jpg",
+                  "metadata": {
+                    "baseSize": {
+                      "width": 128,
+                      "height": 128
+                    }
+                  },
+                  "hasAlpha": false,
+                  "getAlphaFromRGB": false,
+                  "level": 1,
+                  "coordinatesIndex": 0,
+                  "optimizeUVAllocation": true,
+                  "coordinatesMode": 0,
+                  "wrapR": 1,
+                  "anisotropicFilteringLevel": 4,
+                  "invertZ": false,
+                  "lodLevelInAlpha": false,
+                  "isRenderTarget": false,
+                  "animations": [],
+                  "invertY": true,
+                  "samplingMode": 3,
+                  "_creationFlags": 0,
+                  "_useSRGBBuffer": false,
+                  "noMipmap": false
+                },
+                "ambientTextureStrength": 1,
+                "ambientTextureImpactOnAnalyticalLights": 0,
+                "metallic": 0,
+                "roughness": 1,
+                "metallicF0Factor": 1,
+                "metallicReflectanceColor": [
+                  1,
+                  1,
+                  1
+                ],
+                "useOnlyMetallicFromMetallicReflectanceTexture": false,
+                "ambient": [
+                  0,
+                  0,
+                  0
+                ],
+                "albedo": [
+                  1,
+                  1,
+                  1
+                ],
+                "baseWeight": 1,
+                "reflectivity": [
+                  1,
+                  1,
+                  1
+                ],
+                "reflection": [
+                  1,
+                  1,
+                  1
+                ],
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "microSurface": 1,
+                "useLightmapAsShadowmap": false,
+                "useAlphaFromAlbedoTexture": false,
+                "forceAlphaTest": false,
+                "alphaCutOff": 0.4,
+                "useSpecularOverAlpha": true,
+                "useMicroSurfaceFromReflectivityMapAlpha": false,
+                "useRoughnessFromMetallicTextureAlpha": true,
+                "useRoughnessFromMetallicTextureGreen": false,
+                "useMetallnessFromMetallicTextureBlue": false,
+                "useAmbientOcclusionFromMetallicTextureRed": false,
+                "useAmbientInGrayScale": false,
+                "useAutoMicroSurfaceFromReflectivityMap": false,
+                "usePhysicalLightFalloff": true,
+                "useGLTFLightFalloff": false,
+                "useRadianceOverAlpha": true,
+                "useObjectSpaceNormalMap": false,
+                "useParallax": false,
+                "useParallaxOcclusion": false,
+                "parallaxScaleBias": 0.05,
+                "disableLighting": false,
+                "forceIrradianceInFragment": false,
+                "maxSimultaneousLights": 8,
+                "invertNormalMapX": false,
+                "invertNormalMapY": false,
+                "twoSidedLighting": false,
+                "useAlphaFresnel": false,
+                "useLinearAlphaFresnel": false,
+                "forceNormalForward": false,
+                "enableSpecularAntiAliasing": false,
+                "useHorizonOcclusion": true,
+                "useRadianceOcclusion": true,
+                "unlit": false,
+                "applyDecalMapAfterDetailMap": false,
+                "_imageProcessingConfiguration": {
+                  "tags": null,
+                  "colorCurves": {
+                    "tags": null,
+                    "_globalHue": 30,
+                    "_globalDensity": 0,
+                    "_globalSaturation": 0,
+                    "_globalExposure": 0,
+                    "_highlightsHue": 30,
+                    "_highlightsDensity": 0,
+                    "_highlightsSaturation": 0,
+                    "_highlightsExposure": 0,
+                    "_midtonesHue": 30,
+                    "_midtonesDensity": 0,
+                    "_midtonesSaturation": 0,
+                    "_midtonesExposure": 0
+                  },
+                  "_colorCurvesEnabled": false,
+                  "_colorGradingEnabled": false,
+                  "_colorGradingWithGreenDepth": true,
+                  "_colorGradingBGR": true,
+                  "_exposure": 1,
+                  "_toneMappingEnabled": false,
+                  "_toneMappingType": 0,
+                  "_contrast": 1,
+                  "_whiteBalanceEnabled": false,
+                  "_temperature": 6500,
+                  "_tint": 0,
+                  "vignetteStretch": 0,
+                  "vignetteCenterX": 0,
+                  "vignetteCenterY": 0,
+                  "vignetteWeight": 1.5,
+                  "vignetteColor": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "vignetteCameraFov": 0.5,
+                  "_vignetteBlendMode": 0,
+                  "_vignetteEnabled": false,
+                  "_ditheringEnabled": false,
+                  "_ditheringIntensity": 0.00392156862745098,
+                  "_skipFinalColorClamp": false,
+                  "_applyByPostProcess": false,
+                  "_isEnabled": true,
+                  "outputTextureWidth": 0,
+                  "outputTextureHeight": 0
+                },
+                "pointsCloud": false,
+                "fillMode": 0,
+                "transparencyMode": 0,
+                "id": "9f2b8769-ac8e-4289-b8a4-171c5b7d3139",
+                "name": "box",
+                "checkReadyOnEveryCall": false,
+                "checkReadyOnlyOnce": false,
+                "state": "",
+                "alpha": 1,
+                "backFaceCulling": true,
+                "textureRepetitionMode": 0,
+                "textureRepetitionHexTilingParams": [
+                  1,
+                  0.6,
+                  7,
+                  0.5
+                ],
+                "cullBackFaces": true,
+                "sideOrientation": 1,
+                "_alphaMode": [
+                  2
+                ],
+                "_needDepthPrePass": false,
+                "disableDepthWrite": false,
+                "disableColorWrite": false,
+                "forceDepthWrite": false,
+                "depthFunction": 0,
+                "separateCullingPass": false,
+                "fogEnabled": true,
+                "pointSize": 1,
+                "zOffset": 0,
+                "zOffsetUnits": 0,
+                "_isVertexOutputInvariant": false,
+                "stencil": {
+                  "tags": null,
+                  "func": 519,
+                  "backFunc": 519,
+                  "funcRef": 1,
+                  "funcMask": 255,
+                  "opStencilFail": 7680,
+                  "opDepthFail": 7680,
+                  "opStencilDepthPass": 7681,
+                  "backOpStencilFail": 7680,
+                  "backOpDepthFail": 7680,
+                  "backOpStencilDepthPass": 7681,
+                  "mask": 255,
+                  "enabled": false
+                },
+                "uniqueId": 1711813856778,
+                "plugins": {
+                  "PBRBRDFConfiguration": {
+                    "tags": null,
+                    "useEnergyConservation": true,
+                    "useSmithVisibilityHeightCorrelated": true,
+                    "useSphericalHarmonics": true,
+                    "useSpecularGlossinessInputEnergyConservation": true,
+                    "mixIblRadianceWithIrradiance": true,
+                    "useLegacySpecularEnergyConservation": true,
+                    "baseDiffuseModel": 0,
+                    "dielectricSpecularModel": 0,
+                    "conductorSpecularModel": 0,
+                    "name": "PBRBRDF",
+                    "priority": 90,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRClearCoatConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "indexOfRefraction": 1.5,
+                    "useRoughnessFromMainTexture": true,
+                    "remapF0OnInterfaceChange": true,
+                    "isTintEnabled": false,
+                    "intensity": 1,
+                    "roughness": 0,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "tintThickness": 1,
+                    "name": "PBRClearCoat",
+                    "priority": 100,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRIridescenceConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "intensity": 1,
+                    "minimumThickness": 100,
+                    "maximumThickness": 400,
+                    "indexOfRefraction": 1.3,
+                    "name": "PBRIridescence",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRAnisotropicConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "legacy": false,
+                    "intensity": 1,
+                    "direction": [
+                      1,
+                      0
+                    ],
+                    "name": "PBRAnisotropic",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSheenConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "linkSheenWithAlbedo": false,
+                    "useRoughnessFromMainTexture": true,
+                    "albedoScaling": false,
+                    "intensity": 1,
+                    "color": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "name": "Sheen",
+                    "priority": 120,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSubSurfaceConfiguration": {
+                    "tags": null,
+                    "isRefractionEnabled": false,
+                    "isTranslucencyEnabled": false,
+                    "isDispersionEnabled": false,
+                    "isScatteringEnabled": false,
+                    "useAlbedoToTintRefraction": false,
+                    "useAlbedoToTintTranslucency": false,
+                    "indexOfRefraction": 1.5,
+                    "invertRefractionY": false,
+                    "linkRefractionWithTransparency": false,
+                    "useMaskFromThicknessTexture": false,
+                    "useGltfStyleTextures": false,
+                    "_scatteringDiffusionProfileIndex": 0,
+                    "refractionIntensity": 1,
+                    "translucencyIntensity": 1,
+                    "_volumeIndexOfRefraction": -1,
+                    "minimumThickness": 0,
+                    "maximumThickness": 1,
+                    "useThicknessAsDepth": false,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "dispersion": 0,
+                    "diffusionDistance": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "applyAlbedoAfterSubSurface": false,
+                    "legacyTranslucency": false,
+                    "name": "PBRSubSurface",
+                    "priority": 130,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": true
+                  },
+                  "DetailMapConfiguration": {
+                    "tags": null,
+                    "normalBlendMethod": 0,
+                    "isEnabled": false,
+                    "diffuseBlendLevel": 1,
+                    "roughnessBlendLevel": 1,
+                    "bumpLevel": 1,
+                    "name": "DetailMap",
+                    "priority": 140,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  }
+                },
+                "customType": "BABYLON.PBRMaterial"
+              }
+            ],
+            "geometries": {
+              "boxes": [],
+              "spheres": [],
+              "cylinders": [],
+              "toruses": [],
+              "grounds": [],
+              "planes": [],
+              "torusKnots": [],
+              "vertexData": []
+            },
+            "metadata": {
+              "type": "Box",
+              "width": 100,
+              "depth": 100,
+              "height": 100,
+              "scripts": [],
+              "parentId": 64148760761331
+            },
+            "basePoseMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "node": {
+            "name": "isekai:block-east",
+            "id": "65ee87f6-829e-47bd-ad7c-0c270e7bb125",
+            "uniqueId": 112075157701278,
+            "type": "Mesh",
+            "position": [
+              650,
+              0,
+              500
+            ],
+            "rotationQuaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              3.5,
+              3.25,
+              2
+            ],
+            "localMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+              0.5,
+              1,
+              0.5
+            ],
+            "ellipsoidOffset": [
+              0,
+              0,
+              0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "materialId": "default material",
+            "metadata": {
+              "scripts": []
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 1,
+            "overlayColor": [
+              0,
+              0,
+              0
+            ],
+            "applyFog": true
+          },
+          "support": {
+            "transformNodes": [],
+            "cameras": [],
+            "lights": [],
+            "materials": [],
+            "metadata": {
+              "scripts": []
+            },
+            "basePoseMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "node": {
+            "name": "forma:box-2921410f (editar o pai)",
+            "id": "72e6e4f0-6141-40e8-a392-7ca4663f4add",
+            "uniqueId": 126336009003329,
+            "type": "Mesh",
+            "position": [
+              0,
+              50,
+              0
+            ],
+            "rotationQuaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "localMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+              0.5,
+              1,
+              0.5
+            ],
+            "ellipsoidOffset": [
+              0,
+              0,
+              0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "geometryUniqueId": 1715251501026,
+            "geometryId": "0ba89c0a-1fc1-414a-af14-ffbc7ee3200d",
+            "subMeshes": null,
+            "materialUniqueId": 1711813856778,
+            "materialId": "9f2b8769-ac8e-4289-b8a4-171c5b7d3139",
+            "metadata": {
+              "type": "Box",
+              "width": 100,
+              "depth": 100,
+              "height": 100,
+              "scripts": [],
+              "parentId": 231793446194049
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 0,
+            "overlayColor": [
+              0,
+              0,
+              0
+            ],
+            "renderOverlay": false,
+            "applyFog": true,
+            "delayLoadingFile": "assets/technical.scene/geometries/0ba89c0a-1fc1-414a-af14-ffbc7ee3200d.babylonbinarymeshdata",
+            "boundingBoxMaximum": [
+              50,
+              50,
+              50
+            ],
+            "boundingBoxMinimum": [
+              -50,
+              -50,
+              -50
+            ],
+            "_binaryInfo": {
+              "positionsAttrDesc": {
+                "count": 72,
+                "stride": 3,
+                "offset": 0,
+                "dataType": 1
+              },
+              "normalsAttrDesc": {
+                "count": 72,
+                "stride": 3,
+                "offset": 288,
+                "dataType": 1
+              },
+              "uvsAttrDesc": {
+                "count": 48,
+                "stride": 2,
+                "offset": 576,
+                "dataType": 1
+              },
+              "indicesAttrDesc": {
+                "count": 36,
+                "stride": 1,
+                "offset": 768,
+                "dataType": 0
+              },
+              "subMeshesAttrDesc": {
+                "count": 1,
+                "stride": 5,
+                "offset": 912,
+                "dataType": 0
+              }
+            },
+            "positions": null,
+            "normals": null,
+            "uvs": null,
+            "hasUVs": true,
+            "indices": null
+          },
+          "support": {
+            "transformNodes": [],
+            "cameras": [],
+            "lights": [],
+            "materials": [
+              {
+                "tags": null,
+                "directIntensity": 1,
+                "emissiveIntensity": 1,
+                "environmentIntensity": 1,
+                "specularIntensity": 1,
+                "disableBumpMap": false,
+                "albedoTexture": {
+                  "tags": null,
+                  "isBlocking": true,
+                  "url": "assets/amiga.jpg",
+                  "uOffset": 0,
+                  "vOffset": 0,
+                  "uScale": 1,
+                  "vScale": 1,
+                  "uAng": 0,
+                  "vAng": 0,
+                  "wAng": 0,
+                  "uRotationCenter": 0.5,
+                  "vRotationCenter": 0.5,
+                  "wRotationCenter": 0.5,
+                  "homogeneousRotationInUVTransform": false,
+                  "wrapU": 1,
+                  "wrapV": 1,
+                  "isCube": false,
+                  "is3D": false,
+                  "is2DArray": false,
+                  "gammaSpace": true,
+                  "lodGenerationOffset": 0,
+                  "lodGenerationScale": 0,
+                  "linearSpecularLOD": false,
+                  "name": "assets/amiga.jpg",
+                  "metadata": {
+                    "baseSize": {
+                      "width": 128,
+                      "height": 128
+                    }
+                  },
+                  "hasAlpha": false,
+                  "getAlphaFromRGB": false,
+                  "level": 1,
+                  "coordinatesIndex": 0,
+                  "optimizeUVAllocation": true,
+                  "coordinatesMode": 0,
+                  "wrapR": 1,
+                  "anisotropicFilteringLevel": 4,
+                  "invertZ": false,
+                  "lodLevelInAlpha": false,
+                  "isRenderTarget": false,
+                  "animations": [],
+                  "invertY": true,
+                  "samplingMode": 3,
+                  "_creationFlags": 0,
+                  "_useSRGBBuffer": false,
+                  "noMipmap": false
+                },
+                "ambientTextureStrength": 1,
+                "ambientTextureImpactOnAnalyticalLights": 0,
+                "metallic": 0,
+                "roughness": 1,
+                "metallicF0Factor": 1,
+                "metallicReflectanceColor": [
+                  1,
+                  1,
+                  1
+                ],
+                "useOnlyMetallicFromMetallicReflectanceTexture": false,
+                "ambient": [
+                  0,
+                  0,
+                  0
+                ],
+                "albedo": [
+                  1,
+                  1,
+                  1
+                ],
+                "baseWeight": 1,
+                "reflectivity": [
+                  1,
+                  1,
+                  1
+                ],
+                "reflection": [
+                  1,
+                  1,
+                  1
+                ],
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "microSurface": 1,
+                "useLightmapAsShadowmap": false,
+                "useAlphaFromAlbedoTexture": false,
+                "forceAlphaTest": false,
+                "alphaCutOff": 0.4,
+                "useSpecularOverAlpha": true,
+                "useMicroSurfaceFromReflectivityMapAlpha": false,
+                "useRoughnessFromMetallicTextureAlpha": true,
+                "useRoughnessFromMetallicTextureGreen": false,
+                "useMetallnessFromMetallicTextureBlue": false,
+                "useAmbientOcclusionFromMetallicTextureRed": false,
+                "useAmbientInGrayScale": false,
+                "useAutoMicroSurfaceFromReflectivityMap": false,
+                "usePhysicalLightFalloff": true,
+                "useGLTFLightFalloff": false,
+                "useRadianceOverAlpha": true,
+                "useObjectSpaceNormalMap": false,
+                "useParallax": false,
+                "useParallaxOcclusion": false,
+                "parallaxScaleBias": 0.05,
+                "disableLighting": false,
+                "forceIrradianceInFragment": false,
+                "maxSimultaneousLights": 8,
+                "invertNormalMapX": false,
+                "invertNormalMapY": false,
+                "twoSidedLighting": false,
+                "useAlphaFresnel": false,
+                "useLinearAlphaFresnel": false,
+                "forceNormalForward": false,
+                "enableSpecularAntiAliasing": false,
+                "useHorizonOcclusion": true,
+                "useRadianceOcclusion": true,
+                "unlit": false,
+                "applyDecalMapAfterDetailMap": false,
+                "_imageProcessingConfiguration": {
+                  "tags": null,
+                  "colorCurves": {
+                    "tags": null,
+                    "_globalHue": 30,
+                    "_globalDensity": 0,
+                    "_globalSaturation": 0,
+                    "_globalExposure": 0,
+                    "_highlightsHue": 30,
+                    "_highlightsDensity": 0,
+                    "_highlightsSaturation": 0,
+                    "_highlightsExposure": 0,
+                    "_midtonesHue": 30,
+                    "_midtonesDensity": 0,
+                    "_midtonesSaturation": 0,
+                    "_midtonesExposure": 0
+                  },
+                  "_colorCurvesEnabled": false,
+                  "_colorGradingEnabled": false,
+                  "_colorGradingWithGreenDepth": true,
+                  "_colorGradingBGR": true,
+                  "_exposure": 1,
+                  "_toneMappingEnabled": false,
+                  "_toneMappingType": 0,
+                  "_contrast": 1,
+                  "_whiteBalanceEnabled": false,
+                  "_temperature": 6500,
+                  "_tint": 0,
+                  "vignetteStretch": 0,
+                  "vignetteCenterX": 0,
+                  "vignetteCenterY": 0,
+                  "vignetteWeight": 1.5,
+                  "vignetteColor": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "vignetteCameraFov": 0.5,
+                  "_vignetteBlendMode": 0,
+                  "_vignetteEnabled": false,
+                  "_ditheringEnabled": false,
+                  "_ditheringIntensity": 0.00392156862745098,
+                  "_skipFinalColorClamp": false,
+                  "_applyByPostProcess": false,
+                  "_isEnabled": true,
+                  "outputTextureWidth": 0,
+                  "outputTextureHeight": 0
+                },
+                "pointsCloud": false,
+                "fillMode": 0,
+                "transparencyMode": 0,
+                "id": "9f2b8769-ac8e-4289-b8a4-171c5b7d3139",
+                "name": "box",
+                "checkReadyOnEveryCall": false,
+                "checkReadyOnlyOnce": false,
+                "state": "",
+                "alpha": 1,
+                "backFaceCulling": true,
+                "textureRepetitionMode": 0,
+                "textureRepetitionHexTilingParams": [
+                  1,
+                  0.6,
+                  7,
+                  0.5
+                ],
+                "cullBackFaces": true,
+                "sideOrientation": 1,
+                "_alphaMode": [
+                  2
+                ],
+                "_needDepthPrePass": false,
+                "disableDepthWrite": false,
+                "disableColorWrite": false,
+                "forceDepthWrite": false,
+                "depthFunction": 0,
+                "separateCullingPass": false,
+                "fogEnabled": true,
+                "pointSize": 1,
+                "zOffset": 0,
+                "zOffsetUnits": 0,
+                "_isVertexOutputInvariant": false,
+                "stencil": {
+                  "tags": null,
+                  "func": 519,
+                  "backFunc": 519,
+                  "funcRef": 1,
+                  "funcMask": 255,
+                  "opStencilFail": 7680,
+                  "opDepthFail": 7680,
+                  "opStencilDepthPass": 7681,
+                  "backOpStencilFail": 7680,
+                  "backOpDepthFail": 7680,
+                  "backOpStencilDepthPass": 7681,
+                  "mask": 255,
+                  "enabled": false
+                },
+                "uniqueId": 1711813856778,
+                "plugins": {
+                  "PBRBRDFConfiguration": {
+                    "tags": null,
+                    "useEnergyConservation": true,
+                    "useSmithVisibilityHeightCorrelated": true,
+                    "useSphericalHarmonics": true,
+                    "useSpecularGlossinessInputEnergyConservation": true,
+                    "mixIblRadianceWithIrradiance": true,
+                    "useLegacySpecularEnergyConservation": true,
+                    "baseDiffuseModel": 0,
+                    "dielectricSpecularModel": 0,
+                    "conductorSpecularModel": 0,
+                    "name": "PBRBRDF",
+                    "priority": 90,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRClearCoatConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "indexOfRefraction": 1.5,
+                    "useRoughnessFromMainTexture": true,
+                    "remapF0OnInterfaceChange": true,
+                    "isTintEnabled": false,
+                    "intensity": 1,
+                    "roughness": 0,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "tintThickness": 1,
+                    "name": "PBRClearCoat",
+                    "priority": 100,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRIridescenceConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "intensity": 1,
+                    "minimumThickness": 100,
+                    "maximumThickness": 400,
+                    "indexOfRefraction": 1.3,
+                    "name": "PBRIridescence",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRAnisotropicConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "legacy": false,
+                    "intensity": 1,
+                    "direction": [
+                      1,
+                      0
+                    ],
+                    "name": "PBRAnisotropic",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSheenConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "linkSheenWithAlbedo": false,
+                    "useRoughnessFromMainTexture": true,
+                    "albedoScaling": false,
+                    "intensity": 1,
+                    "color": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "name": "Sheen",
+                    "priority": 120,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSubSurfaceConfiguration": {
+                    "tags": null,
+                    "isRefractionEnabled": false,
+                    "isTranslucencyEnabled": false,
+                    "isDispersionEnabled": false,
+                    "isScatteringEnabled": false,
+                    "useAlbedoToTintRefraction": false,
+                    "useAlbedoToTintTranslucency": false,
+                    "indexOfRefraction": 1.5,
+                    "invertRefractionY": false,
+                    "linkRefractionWithTransparency": false,
+                    "useMaskFromThicknessTexture": false,
+                    "useGltfStyleTextures": false,
+                    "_scatteringDiffusionProfileIndex": 0,
+                    "refractionIntensity": 1,
+                    "translucencyIntensity": 1,
+                    "_volumeIndexOfRefraction": -1,
+                    "minimumThickness": 0,
+                    "maximumThickness": 1,
+                    "useThicknessAsDepth": false,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "dispersion": 0,
+                    "diffusionDistance": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "applyAlbedoAfterSubSurface": false,
+                    "legacyTranslucency": false,
+                    "name": "PBRSubSurface",
+                    "priority": 130,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": true
+                  },
+                  "DetailMapConfiguration": {
+                    "tags": null,
+                    "normalBlendMethod": 0,
+                    "isEnabled": false,
+                    "diffuseBlendLevel": 1,
+                    "roughnessBlendLevel": 1,
+                    "bumpLevel": 1,
+                    "name": "DetailMap",
+                    "priority": 140,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  }
+                },
+                "customType": "BABYLON.PBRMaterial"
+              }
+            ],
+            "geometries": {
+              "boxes": [],
+              "spheres": [],
+              "cylinders": [],
+              "toruses": [],
+              "grounds": [],
+              "planes": [],
+              "torusKnots": [],
+              "vertexData": []
+            },
+            "metadata": {
+              "type": "Box",
+              "width": 100,
+              "depth": 100,
+              "height": 100,
+              "scripts": [],
+              "parentId": 231793446194049
+            },
+            "basePoseMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "node": {
+            "name": "isekai:block-west",
+            "id": "735ff681-fc32-4a12-aeff-63af5a13294b",
+            "uniqueId": 126855994801202,
+            "type": "Mesh",
+            "position": [
+              -800,
+              0,
+              600
+            ],
+            "rotationQuaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              2,
+              2,
+              2
+            ],
+            "localMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+              0.5,
+              1,
+              0.5
+            ],
+            "ellipsoidOffset": [
+              0,
+              0,
+              0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "materialId": "default material",
+            "metadata": {
+              "scripts": []
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 1,
+            "overlayColor": [
+              0,
+              0,
+              0
+            ],
+            "applyFog": true
+          },
+          "support": {
+            "transformNodes": [],
+            "cameras": [],
+            "lights": [],
+            "materials": [],
+            "metadata": {
+              "scripts": []
+            },
+            "basePoseMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "node": {
+            "name": "isekai:copy-a210e6a9",
+            "id": "82e62aa7-1d95-4563-a542-ec7839a7cd9c",
+            "uniqueId": 143925069684117,
+            "type": "Mesh",
+            "position": [
+              800,
+              0,
+              -800
+            ],
+            "rotationQuaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              100,
+              100,
+              100
+            ],
+            "localMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+              0.5,
+              1,
+              0.5
+            ],
+            "ellipsoidOffset": [
+              0,
+              0,
+              0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "materialId": "default material",
+            "metadata": {
+              "scripts": []
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 1,
+            "overlayColor": [
+              0,
+              0,
+              0
+            ],
+            "applyFog": true
+          },
+          "support": {
+            "transformNodes": [],
+            "cameras": [],
+            "lights": [],
+            "materials": [],
+            "metadata": {
+              "scripts": []
+            },
+            "basePoseMatrix": [
+              -1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "node": {
+            "name": "forma:block-west (editar o pai)",
+            "id": "8e5678d4-0a49-4d55-a0ae-32e7a8bf8616",
+            "uniqueId": 156502045493833,
+            "type": "Mesh",
+            "position": [
+              0,
+              50,
+              0
+            ],
+            "rotationQuaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "localMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+              0.5,
+              1,
+              0.5
+            ],
+            "ellipsoidOffset": [
+              0,
+              0,
+              0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "geometryUniqueId": 1715251501026,
+            "geometryId": "0ba89c0a-1fc1-414a-af14-ffbc7ee3200d",
+            "subMeshes": null,
+            "materialUniqueId": 1711813856778,
+            "materialId": "9f2b8769-ac8e-4289-b8a4-171c5b7d3139",
+            "metadata": {
+              "type": "Box",
+              "width": 100,
+              "depth": 100,
+              "height": 100,
+              "scripts": [],
+              "parentId": 126855994801202
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 0,
+            "overlayColor": [
+              0,
+              0,
+              0
+            ],
+            "renderOverlay": false,
+            "applyFog": true,
+            "delayLoadingFile": "assets/technical.scene/geometries/0ba89c0a-1fc1-414a-af14-ffbc7ee3200d.babylonbinarymeshdata",
+            "boundingBoxMaximum": [
+              50,
+              50,
+              50
+            ],
+            "boundingBoxMinimum": [
+              -50,
+              -50,
+              -50
+            ],
+            "_binaryInfo": {
+              "positionsAttrDesc": {
+                "count": 72,
+                "stride": 3,
+                "offset": 0,
+                "dataType": 1
+              },
+              "normalsAttrDesc": {
+                "count": 72,
+                "stride": 3,
+                "offset": 288,
+                "dataType": 1
+              },
+              "uvsAttrDesc": {
+                "count": 48,
+                "stride": 2,
+                "offset": 576,
+                "dataType": 1
+              },
+              "indicesAttrDesc": {
+                "count": 36,
+                "stride": 1,
+                "offset": 768,
+                "dataType": 0
+              },
+              "subMeshesAttrDesc": {
+                "count": 1,
+                "stride": 5,
+                "offset": 912,
+                "dataType": 0
+              }
+            },
+            "positions": null,
+            "normals": null,
+            "uvs": null,
+            "hasUVs": true,
+            "indices": null
+          },
+          "support": {
+            "transformNodes": [],
+            "cameras": [],
+            "lights": [],
+            "materials": [
+              {
+                "tags": null,
+                "directIntensity": 1,
+                "emissiveIntensity": 1,
+                "environmentIntensity": 1,
+                "specularIntensity": 1,
+                "disableBumpMap": false,
+                "albedoTexture": {
+                  "tags": null,
+                  "isBlocking": true,
+                  "url": "assets/amiga.jpg",
+                  "uOffset": 0,
+                  "vOffset": 0,
+                  "uScale": 1,
+                  "vScale": 1,
+                  "uAng": 0,
+                  "vAng": 0,
+                  "wAng": 0,
+                  "uRotationCenter": 0.5,
+                  "vRotationCenter": 0.5,
+                  "wRotationCenter": 0.5,
+                  "homogeneousRotationInUVTransform": false,
+                  "wrapU": 1,
+                  "wrapV": 1,
+                  "isCube": false,
+                  "is3D": false,
+                  "is2DArray": false,
+                  "gammaSpace": true,
+                  "lodGenerationOffset": 0,
+                  "lodGenerationScale": 0,
+                  "linearSpecularLOD": false,
+                  "name": "assets/amiga.jpg",
+                  "metadata": {
+                    "baseSize": {
+                      "width": 128,
+                      "height": 128
+                    }
+                  },
+                  "hasAlpha": false,
+                  "getAlphaFromRGB": false,
+                  "level": 1,
+                  "coordinatesIndex": 0,
+                  "optimizeUVAllocation": true,
+                  "coordinatesMode": 0,
+                  "wrapR": 1,
+                  "anisotropicFilteringLevel": 4,
+                  "invertZ": false,
+                  "lodLevelInAlpha": false,
+                  "isRenderTarget": false,
+                  "animations": [],
+                  "invertY": true,
+                  "samplingMode": 3,
+                  "_creationFlags": 0,
+                  "_useSRGBBuffer": false,
+                  "noMipmap": false
+                },
+                "ambientTextureStrength": 1,
+                "ambientTextureImpactOnAnalyticalLights": 0,
+                "metallic": 0,
+                "roughness": 1,
+                "metallicF0Factor": 1,
+                "metallicReflectanceColor": [
+                  1,
+                  1,
+                  1
+                ],
+                "useOnlyMetallicFromMetallicReflectanceTexture": false,
+                "ambient": [
+                  0,
+                  0,
+                  0
+                ],
+                "albedo": [
+                  1,
+                  1,
+                  1
+                ],
+                "baseWeight": 1,
+                "reflectivity": [
+                  1,
+                  1,
+                  1
+                ],
+                "reflection": [
+                  1,
+                  1,
+                  1
+                ],
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "microSurface": 1,
+                "useLightmapAsShadowmap": false,
+                "useAlphaFromAlbedoTexture": false,
+                "forceAlphaTest": false,
+                "alphaCutOff": 0.4,
+                "useSpecularOverAlpha": true,
+                "useMicroSurfaceFromReflectivityMapAlpha": false,
+                "useRoughnessFromMetallicTextureAlpha": true,
+                "useRoughnessFromMetallicTextureGreen": false,
+                "useMetallnessFromMetallicTextureBlue": false,
+                "useAmbientOcclusionFromMetallicTextureRed": false,
+                "useAmbientInGrayScale": false,
+                "useAutoMicroSurfaceFromReflectivityMap": false,
+                "usePhysicalLightFalloff": true,
+                "useGLTFLightFalloff": false,
+                "useRadianceOverAlpha": true,
+                "useObjectSpaceNormalMap": false,
+                "useParallax": false,
+                "useParallaxOcclusion": false,
+                "parallaxScaleBias": 0.05,
+                "disableLighting": false,
+                "forceIrradianceInFragment": false,
+                "maxSimultaneousLights": 8,
+                "invertNormalMapX": false,
+                "invertNormalMapY": false,
+                "twoSidedLighting": false,
+                "useAlphaFresnel": false,
+                "useLinearAlphaFresnel": false,
+                "forceNormalForward": false,
+                "enableSpecularAntiAliasing": false,
+                "useHorizonOcclusion": true,
+                "useRadianceOcclusion": true,
+                "unlit": false,
+                "applyDecalMapAfterDetailMap": false,
+                "_imageProcessingConfiguration": {
+                  "tags": null,
+                  "colorCurves": {
+                    "tags": null,
+                    "_globalHue": 30,
+                    "_globalDensity": 0,
+                    "_globalSaturation": 0,
+                    "_globalExposure": 0,
+                    "_highlightsHue": 30,
+                    "_highlightsDensity": 0,
+                    "_highlightsSaturation": 0,
+                    "_highlightsExposure": 0,
+                    "_midtonesHue": 30,
+                    "_midtonesDensity": 0,
+                    "_midtonesSaturation": 0,
+                    "_midtonesExposure": 0
+                  },
+                  "_colorCurvesEnabled": false,
+                  "_colorGradingEnabled": false,
+                  "_colorGradingWithGreenDepth": true,
+                  "_colorGradingBGR": true,
+                  "_exposure": 1,
+                  "_toneMappingEnabled": false,
+                  "_toneMappingType": 0,
+                  "_contrast": 1,
+                  "_whiteBalanceEnabled": false,
+                  "_temperature": 6500,
+                  "_tint": 0,
+                  "vignetteStretch": 0,
+                  "vignetteCenterX": 0,
+                  "vignetteCenterY": 0,
+                  "vignetteWeight": 1.5,
+                  "vignetteColor": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "vignetteCameraFov": 0.5,
+                  "_vignetteBlendMode": 0,
+                  "_vignetteEnabled": false,
+                  "_ditheringEnabled": false,
+                  "_ditheringIntensity": 0.00392156862745098,
+                  "_skipFinalColorClamp": false,
+                  "_applyByPostProcess": false,
+                  "_isEnabled": true,
+                  "outputTextureWidth": 0,
+                  "outputTextureHeight": 0
+                },
+                "pointsCloud": false,
+                "fillMode": 0,
+                "transparencyMode": 0,
+                "id": "9f2b8769-ac8e-4289-b8a4-171c5b7d3139",
+                "name": "box",
+                "checkReadyOnEveryCall": false,
+                "checkReadyOnlyOnce": false,
+                "state": "",
+                "alpha": 1,
+                "backFaceCulling": true,
+                "textureRepetitionMode": 0,
+                "textureRepetitionHexTilingParams": [
+                  1,
+                  0.6,
+                  7,
+                  0.5
+                ],
+                "cullBackFaces": true,
+                "sideOrientation": 1,
+                "_alphaMode": [
+                  2
+                ],
+                "_needDepthPrePass": false,
+                "disableDepthWrite": false,
+                "disableColorWrite": false,
+                "forceDepthWrite": false,
+                "depthFunction": 0,
+                "separateCullingPass": false,
+                "fogEnabled": true,
+                "pointSize": 1,
+                "zOffset": 0,
+                "zOffsetUnits": 0,
+                "_isVertexOutputInvariant": false,
+                "stencil": {
+                  "tags": null,
+                  "func": 519,
+                  "backFunc": 519,
+                  "funcRef": 1,
+                  "funcMask": 255,
+                  "opStencilFail": 7680,
+                  "opDepthFail": 7680,
+                  "opStencilDepthPass": 7681,
+                  "backOpStencilFail": 7680,
+                  "backOpDepthFail": 7680,
+                  "backOpStencilDepthPass": 7681,
+                  "mask": 255,
+                  "enabled": false
+                },
+                "uniqueId": 1711813856778,
+                "plugins": {
+                  "PBRBRDFConfiguration": {
+                    "tags": null,
+                    "useEnergyConservation": true,
+                    "useSmithVisibilityHeightCorrelated": true,
+                    "useSphericalHarmonics": true,
+                    "useSpecularGlossinessInputEnergyConservation": true,
+                    "mixIblRadianceWithIrradiance": true,
+                    "useLegacySpecularEnergyConservation": true,
+                    "baseDiffuseModel": 0,
+                    "dielectricSpecularModel": 0,
+                    "conductorSpecularModel": 0,
+                    "name": "PBRBRDF",
+                    "priority": 90,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRClearCoatConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "indexOfRefraction": 1.5,
+                    "useRoughnessFromMainTexture": true,
+                    "remapF0OnInterfaceChange": true,
+                    "isTintEnabled": false,
+                    "intensity": 1,
+                    "roughness": 0,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "tintThickness": 1,
+                    "name": "PBRClearCoat",
+                    "priority": 100,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRIridescenceConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "intensity": 1,
+                    "minimumThickness": 100,
+                    "maximumThickness": 400,
+                    "indexOfRefraction": 1.3,
+                    "name": "PBRIridescence",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRAnisotropicConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "legacy": false,
+                    "intensity": 1,
+                    "direction": [
+                      1,
+                      0
+                    ],
+                    "name": "PBRAnisotropic",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSheenConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "linkSheenWithAlbedo": false,
+                    "useRoughnessFromMainTexture": true,
+                    "albedoScaling": false,
+                    "intensity": 1,
+                    "color": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "name": "Sheen",
+                    "priority": 120,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSubSurfaceConfiguration": {
+                    "tags": null,
+                    "isRefractionEnabled": false,
+                    "isTranslucencyEnabled": false,
+                    "isDispersionEnabled": false,
+                    "isScatteringEnabled": false,
+                    "useAlbedoToTintRefraction": false,
+                    "useAlbedoToTintTranslucency": false,
+                    "indexOfRefraction": 1.5,
+                    "invertRefractionY": false,
+                    "linkRefractionWithTransparency": false,
+                    "useMaskFromThicknessTexture": false,
+                    "useGltfStyleTextures": false,
+                    "_scatteringDiffusionProfileIndex": 0,
+                    "refractionIntensity": 1,
+                    "translucencyIntensity": 1,
+                    "_volumeIndexOfRefraction": -1,
+                    "minimumThickness": 0,
+                    "maximumThickness": 1,
+                    "useThicknessAsDepth": false,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "dispersion": 0,
+                    "diffusionDistance": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "applyAlbedoAfterSubSurface": false,
+                    "legacyTranslucency": false,
+                    "name": "PBRSubSurface",
+                    "priority": 130,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": true
+                  },
+                  "DetailMapConfiguration": {
+                    "tags": null,
+                    "normalBlendMethod": 0,
+                    "isEnabled": false,
+                    "diffuseBlendLevel": 1,
+                    "roughnessBlendLevel": 1,
+                    "bumpLevel": 1,
+                    "name": "DetailMap",
+                    "priority": 140,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  }
+                },
+                "customType": "BABYLON.PBRMaterial"
+              }
+            ],
+            "geometries": {
+              "boxes": [],
+              "spheres": [],
+              "cylinders": [],
+              "toruses": [],
+              "grounds": [],
+              "planes": [],
+              "torusKnots": [],
+              "vertexData": []
+            },
+            "metadata": {
+              "type": "Box",
+              "width": 100,
+              "depth": 100,
+              "height": 100,
+              "scripts": [],
+              "parentId": 126855994801202
+            },
+            "basePoseMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "node": {
+            "name": "modelo:copy-a210e6a9 (editar o pai)",
+            "id": "928f3abd-b337-431c-a618-78e3fe4d8daf",
+            "uniqueId": 161143863489335,
+            "type": "Mesh",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotationQuaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "localMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+              0.5,
+              1,
+              0.5
+            ],
+            "ellipsoidOffset": [
+              0,
+              0,
+              0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "geometryUniqueId": 1793201308598,
+            "geometryId": "352e4457-749a-4c69-bf96-afb17421e4a3",
+            "subMeshes": null,
+            "materialUniqueId": 1793201308599,
+            "materialId": "2615e394-4e4d-4f6b-94d7-3b7e6b0e1987",
+            "metadata": {
+              "scripts": [],
+              "parentId": 143925069684117
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 1,
+            "overlayColor": [
+              0,
+              0,
+              0
+            ],
+            "applyFog": true,
+            "delayLoadingFile": "assets/technical.scene/geometries/352e4457-749a-4c69-bf96-afb17421e4a3.babylonbinarymeshdata",
+            "boundingBoxMaximum": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "boundingBoxMinimum": [
+              -0.5,
+              0,
+              -0.5
+            ],
+            "_binaryInfo": {
+              "positionsAttrDesc": {
+                "count": 72,
+                "stride": 3,
+                "offset": 0,
+                "dataType": 1
+              },
+              "normalsAttrDesc": {
+                "count": 72,
+                "stride": 3,
+                "offset": 288,
+                "dataType": 1
+              },
+              "indicesAttrDesc": {
+                "count": 36,
+                "stride": 1,
+                "offset": 576,
+                "dataType": 0
+              },
+              "subMeshesAttrDesc": {
+                "count": 1,
+                "stride": 5,
+                "offset": 720,
+                "dataType": 0
+              }
+            },
+            "positions": null,
+            "normals": null,
+            "indices": null
+          },
+          "support": {
+            "transformNodes": [],
+            "cameras": [],
+            "lights": [],
+            "materials": [
+              {
+                "tags": null,
+                "directIntensity": 1,
+                "emissiveIntensity": 1,
+                "environmentIntensity": 1,
+                "specularIntensity": 1,
+                "disableBumpMap": false,
+                "ambientTextureStrength": 1,
+                "ambientTextureImpactOnAnalyticalLights": 0,
+                "metallic": 0,
+                "roughness": 1,
+                "metallicF0Factor": 1,
+                "metallicReflectanceColor": [
+                  1,
+                  1,
+                  1
+                ],
+                "useOnlyMetallicFromMetallicReflectanceTexture": false,
+                "ambient": [
+                  0,
+                  0,
+                  0
+                ],
+                "albedo": [
+                  0.2,
+                  0.75,
+                  0.9
+                ],
+                "baseWeight": 1,
+                "reflectivity": [
+                  1,
+                  1,
+                  1
+                ],
+                "reflection": [
+                  1,
+                  1,
+                  1
+                ],
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "microSurface": 1,
+                "useLightmapAsShadowmap": false,
+                "useAlphaFromAlbedoTexture": false,
+                "forceAlphaTest": false,
+                "alphaCutOff": 0.4,
+                "useSpecularOverAlpha": true,
+                "useMicroSurfaceFromReflectivityMapAlpha": false,
+                "useRoughnessFromMetallicTextureAlpha": true,
+                "useRoughnessFromMetallicTextureGreen": false,
+                "useMetallnessFromMetallicTextureBlue": false,
+                "useAmbientOcclusionFromMetallicTextureRed": false,
+                "useAmbientInGrayScale": false,
+                "useAutoMicroSurfaceFromReflectivityMap": false,
+                "usePhysicalLightFalloff": true,
+                "useGLTFLightFalloff": false,
+                "useRadianceOverAlpha": true,
+                "useObjectSpaceNormalMap": false,
+                "useParallax": false,
+                "useParallaxOcclusion": false,
+                "parallaxScaleBias": 0.05,
+                "disableLighting": false,
+                "forceIrradianceInFragment": false,
+                "maxSimultaneousLights": 8,
+                "invertNormalMapX": false,
+                "invertNormalMapY": false,
+                "twoSidedLighting": false,
+                "useAlphaFresnel": false,
+                "useLinearAlphaFresnel": false,
+                "forceNormalForward": false,
+                "enableSpecularAntiAliasing": true,
+                "useHorizonOcclusion": true,
+                "useRadianceOcclusion": true,
+                "unlit": false,
+                "applyDecalMapAfterDetailMap": false,
+                "_imageProcessingConfiguration": {
+                  "tags": null,
+                  "colorCurves": {
+                    "tags": null,
+                    "_globalHue": 30,
+                    "_globalDensity": 0,
+                    "_globalSaturation": 0,
+                    "_globalExposure": 0,
+                    "_highlightsHue": 30,
+                    "_highlightsDensity": 0,
+                    "_highlightsSaturation": 0,
+                    "_highlightsExposure": 0,
+                    "_midtonesHue": 30,
+                    "_midtonesDensity": 0,
+                    "_midtonesSaturation": 0,
+                    "_midtonesExposure": 0
+                  },
+                  "_colorCurvesEnabled": false,
+                  "_colorGradingEnabled": false,
+                  "_colorGradingWithGreenDepth": true,
+                  "_colorGradingBGR": true,
+                  "_exposure": 1,
+                  "_toneMappingEnabled": false,
+                  "_toneMappingType": 0,
+                  "_contrast": 1,
+                  "_whiteBalanceEnabled": false,
+                  "_temperature": 6500,
+                  "_tint": 0,
+                  "vignetteStretch": 0,
+                  "vignetteCenterX": 0,
+                  "vignetteCenterY": 0,
+                  "vignetteWeight": 1.5,
+                  "vignetteColor": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "vignetteCameraFov": 0.5,
+                  "_vignetteBlendMode": 0,
+                  "_vignetteEnabled": false,
+                  "_ditheringEnabled": false,
+                  "_ditheringIntensity": 0.00392156862745098,
+                  "_skipFinalColorClamp": false,
+                  "_applyByPostProcess": false,
+                  "_isEnabled": true,
+                  "outputTextureWidth": 0,
+                  "outputTextureHeight": 0
+                },
+                "pointsCloud": false,
+                "fillMode": 0,
+                "transparencyMode": 0,
+                "id": "2615e394-4e4d-4f6b-94d7-3b7e6b0e1987",
+                "name": "test-cyan",
+                "metadata": {},
+                "checkReadyOnEveryCall": false,
+                "checkReadyOnlyOnce": false,
+                "state": "",
+                "alpha": 1,
+                "backFaceCulling": true,
+                "textureRepetitionMode": 0,
+                "textureRepetitionHexTilingParams": [
+                  1,
+                  0.6,
+                  7,
+                  0.5
+                ],
+                "cullBackFaces": true,
+                "_alphaMode": [
+                  2
+                ],
+                "_needDepthPrePass": false,
+                "disableDepthWrite": false,
+                "disableColorWrite": false,
+                "forceDepthWrite": false,
+                "depthFunction": 0,
+                "separateCullingPass": false,
+                "fogEnabled": true,
+                "pointSize": 1,
+                "zOffset": 0,
+                "zOffsetUnits": 0,
+                "_isVertexOutputInvariant": false,
+                "stencil": {
+                  "tags": null,
+                  "func": 519,
+                  "backFunc": 519,
+                  "funcRef": 1,
+                  "funcMask": 255,
+                  "opStencilFail": 7680,
+                  "opDepthFail": 7680,
+                  "opStencilDepthPass": 7681,
+                  "backOpStencilFail": 7680,
+                  "backOpDepthFail": 7680,
+                  "backOpStencilDepthPass": 7681,
+                  "mask": 255,
+                  "enabled": false
+                },
+                "uniqueId": 1793201308599,
+                "plugins": {
+                  "PBRBRDFConfiguration": {
+                    "tags": null,
+                    "useEnergyConservation": true,
+                    "useSmithVisibilityHeightCorrelated": true,
+                    "useSphericalHarmonics": true,
+                    "useSpecularGlossinessInputEnergyConservation": true,
+                    "mixIblRadianceWithIrradiance": true,
+                    "useLegacySpecularEnergyConservation": true,
+                    "baseDiffuseModel": 0,
+                    "dielectricSpecularModel": 0,
+                    "conductorSpecularModel": 0,
+                    "name": "PBRBRDF",
+                    "priority": 90,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRClearCoatConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "indexOfRefraction": 1.5,
+                    "useRoughnessFromMainTexture": true,
+                    "remapF0OnInterfaceChange": true,
+                    "isTintEnabled": false,
+                    "intensity": 1,
+                    "roughness": 0,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "tintThickness": 1,
+                    "name": "PBRClearCoat",
+                    "priority": 100,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRIridescenceConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "intensity": 1,
+                    "minimumThickness": 100,
+                    "maximumThickness": 400,
+                    "indexOfRefraction": 1.3,
+                    "name": "PBRIridescence",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRAnisotropicConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "legacy": false,
+                    "intensity": 1,
+                    "direction": [
+                      1,
+                      0
+                    ],
+                    "name": "PBRAnisotropic",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSheenConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "linkSheenWithAlbedo": false,
+                    "useRoughnessFromMainTexture": true,
+                    "albedoScaling": false,
+                    "intensity": 1,
+                    "color": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "name": "Sheen",
+                    "priority": 120,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSubSurfaceConfiguration": {
+                    "tags": null,
+                    "isRefractionEnabled": false,
+                    "isTranslucencyEnabled": false,
+                    "isDispersionEnabled": false,
+                    "isScatteringEnabled": false,
+                    "useAlbedoToTintRefraction": false,
+                    "useAlbedoToTintTranslucency": false,
+                    "indexOfRefraction": 1.5,
+                    "invertRefractionY": false,
+                    "linkRefractionWithTransparency": false,
+                    "useMaskFromThicknessTexture": false,
+                    "useGltfStyleTextures": true,
+                    "_scatteringDiffusionProfileIndex": 0,
+                    "refractionIntensity": 1,
+                    "translucencyIntensity": 1,
+                    "_volumeIndexOfRefraction": -1,
+                    "minimumThickness": 0,
+                    "maximumThickness": 1,
+                    "useThicknessAsDepth": false,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "dispersion": 0,
+                    "diffusionDistance": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "applyAlbedoAfterSubSurface": false,
+                    "legacyTranslucency": false,
+                    "name": "PBRSubSurface",
+                    "priority": 130,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": true
+                  },
+                  "DetailMapConfiguration": {
+                    "tags": null,
+                    "normalBlendMethod": 0,
+                    "isEnabled": false,
+                    "diffuseBlendLevel": 1,
+                    "roughnessBlendLevel": 1,
+                    "bumpLevel": 1,
+                    "name": "DetailMap",
+                    "priority": 140,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  }
+                },
+                "customType": "BABYLON.PBRMaterial"
+              }
+            ],
+            "geometries": {
+              "boxes": [],
+              "spheres": [],
+              "cylinders": [],
+              "toruses": [],
+              "grounds": [],
+              "planes": [],
+              "torusKnots": [],
+              "vertexData": []
+            },
+            "metadata": {
+              "scripts": [],
+              "parentId": 143925069684117
+            },
+            "basePoseMatrix": [
+              -1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "node": {
+            "name": "isekai:marker-a",
+            "id": "a55f71fe-e19d-40c9-a092-1360a43f95a8",
+            "uniqueId": 181829353005469,
+            "type": "Mesh",
+            "position": [
+              4030.127018922193,
+              0,
+              -2799.9999999999995
+            ],
+            "rotationQuaternion": [
+              0,
+              0.25881904510252074,
+              0,
+              0.9659258262890683
+            ],
+            "scaling": [
+              305.99999999999983,
+              218.99999999999994,
+              32.99999999999997
+            ],
+            "localMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+              0.5,
+              1,
+              0.5
+            ],
+            "ellipsoidOffset": [
+              0,
+              0,
+              0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "materialId": "default material",
+            "metadata": {
+              "scripts": []
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 1,
+            "overlayColor": [
+              0,
+              0,
+              0
+            ],
+            "applyFog": true
+          },
+          "support": {
+            "transformNodes": [],
+            "cameras": [],
+            "lights": [],
+            "materials": [],
+            "metadata": {
+              "scripts": []
+            },
+            "basePoseMatrix": [
+              -1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "node": {
+            "name": "referencia:piso (nao exportar)",
+            "id": "b41e8592-2b02-4c0e-a7fb-c8af01ce09ce",
+            "uniqueId": 198043182967554,
+            "type": "GroundMesh",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scaling": [
+              0.0234375,
+              1,
+              0.01953125
+            ],
+            "localMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+              0.5,
+              1,
+              0.5
+            ],
+            "ellipsoidOffset": [
+              0,
+              0,
+              0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "geometryUniqueId": 1716121479530,
+            "geometryId": "fa4be5bf-7e53-4da5-8976-f2f037d975df",
+            "subMeshes": null,
+            "materialUniqueId": 1711813881026,
+            "materialId": "27c18987-1817-46cd-bdb0-2328f55c7f8b",
+            "metadata": {
+              "type": "Ground",
+              "width": 102400,
+              "height": 102400,
+              "minHeight": 0,
+              "maxHeight": 150,
+              "smoothFactor": 0,
+              "heightMapTexturePath": null,
+              "alphaFilter": 0,
+              "colorFilter": [
+                1,
+                1,
+                1
+              ],
+              "scripts": []
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 0,
+            "overlayColor": [
+              0,
+              0,
+              0
+            ],
+            "renderOverlay": false,
+            "applyFog": true,
+            "subdivisionsX": 1,
+            "subdivisionsY": 1,
+            "minX": -512,
+            "maxX": 512,
+            "minZ": -512,
+            "maxZ": 512,
+            "width": 1024,
+            "height": 1024,
+            "delayLoadingFile": "assets/technical.scene/geometries/fa4be5bf-7e53-4da5-8976-f2f037d975df.babylonbinarymeshdata",
+            "boundingBoxMaximum": [
+              51200,
+              0,
+              51200
+            ],
+            "boundingBoxMinimum": [
+              -51200,
+              0,
+              -51200
+            ],
+            "_binaryInfo": {
+              "positionsAttrDesc": {
+                "count": 12,
+                "stride": 3,
+                "offset": 0,
+                "dataType": 1
+              },
+              "normalsAttrDesc": {
+                "count": 12,
+                "stride": 3,
+                "offset": 48,
+                "dataType": 1
+              },
+              "uvsAttrDesc": {
+                "count": 8,
+                "stride": 2,
+                "offset": 96,
+                "dataType": 1
+              },
+              "indicesAttrDesc": {
+                "count": 6,
+                "stride": 1,
+                "offset": 128,
+                "dataType": 0
+              },
+              "subMeshesAttrDesc": {
+                "count": 1,
+                "stride": 5,
+                "offset": 152,
+                "dataType": 0
+              }
+            },
+            "positions": null,
+            "normals": null,
+            "uvs": null,
+            "hasUVs": true,
+            "indices": null
+          },
+          "support": {
+            "transformNodes": [],
+            "cameras": [],
+            "lights": [],
+            "materials": [
+              {
+                "tags": null,
+                "directIntensity": 1,
+                "emissiveIntensity": 1,
+                "environmentIntensity": 1,
+                "specularIntensity": 1,
+                "disableBumpMap": false,
+                "albedoTexture": {
+                  "tags": null,
+                  "isBlocking": true,
+                  "url": "assets/albedo.png",
+                  "uOffset": 0,
+                  "vOffset": 0,
+                  "uScale": 500,
+                  "vScale": 500,
+                  "uAng": 0,
+                  "vAng": 0,
+                  "wAng": 0,
+                  "uRotationCenter": 0.5,
+                  "vRotationCenter": 0.5,
+                  "wRotationCenter": 0.5,
+                  "homogeneousRotationInUVTransform": false,
+                  "wrapU": 1,
+                  "wrapV": 1,
+                  "isCube": false,
+                  "is3D": false,
+                  "is2DArray": false,
+                  "gammaSpace": true,
+                  "lodGenerationOffset": 0,
+                  "lodGenerationScale": 0,
+                  "linearSpecularLOD": false,
+                  "name": "assets/albedo.png",
+                  "metadata": {
+                    "baseSize": {
+                      "width": 512,
+                      "height": 512
+                    }
+                  },
+                  "hasAlpha": false,
+                  "getAlphaFromRGB": false,
+                  "level": 1,
+                  "coordinatesIndex": 0,
+                  "optimizeUVAllocation": true,
+                  "coordinatesMode": 0,
+                  "wrapR": 1,
+                  "anisotropicFilteringLevel": 4,
+                  "invertZ": false,
+                  "lodLevelInAlpha": false,
+                  "isRenderTarget": false,
+                  "animations": [],
+                  "invertY": true,
+                  "samplingMode": 3,
+                  "_creationFlags": 0,
+                  "_useSRGBBuffer": false,
+                  "noMipmap": false
+                },
+                "ambientTextureStrength": 1,
+                "ambientTextureImpactOnAnalyticalLights": 0,
+                "metallic": 0,
+                "roughness": 1,
+                "metallicF0Factor": 1,
+                "metallicReflectanceColor": [
+                  1,
+                  1,
+                  1
+                ],
+                "useOnlyMetallicFromMetallicReflectanceTexture": false,
+                "ambient": [
+                  0,
+                  0,
+                  0
+                ],
+                "albedo": [
+                  1,
+                  1,
+                  1
+                ],
+                "baseWeight": 1,
+                "reflectivity": [
+                  1,
+                  1,
+                  1
+                ],
+                "reflection": [
+                  1,
+                  1,
+                  1
+                ],
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "microSurface": 1,
+                "useLightmapAsShadowmap": false,
+                "useAlphaFromAlbedoTexture": false,
+                "forceAlphaTest": false,
+                "alphaCutOff": 0.4,
+                "useSpecularOverAlpha": true,
+                "useMicroSurfaceFromReflectivityMapAlpha": false,
+                "useRoughnessFromMetallicTextureAlpha": true,
+                "useRoughnessFromMetallicTextureGreen": false,
+                "useMetallnessFromMetallicTextureBlue": false,
+                "useAmbientOcclusionFromMetallicTextureRed": false,
+                "useAmbientInGrayScale": false,
+                "useAutoMicroSurfaceFromReflectivityMap": false,
+                "usePhysicalLightFalloff": true,
+                "useGLTFLightFalloff": false,
+                "useRadianceOverAlpha": true,
+                "useObjectSpaceNormalMap": false,
+                "useParallax": false,
+                "useParallaxOcclusion": false,
+                "parallaxScaleBias": 0.05,
+                "disableLighting": false,
+                "forceIrradianceInFragment": false,
+                "maxSimultaneousLights": 8,
+                "invertNormalMapX": false,
+                "invertNormalMapY": false,
+                "twoSidedLighting": false,
+                "useAlphaFresnel": false,
+                "useLinearAlphaFresnel": false,
+                "forceNormalForward": false,
+                "enableSpecularAntiAliasing": false,
+                "useHorizonOcclusion": true,
+                "useRadianceOcclusion": true,
+                "unlit": false,
+                "applyDecalMapAfterDetailMap": false,
+                "_imageProcessingConfiguration": {
+                  "tags": null,
+                  "colorCurves": {
+                    "tags": null,
+                    "_globalHue": 30,
+                    "_globalDensity": 0,
+                    "_globalSaturation": 0,
+                    "_globalExposure": 0,
+                    "_highlightsHue": 30,
+                    "_highlightsDensity": 0,
+                    "_highlightsSaturation": 0,
+                    "_highlightsExposure": 0,
+                    "_midtonesHue": 30,
+                    "_midtonesDensity": 0,
+                    "_midtonesSaturation": 0,
+                    "_midtonesExposure": 0
+                  },
+                  "_colorCurvesEnabled": false,
+                  "_colorGradingEnabled": false,
+                  "_colorGradingWithGreenDepth": true,
+                  "_colorGradingBGR": true,
+                  "_exposure": 1,
+                  "_toneMappingEnabled": false,
+                  "_toneMappingType": 0,
+                  "_contrast": 1,
+                  "_whiteBalanceEnabled": false,
+                  "_temperature": 6500,
+                  "_tint": 0,
+                  "vignetteStretch": 0,
+                  "vignetteCenterX": 0,
+                  "vignetteCenterY": 0,
+                  "vignetteWeight": 1.5,
+                  "vignetteColor": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "vignetteCameraFov": 0.5,
+                  "_vignetteBlendMode": 0,
+                  "_vignetteEnabled": false,
+                  "_ditheringEnabled": false,
+                  "_ditheringIntensity": 0.00392156862745098,
+                  "_skipFinalColorClamp": false,
+                  "_applyByPostProcess": false,
+                  "_isEnabled": true,
+                  "outputTextureWidth": 0,
+                  "outputTextureHeight": 0
+                },
+                "pointsCloud": false,
+                "fillMode": 0,
+                "transparencyMode": 0,
+                "id": "27c18987-1817-46cd-bdb0-2328f55c7f8b",
+                "name": "ground",
+                "checkReadyOnEveryCall": false,
+                "checkReadyOnlyOnce": false,
+                "state": "",
+                "alpha": 1,
+                "backFaceCulling": true,
+                "textureRepetitionMode": 0,
+                "textureRepetitionHexTilingParams": [
+                  1,
+                  0.6,
+                  7,
+                  0.5
+                ],
+                "cullBackFaces": true,
+                "sideOrientation": 1,
+                "_alphaMode": [
+                  2
+                ],
+                "_needDepthPrePass": false,
+                "disableDepthWrite": false,
+                "disableColorWrite": false,
+                "forceDepthWrite": false,
+                "depthFunction": 0,
+                "separateCullingPass": false,
+                "fogEnabled": true,
+                "pointSize": 1,
+                "zOffset": 0,
+                "zOffsetUnits": 0,
+                "_isVertexOutputInvariant": false,
+                "stencil": {
+                  "tags": null,
+                  "func": 519,
+                  "backFunc": 519,
+                  "funcRef": 1,
+                  "funcMask": 255,
+                  "opStencilFail": 7680,
+                  "opDepthFail": 7680,
+                  "opStencilDepthPass": 7681,
+                  "backOpStencilFail": 7680,
+                  "backOpDepthFail": 7680,
+                  "backOpStencilDepthPass": 7681,
+                  "mask": 255,
+                  "enabled": false
+                },
+                "uniqueId": 1711813881026,
+                "plugins": {
+                  "PBRBRDFConfiguration": {
+                    "tags": null,
+                    "useEnergyConservation": true,
+                    "useSmithVisibilityHeightCorrelated": true,
+                    "useSphericalHarmonics": true,
+                    "useSpecularGlossinessInputEnergyConservation": true,
+                    "mixIblRadianceWithIrradiance": true,
+                    "useLegacySpecularEnergyConservation": true,
+                    "baseDiffuseModel": 0,
+                    "dielectricSpecularModel": 0,
+                    "conductorSpecularModel": 0,
+                    "name": "PBRBRDF",
+                    "priority": 90,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRClearCoatConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "indexOfRefraction": 1.5,
+                    "useRoughnessFromMainTexture": true,
+                    "remapF0OnInterfaceChange": true,
+                    "isTintEnabled": false,
+                    "intensity": 1,
+                    "roughness": 0,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "tintThickness": 1,
+                    "name": "PBRClearCoat",
+                    "priority": 100,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRIridescenceConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "intensity": 1,
+                    "minimumThickness": 100,
+                    "maximumThickness": 400,
+                    "indexOfRefraction": 1.3,
+                    "name": "PBRIridescence",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRAnisotropicConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "legacy": false,
+                    "intensity": 1,
+                    "direction": [
+                      1,
+                      0
+                    ],
+                    "name": "PBRAnisotropic",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSheenConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "linkSheenWithAlbedo": false,
+                    "useRoughnessFromMainTexture": true,
+                    "albedoScaling": false,
+                    "intensity": 1,
+                    "color": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "name": "Sheen",
+                    "priority": 120,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSubSurfaceConfiguration": {
+                    "tags": null,
+                    "isRefractionEnabled": false,
+                    "isTranslucencyEnabled": false,
+                    "isDispersionEnabled": false,
+                    "isScatteringEnabled": false,
+                    "useAlbedoToTintRefraction": false,
+                    "useAlbedoToTintTranslucency": false,
+                    "indexOfRefraction": 1.5,
+                    "invertRefractionY": false,
+                    "linkRefractionWithTransparency": false,
+                    "useMaskFromThicknessTexture": false,
+                    "useGltfStyleTextures": false,
+                    "_scatteringDiffusionProfileIndex": 0,
+                    "refractionIntensity": 1,
+                    "translucencyIntensity": 1,
+                    "_volumeIndexOfRefraction": -1,
+                    "minimumThickness": 0,
+                    "maximumThickness": 1,
+                    "useThicknessAsDepth": false,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "dispersion": 0,
+                    "diffusionDistance": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "applyAlbedoAfterSubSurface": false,
+                    "legacyTranslucency": false,
+                    "name": "PBRSubSurface",
+                    "priority": 130,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": true
+                  },
+                  "DetailMapConfiguration": {
+                    "tags": null,
+                    "normalBlendMethod": 0,
+                    "isEnabled": false,
+                    "diffuseBlendLevel": 1,
+                    "roughnessBlendLevel": 1,
+                    "bumpLevel": 1,
+                    "name": "DetailMap",
+                    "priority": 140,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  }
+                },
+                "customType": "BABYLON.PBRMaterial"
+              }
+            ],
+            "geometries": {
+              "boxes": [],
+              "spheres": [],
+              "cylinders": [],
+              "toruses": [],
+              "grounds": [],
+              "planes": [],
+              "torusKnots": [],
+              "vertexData": []
+            },
+            "metadata": {
+              "type": "Ground",
+              "width": 102400,
+              "height": 102400,
+              "minHeight": 0,
+              "maxHeight": 150,
+              "smoothFactor": 0,
+              "heightMapTexturePath": null,
+              "alphaFilter": 0,
+              "colorFilter": [
+                1,
+                1,
+                1
+              ],
+              "scripts": []
+            },
+            "basePoseMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "node": {
+            "name": "modelo:marker-2b5ddd16 (editar o pai)",
+            "id": "cc775c20-c8e1-4fe2-ab2b-89ddc7f8a973",
+            "uniqueId": 224813018826977,
+            "type": "Mesh",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotationQuaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "localMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+              0.5,
+              1,
+              0.5
+            ],
+            "ellipsoidOffset": [
+              0,
+              0,
+              0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "geometryUniqueId": 1793201308598,
+            "geometryId": "352e4457-749a-4c69-bf96-afb17421e4a3",
+            "subMeshes": null,
+            "materialUniqueId": 1793201308599,
+            "materialId": "2615e394-4e4d-4f6b-94d7-3b7e6b0e1987",
+            "metadata": {
+              "scripts": [],
+              "parentId": 21690764610882
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 1,
+            "overlayColor": [
+              0,
+              0,
+              0
+            ],
+            "applyFog": true,
+            "delayLoadingFile": "assets/technical.scene/geometries/352e4457-749a-4c69-bf96-afb17421e4a3.babylonbinarymeshdata",
+            "boundingBoxMaximum": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "boundingBoxMinimum": [
+              -0.5,
+              0,
+              -0.5
+            ],
+            "_binaryInfo": {
+              "positionsAttrDesc": {
+                "count": 72,
+                "stride": 3,
+                "offset": 0,
+                "dataType": 1
+              },
+              "normalsAttrDesc": {
+                "count": 72,
+                "stride": 3,
+                "offset": 288,
+                "dataType": 1
+              },
+              "indicesAttrDesc": {
+                "count": 36,
+                "stride": 1,
+                "offset": 576,
+                "dataType": 0
+              },
+              "subMeshesAttrDesc": {
+                "count": 1,
+                "stride": 5,
+                "offset": 720,
+                "dataType": 0
+              }
+            },
+            "positions": null,
+            "normals": null,
+            "indices": null
+          },
+          "support": {
+            "transformNodes": [],
+            "cameras": [],
+            "lights": [],
+            "materials": [
+              {
+                "tags": null,
+                "directIntensity": 1,
+                "emissiveIntensity": 1,
+                "environmentIntensity": 1,
+                "specularIntensity": 1,
+                "disableBumpMap": false,
+                "ambientTextureStrength": 1,
+                "ambientTextureImpactOnAnalyticalLights": 0,
+                "metallic": 0,
+                "roughness": 1,
+                "metallicF0Factor": 1,
+                "metallicReflectanceColor": [
+                  1,
+                  1,
+                  1
+                ],
+                "useOnlyMetallicFromMetallicReflectanceTexture": false,
+                "ambient": [
+                  0,
+                  0,
+                  0
+                ],
+                "albedo": [
+                  0.2,
+                  0.75,
+                  0.9
+                ],
+                "baseWeight": 1,
+                "reflectivity": [
+                  1,
+                  1,
+                  1
+                ],
+                "reflection": [
+                  1,
+                  1,
+                  1
+                ],
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "microSurface": 1,
+                "useLightmapAsShadowmap": false,
+                "useAlphaFromAlbedoTexture": false,
+                "forceAlphaTest": false,
+                "alphaCutOff": 0.4,
+                "useSpecularOverAlpha": true,
+                "useMicroSurfaceFromReflectivityMapAlpha": false,
+                "useRoughnessFromMetallicTextureAlpha": true,
+                "useRoughnessFromMetallicTextureGreen": false,
+                "useMetallnessFromMetallicTextureBlue": false,
+                "useAmbientOcclusionFromMetallicTextureRed": false,
+                "useAmbientInGrayScale": false,
+                "useAutoMicroSurfaceFromReflectivityMap": false,
+                "usePhysicalLightFalloff": true,
+                "useGLTFLightFalloff": false,
+                "useRadianceOverAlpha": true,
+                "useObjectSpaceNormalMap": false,
+                "useParallax": false,
+                "useParallaxOcclusion": false,
+                "parallaxScaleBias": 0.05,
+                "disableLighting": false,
+                "forceIrradianceInFragment": false,
+                "maxSimultaneousLights": 8,
+                "invertNormalMapX": false,
+                "invertNormalMapY": false,
+                "twoSidedLighting": false,
+                "useAlphaFresnel": false,
+                "useLinearAlphaFresnel": false,
+                "forceNormalForward": false,
+                "enableSpecularAntiAliasing": true,
+                "useHorizonOcclusion": true,
+                "useRadianceOcclusion": true,
+                "unlit": false,
+                "applyDecalMapAfterDetailMap": false,
+                "_imageProcessingConfiguration": {
+                  "tags": null,
+                  "colorCurves": {
+                    "tags": null,
+                    "_globalHue": 30,
+                    "_globalDensity": 0,
+                    "_globalSaturation": 0,
+                    "_globalExposure": 0,
+                    "_highlightsHue": 30,
+                    "_highlightsDensity": 0,
+                    "_highlightsSaturation": 0,
+                    "_highlightsExposure": 0,
+                    "_midtonesHue": 30,
+                    "_midtonesDensity": 0,
+                    "_midtonesSaturation": 0,
+                    "_midtonesExposure": 0
+                  },
+                  "_colorCurvesEnabled": false,
+                  "_colorGradingEnabled": false,
+                  "_colorGradingWithGreenDepth": true,
+                  "_colorGradingBGR": true,
+                  "_exposure": 1,
+                  "_toneMappingEnabled": false,
+                  "_toneMappingType": 0,
+                  "_contrast": 1,
+                  "_whiteBalanceEnabled": false,
+                  "_temperature": 6500,
+                  "_tint": 0,
+                  "vignetteStretch": 0,
+                  "vignetteCenterX": 0,
+                  "vignetteCenterY": 0,
+                  "vignetteWeight": 1.5,
+                  "vignetteColor": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "vignetteCameraFov": 0.5,
+                  "_vignetteBlendMode": 0,
+                  "_vignetteEnabled": false,
+                  "_ditheringEnabled": false,
+                  "_ditheringIntensity": 0.00392156862745098,
+                  "_skipFinalColorClamp": false,
+                  "_applyByPostProcess": false,
+                  "_isEnabled": true,
+                  "outputTextureWidth": 0,
+                  "outputTextureHeight": 0
+                },
+                "pointsCloud": false,
+                "fillMode": 0,
+                "transparencyMode": 0,
+                "id": "2615e394-4e4d-4f6b-94d7-3b7e6b0e1987",
+                "name": "test-cyan",
+                "metadata": {},
+                "checkReadyOnEveryCall": false,
+                "checkReadyOnlyOnce": false,
+                "state": "",
+                "alpha": 1,
+                "backFaceCulling": true,
+                "textureRepetitionMode": 0,
+                "textureRepetitionHexTilingParams": [
+                  1,
+                  0.6,
+                  7,
+                  0.5
+                ],
+                "cullBackFaces": true,
+                "_alphaMode": [
+                  2
+                ],
+                "_needDepthPrePass": false,
+                "disableDepthWrite": false,
+                "disableColorWrite": false,
+                "forceDepthWrite": false,
+                "depthFunction": 0,
+                "separateCullingPass": false,
+                "fogEnabled": true,
+                "pointSize": 1,
+                "zOffset": 0,
+                "zOffsetUnits": 0,
+                "_isVertexOutputInvariant": false,
+                "stencil": {
+                  "tags": null,
+                  "func": 519,
+                  "backFunc": 519,
+                  "funcRef": 1,
+                  "funcMask": 255,
+                  "opStencilFail": 7680,
+                  "opDepthFail": 7680,
+                  "opStencilDepthPass": 7681,
+                  "backOpStencilFail": 7680,
+                  "backOpDepthFail": 7680,
+                  "backOpStencilDepthPass": 7681,
+                  "mask": 255,
+                  "enabled": false
+                },
+                "uniqueId": 1793201308599,
+                "plugins": {
+                  "PBRBRDFConfiguration": {
+                    "tags": null,
+                    "useEnergyConservation": true,
+                    "useSmithVisibilityHeightCorrelated": true,
+                    "useSphericalHarmonics": true,
+                    "useSpecularGlossinessInputEnergyConservation": true,
+                    "mixIblRadianceWithIrradiance": true,
+                    "useLegacySpecularEnergyConservation": true,
+                    "baseDiffuseModel": 0,
+                    "dielectricSpecularModel": 0,
+                    "conductorSpecularModel": 0,
+                    "name": "PBRBRDF",
+                    "priority": 90,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRClearCoatConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "indexOfRefraction": 1.5,
+                    "useRoughnessFromMainTexture": true,
+                    "remapF0OnInterfaceChange": true,
+                    "isTintEnabled": false,
+                    "intensity": 1,
+                    "roughness": 0,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "tintThickness": 1,
+                    "name": "PBRClearCoat",
+                    "priority": 100,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRIridescenceConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "intensity": 1,
+                    "minimumThickness": 100,
+                    "maximumThickness": 400,
+                    "indexOfRefraction": 1.3,
+                    "name": "PBRIridescence",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRAnisotropicConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "legacy": false,
+                    "intensity": 1,
+                    "direction": [
+                      1,
+                      0
+                    ],
+                    "name": "PBRAnisotropic",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSheenConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "linkSheenWithAlbedo": false,
+                    "useRoughnessFromMainTexture": true,
+                    "albedoScaling": false,
+                    "intensity": 1,
+                    "color": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "name": "Sheen",
+                    "priority": 120,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSubSurfaceConfiguration": {
+                    "tags": null,
+                    "isRefractionEnabled": false,
+                    "isTranslucencyEnabled": false,
+                    "isDispersionEnabled": false,
+                    "isScatteringEnabled": false,
+                    "useAlbedoToTintRefraction": false,
+                    "useAlbedoToTintTranslucency": false,
+                    "indexOfRefraction": 1.5,
+                    "invertRefractionY": false,
+                    "linkRefractionWithTransparency": false,
+                    "useMaskFromThicknessTexture": false,
+                    "useGltfStyleTextures": true,
+                    "_scatteringDiffusionProfileIndex": 0,
+                    "refractionIntensity": 1,
+                    "translucencyIntensity": 1,
+                    "_volumeIndexOfRefraction": -1,
+                    "minimumThickness": 0,
+                    "maximumThickness": 1,
+                    "useThicknessAsDepth": false,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "dispersion": 0,
+                    "diffusionDistance": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "applyAlbedoAfterSubSurface": false,
+                    "legacyTranslucency": false,
+                    "name": "PBRSubSurface",
+                    "priority": 130,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": true
+                  },
+                  "DetailMapConfiguration": {
+                    "tags": null,
+                    "normalBlendMethod": 0,
+                    "isEnabled": false,
+                    "diffuseBlendLevel": 1,
+                    "roughnessBlendLevel": 1,
+                    "bumpLevel": 1,
+                    "name": "DetailMap",
+                    "priority": 140,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  }
+                },
+                "customType": "BABYLON.PBRMaterial"
+              }
+            ],
+            "geometries": {
+              "boxes": [],
+              "spheres": [],
+              "cylinders": [],
+              "toruses": [],
+              "grounds": [],
+              "planes": [],
+              "torusKnots": [],
+              "vertexData": []
+            },
+            "metadata": {
+              "scripts": [],
+              "parentId": 21690764610882
+            },
+            "basePoseMatrix": [
+              -1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "node": {
+            "name": "isekai:box-2921410f",
+            "id": "d2d09e05-8b81-4734-a3c2-03516fe16d47",
+            "uniqueId": 231793446194049,
+            "type": "Mesh",
+            "position": [
+              -1000,
+              0,
+              -800
+            ],
+            "rotationQuaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "localMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+              0.5,
+              1,
+              0.5
+            ],
+            "ellipsoidOffset": [
+              0,
+              0,
+              0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "materialId": "default material",
+            "metadata": {
+              "scripts": []
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 1,
+            "overlayColor": [
+              0,
+              0,
+              0
+            ],
+            "applyFog": true
+          },
+          "support": {
+            "transformNodes": [],
+            "cameras": [],
+            "lights": [],
+            "materials": [],
+            "metadata": {
+              "scripts": []
+            },
+            "basePoseMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "node": {
+            "name": "forma:block-east (editar o pai)",
+            "id": "eb2b4cab-b53f-4d43-a30d-6c491302b0ef",
+            "uniqueId": 258571202442559,
+            "type": "Mesh",
+            "position": [
+              0,
+              50,
+              0
+            ],
+            "rotationQuaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "localMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+              0.5,
+              1,
+              0.5
+            ],
+            "ellipsoidOffset": [
+              0,
+              0,
+              0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "geometryUniqueId": 1715251501026,
+            "geometryId": "0ba89c0a-1fc1-414a-af14-ffbc7ee3200d",
+            "subMeshes": null,
+            "materialUniqueId": 1711813856778,
+            "materialId": "9f2b8769-ac8e-4289-b8a4-171c5b7d3139",
+            "metadata": {
+              "type": "Box",
+              "width": 100,
+              "depth": 100,
+              "height": 100,
+              "scripts": [],
+              "parentId": 112075157701278
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 0,
+            "overlayColor": [
+              0,
+              0,
+              0
+            ],
+            "renderOverlay": false,
+            "applyFog": true,
+            "delayLoadingFile": "assets/technical.scene/geometries/0ba89c0a-1fc1-414a-af14-ffbc7ee3200d.babylonbinarymeshdata",
+            "boundingBoxMaximum": [
+              50,
+              50,
+              50
+            ],
+            "boundingBoxMinimum": [
+              -50,
+              -50,
+              -50
+            ],
+            "_binaryInfo": {
+              "positionsAttrDesc": {
+                "count": 72,
+                "stride": 3,
+                "offset": 0,
+                "dataType": 1
+              },
+              "normalsAttrDesc": {
+                "count": 72,
+                "stride": 3,
+                "offset": 288,
+                "dataType": 1
+              },
+              "uvsAttrDesc": {
+                "count": 48,
+                "stride": 2,
+                "offset": 576,
+                "dataType": 1
+              },
+              "indicesAttrDesc": {
+                "count": 36,
+                "stride": 1,
+                "offset": 768,
+                "dataType": 0
+              },
+              "subMeshesAttrDesc": {
+                "count": 1,
+                "stride": 5,
+                "offset": 912,
+                "dataType": 0
+              }
+            },
+            "positions": null,
+            "normals": null,
+            "uvs": null,
+            "hasUVs": true,
+            "indices": null
+          },
+          "support": {
+            "transformNodes": [],
+            "cameras": [],
+            "lights": [],
+            "materials": [
+              {
+                "tags": null,
+                "directIntensity": 1,
+                "emissiveIntensity": 1,
+                "environmentIntensity": 1,
+                "specularIntensity": 1,
+                "disableBumpMap": false,
+                "albedoTexture": {
+                  "tags": null,
+                  "isBlocking": true,
+                  "url": "assets/amiga.jpg",
+                  "uOffset": 0,
+                  "vOffset": 0,
+                  "uScale": 1,
+                  "vScale": 1,
+                  "uAng": 0,
+                  "vAng": 0,
+                  "wAng": 0,
+                  "uRotationCenter": 0.5,
+                  "vRotationCenter": 0.5,
+                  "wRotationCenter": 0.5,
+                  "homogeneousRotationInUVTransform": false,
+                  "wrapU": 1,
+                  "wrapV": 1,
+                  "isCube": false,
+                  "is3D": false,
+                  "is2DArray": false,
+                  "gammaSpace": true,
+                  "lodGenerationOffset": 0,
+                  "lodGenerationScale": 0,
+                  "linearSpecularLOD": false,
+                  "name": "assets/amiga.jpg",
+                  "metadata": {
+                    "baseSize": {
+                      "width": 128,
+                      "height": 128
+                    }
+                  },
+                  "hasAlpha": false,
+                  "getAlphaFromRGB": false,
+                  "level": 1,
+                  "coordinatesIndex": 0,
+                  "optimizeUVAllocation": true,
+                  "coordinatesMode": 0,
+                  "wrapR": 1,
+                  "anisotropicFilteringLevel": 4,
+                  "invertZ": false,
+                  "lodLevelInAlpha": false,
+                  "isRenderTarget": false,
+                  "animations": [],
+                  "invertY": true,
+                  "samplingMode": 3,
+                  "_creationFlags": 0,
+                  "_useSRGBBuffer": false,
+                  "noMipmap": false
+                },
+                "ambientTextureStrength": 1,
+                "ambientTextureImpactOnAnalyticalLights": 0,
+                "metallic": 0,
+                "roughness": 1,
+                "metallicF0Factor": 1,
+                "metallicReflectanceColor": [
+                  1,
+                  1,
+                  1
+                ],
+                "useOnlyMetallicFromMetallicReflectanceTexture": false,
+                "ambient": [
+                  0,
+                  0,
+                  0
+                ],
+                "albedo": [
+                  1,
+                  1,
+                  1
+                ],
+                "baseWeight": 1,
+                "reflectivity": [
+                  1,
+                  1,
+                  1
+                ],
+                "reflection": [
+                  1,
+                  1,
+                  1
+                ],
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "microSurface": 1,
+                "useLightmapAsShadowmap": false,
+                "useAlphaFromAlbedoTexture": false,
+                "forceAlphaTest": false,
+                "alphaCutOff": 0.4,
+                "useSpecularOverAlpha": true,
+                "useMicroSurfaceFromReflectivityMapAlpha": false,
+                "useRoughnessFromMetallicTextureAlpha": true,
+                "useRoughnessFromMetallicTextureGreen": false,
+                "useMetallnessFromMetallicTextureBlue": false,
+                "useAmbientOcclusionFromMetallicTextureRed": false,
+                "useAmbientInGrayScale": false,
+                "useAutoMicroSurfaceFromReflectivityMap": false,
+                "usePhysicalLightFalloff": true,
+                "useGLTFLightFalloff": false,
+                "useRadianceOverAlpha": true,
+                "useObjectSpaceNormalMap": false,
+                "useParallax": false,
+                "useParallaxOcclusion": false,
+                "parallaxScaleBias": 0.05,
+                "disableLighting": false,
+                "forceIrradianceInFragment": false,
+                "maxSimultaneousLights": 8,
+                "invertNormalMapX": false,
+                "invertNormalMapY": false,
+                "twoSidedLighting": false,
+                "useAlphaFresnel": false,
+                "useLinearAlphaFresnel": false,
+                "forceNormalForward": false,
+                "enableSpecularAntiAliasing": false,
+                "useHorizonOcclusion": true,
+                "useRadianceOcclusion": true,
+                "unlit": false,
+                "applyDecalMapAfterDetailMap": false,
+                "_imageProcessingConfiguration": {
+                  "tags": null,
+                  "colorCurves": {
+                    "tags": null,
+                    "_globalHue": 30,
+                    "_globalDensity": 0,
+                    "_globalSaturation": 0,
+                    "_globalExposure": 0,
+                    "_highlightsHue": 30,
+                    "_highlightsDensity": 0,
+                    "_highlightsSaturation": 0,
+                    "_highlightsExposure": 0,
+                    "_midtonesHue": 30,
+                    "_midtonesDensity": 0,
+                    "_midtonesSaturation": 0,
+                    "_midtonesExposure": 0
+                  },
+                  "_colorCurvesEnabled": false,
+                  "_colorGradingEnabled": false,
+                  "_colorGradingWithGreenDepth": true,
+                  "_colorGradingBGR": true,
+                  "_exposure": 1,
+                  "_toneMappingEnabled": false,
+                  "_toneMappingType": 0,
+                  "_contrast": 1,
+                  "_whiteBalanceEnabled": false,
+                  "_temperature": 6500,
+                  "_tint": 0,
+                  "vignetteStretch": 0,
+                  "vignetteCenterX": 0,
+                  "vignetteCenterY": 0,
+                  "vignetteWeight": 1.5,
+                  "vignetteColor": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "vignetteCameraFov": 0.5,
+                  "_vignetteBlendMode": 0,
+                  "_vignetteEnabled": false,
+                  "_ditheringEnabled": false,
+                  "_ditheringIntensity": 0.00392156862745098,
+                  "_skipFinalColorClamp": false,
+                  "_applyByPostProcess": false,
+                  "_isEnabled": true,
+                  "outputTextureWidth": 0,
+                  "outputTextureHeight": 0
+                },
+                "pointsCloud": false,
+                "fillMode": 0,
+                "transparencyMode": 0,
+                "id": "9f2b8769-ac8e-4289-b8a4-171c5b7d3139",
+                "name": "box",
+                "checkReadyOnEveryCall": false,
+                "checkReadyOnlyOnce": false,
+                "state": "",
+                "alpha": 1,
+                "backFaceCulling": true,
+                "textureRepetitionMode": 0,
+                "textureRepetitionHexTilingParams": [
+                  1,
+                  0.6,
+                  7,
+                  0.5
+                ],
+                "cullBackFaces": true,
+                "sideOrientation": 1,
+                "_alphaMode": [
+                  2
+                ],
+                "_needDepthPrePass": false,
+                "disableDepthWrite": false,
+                "disableColorWrite": false,
+                "forceDepthWrite": false,
+                "depthFunction": 0,
+                "separateCullingPass": false,
+                "fogEnabled": true,
+                "pointSize": 1,
+                "zOffset": 0,
+                "zOffsetUnits": 0,
+                "_isVertexOutputInvariant": false,
+                "stencil": {
+                  "tags": null,
+                  "func": 519,
+                  "backFunc": 519,
+                  "funcRef": 1,
+                  "funcMask": 255,
+                  "opStencilFail": 7680,
+                  "opDepthFail": 7680,
+                  "opStencilDepthPass": 7681,
+                  "backOpStencilFail": 7680,
+                  "backOpDepthFail": 7680,
+                  "backOpStencilDepthPass": 7681,
+                  "mask": 255,
+                  "enabled": false
+                },
+                "uniqueId": 1711813856778,
+                "plugins": {
+                  "PBRBRDFConfiguration": {
+                    "tags": null,
+                    "useEnergyConservation": true,
+                    "useSmithVisibilityHeightCorrelated": true,
+                    "useSphericalHarmonics": true,
+                    "useSpecularGlossinessInputEnergyConservation": true,
+                    "mixIblRadianceWithIrradiance": true,
+                    "useLegacySpecularEnergyConservation": true,
+                    "baseDiffuseModel": 0,
+                    "dielectricSpecularModel": 0,
+                    "conductorSpecularModel": 0,
+                    "name": "PBRBRDF",
+                    "priority": 90,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRClearCoatConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "indexOfRefraction": 1.5,
+                    "useRoughnessFromMainTexture": true,
+                    "remapF0OnInterfaceChange": true,
+                    "isTintEnabled": false,
+                    "intensity": 1,
+                    "roughness": 0,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "tintThickness": 1,
+                    "name": "PBRClearCoat",
+                    "priority": 100,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRIridescenceConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "intensity": 1,
+                    "minimumThickness": 100,
+                    "maximumThickness": 400,
+                    "indexOfRefraction": 1.3,
+                    "name": "PBRIridescence",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRAnisotropicConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "legacy": false,
+                    "intensity": 1,
+                    "direction": [
+                      1,
+                      0
+                    ],
+                    "name": "PBRAnisotropic",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSheenConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "linkSheenWithAlbedo": false,
+                    "useRoughnessFromMainTexture": true,
+                    "albedoScaling": false,
+                    "intensity": 1,
+                    "color": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "name": "Sheen",
+                    "priority": 120,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSubSurfaceConfiguration": {
+                    "tags": null,
+                    "isRefractionEnabled": false,
+                    "isTranslucencyEnabled": false,
+                    "isDispersionEnabled": false,
+                    "isScatteringEnabled": false,
+                    "useAlbedoToTintRefraction": false,
+                    "useAlbedoToTintTranslucency": false,
+                    "indexOfRefraction": 1.5,
+                    "invertRefractionY": false,
+                    "linkRefractionWithTransparency": false,
+                    "useMaskFromThicknessTexture": false,
+                    "useGltfStyleTextures": false,
+                    "_scatteringDiffusionProfileIndex": 0,
+                    "refractionIntensity": 1,
+                    "translucencyIntensity": 1,
+                    "_volumeIndexOfRefraction": -1,
+                    "minimumThickness": 0,
+                    "maximumThickness": 1,
+                    "useThicknessAsDepth": false,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "dispersion": 0,
+                    "diffusionDistance": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "applyAlbedoAfterSubSurface": false,
+                    "legacyTranslucency": false,
+                    "name": "PBRSubSurface",
+                    "priority": 130,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": true
+                  },
+                  "DetailMapConfiguration": {
+                    "tags": null,
+                    "normalBlendMethod": 0,
+                    "isEnabled": false,
+                    "diffuseBlendLevel": 1,
+                    "roughnessBlendLevel": 1,
+                    "bumpLevel": 1,
+                    "name": "DetailMap",
+                    "priority": 140,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  }
+                },
+                "customType": "BABYLON.PBRMaterial"
+              }
+            ],
+            "geometries": {
+              "boxes": [],
+              "spheres": [],
+              "cylinders": [],
+              "toruses": [],
+              "grounds": [],
+              "planes": [],
+              "torusKnots": [],
+              "vertexData": []
+            },
+            "metadata": {
+              "type": "Box",
+              "width": 100,
+              "depth": 100,
+              "height": 100,
+              "scripts": [],
+              "parentId": 112075157701278
+            },
+            "basePoseMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "node": {
+            "name": "isekai:marker-b",
+            "id": "f1f1ffa5-eca1-4f65-aa13-dc70b33e52be",
+            "uniqueId": 266021678476449,
+            "type": "Mesh",
+            "position": [
+              150,
+              0,
+              -350
+            ],
+            "rotationQuaternion": [
+              0,
+              0.3826834323650898,
+              0,
+              0.9238795325112867
+            ],
+            "scaling": [
+              70,
+              130,
+              70
+            ],
+            "localMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+              0.5,
+              1,
+              0.5
+            ],
+            "ellipsoidOffset": [
+              0,
+              0,
+              0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "materialId": "default material",
+            "metadata": {
+              "scripts": []
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 1,
+            "overlayColor": [
+              0,
+              0,
+              0
+            ],
+            "applyFog": true
+          },
+          "support": {
+            "transformNodes": [],
+            "cameras": [],
+            "lights": [],
+            "materials": [],
+            "metadata": {
+              "scripts": []
+            },
+            "basePoseMatrix": [
+              -1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "node": {
+            "name": "modelo:marker-a (editar o pai)",
+            "id": "f86f0266-466f-433b-a8f0-8fa55bf340ce",
+            "uniqueId": 273155665315439,
+            "type": "Mesh",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotationQuaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "localMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+              0.5,
+              1,
+              0.5
+            ],
+            "ellipsoidOffset": [
+              0,
+              0,
+              0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "geometryUniqueId": 1793201308598,
+            "geometryId": "352e4457-749a-4c69-bf96-afb17421e4a3",
+            "subMeshes": null,
+            "materialUniqueId": 1793201308599,
+            "materialId": "2615e394-4e4d-4f6b-94d7-3b7e6b0e1987",
+            "metadata": {
+              "scripts": [],
+              "parentId": 181829353005469
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 1,
+            "overlayColor": [
+              0,
+              0,
+              0
+            ],
+            "applyFog": true,
+            "delayLoadingFile": "assets/technical.scene/geometries/352e4457-749a-4c69-bf96-afb17421e4a3.babylonbinarymeshdata",
+            "boundingBoxMaximum": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "boundingBoxMinimum": [
+              -0.5,
+              0,
+              -0.5
+            ],
+            "_binaryInfo": {
+              "positionsAttrDesc": {
+                "count": 72,
+                "stride": 3,
+                "offset": 0,
+                "dataType": 1
+              },
+              "normalsAttrDesc": {
+                "count": 72,
+                "stride": 3,
+                "offset": 288,
+                "dataType": 1
+              },
+              "indicesAttrDesc": {
+                "count": 36,
+                "stride": 1,
+                "offset": 576,
+                "dataType": 0
+              },
+              "subMeshesAttrDesc": {
+                "count": 1,
+                "stride": 5,
+                "offset": 720,
+                "dataType": 0
+              }
+            },
+            "positions": null,
+            "normals": null,
+            "indices": null
+          },
+          "support": {
+            "transformNodes": [],
+            "cameras": [],
+            "lights": [],
+            "materials": [
+              {
+                "tags": null,
+                "directIntensity": 1,
+                "emissiveIntensity": 1,
+                "environmentIntensity": 1,
+                "specularIntensity": 1,
+                "disableBumpMap": false,
+                "ambientTextureStrength": 1,
+                "ambientTextureImpactOnAnalyticalLights": 0,
+                "metallic": 0,
+                "roughness": 1,
+                "metallicF0Factor": 1,
+                "metallicReflectanceColor": [
+                  1,
+                  1,
+                  1
+                ],
+                "useOnlyMetallicFromMetallicReflectanceTexture": false,
+                "ambient": [
+                  0,
+                  0,
+                  0
+                ],
+                "albedo": [
+                  0.2,
+                  0.75,
+                  0.9
+                ],
+                "baseWeight": 1,
+                "reflectivity": [
+                  1,
+                  1,
+                  1
+                ],
+                "reflection": [
+                  1,
+                  1,
+                  1
+                ],
+                "emissive": [
+                  0,
+                  0,
+                  0
+                ],
+                "microSurface": 1,
+                "useLightmapAsShadowmap": false,
+                "useAlphaFromAlbedoTexture": false,
+                "forceAlphaTest": false,
+                "alphaCutOff": 0.4,
+                "useSpecularOverAlpha": true,
+                "useMicroSurfaceFromReflectivityMapAlpha": false,
+                "useRoughnessFromMetallicTextureAlpha": true,
+                "useRoughnessFromMetallicTextureGreen": false,
+                "useMetallnessFromMetallicTextureBlue": false,
+                "useAmbientOcclusionFromMetallicTextureRed": false,
+                "useAmbientInGrayScale": false,
+                "useAutoMicroSurfaceFromReflectivityMap": false,
+                "usePhysicalLightFalloff": true,
+                "useGLTFLightFalloff": false,
+                "useRadianceOverAlpha": true,
+                "useObjectSpaceNormalMap": false,
+                "useParallax": false,
+                "useParallaxOcclusion": false,
+                "parallaxScaleBias": 0.05,
+                "disableLighting": false,
+                "forceIrradianceInFragment": false,
+                "maxSimultaneousLights": 8,
+                "invertNormalMapX": false,
+                "invertNormalMapY": false,
+                "twoSidedLighting": false,
+                "useAlphaFresnel": false,
+                "useLinearAlphaFresnel": false,
+                "forceNormalForward": false,
+                "enableSpecularAntiAliasing": true,
+                "useHorizonOcclusion": true,
+                "useRadianceOcclusion": true,
+                "unlit": false,
+                "applyDecalMapAfterDetailMap": false,
+                "_imageProcessingConfiguration": {
+                  "tags": null,
+                  "colorCurves": {
+                    "tags": null,
+                    "_globalHue": 30,
+                    "_globalDensity": 0,
+                    "_globalSaturation": 0,
+                    "_globalExposure": 0,
+                    "_highlightsHue": 30,
+                    "_highlightsDensity": 0,
+                    "_highlightsSaturation": 0,
+                    "_highlightsExposure": 0,
+                    "_midtonesHue": 30,
+                    "_midtonesDensity": 0,
+                    "_midtonesSaturation": 0,
+                    "_midtonesExposure": 0
+                  },
+                  "_colorCurvesEnabled": false,
+                  "_colorGradingEnabled": false,
+                  "_colorGradingWithGreenDepth": true,
+                  "_colorGradingBGR": true,
+                  "_exposure": 1,
+                  "_toneMappingEnabled": false,
+                  "_toneMappingType": 0,
+                  "_contrast": 1,
+                  "_whiteBalanceEnabled": false,
+                  "_temperature": 6500,
+                  "_tint": 0,
+                  "vignetteStretch": 0,
+                  "vignetteCenterX": 0,
+                  "vignetteCenterY": 0,
+                  "vignetteWeight": 1.5,
+                  "vignetteColor": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "vignetteCameraFov": 0.5,
+                  "_vignetteBlendMode": 0,
+                  "_vignetteEnabled": false,
+                  "_ditheringEnabled": false,
+                  "_ditheringIntensity": 0.00392156862745098,
+                  "_skipFinalColorClamp": false,
+                  "_applyByPostProcess": false,
+                  "_isEnabled": true,
+                  "outputTextureWidth": 0,
+                  "outputTextureHeight": 0
+                },
+                "pointsCloud": false,
+                "fillMode": 0,
+                "transparencyMode": 0,
+                "id": "2615e394-4e4d-4f6b-94d7-3b7e6b0e1987",
+                "name": "test-cyan",
+                "metadata": {},
+                "checkReadyOnEveryCall": false,
+                "checkReadyOnlyOnce": false,
+                "state": "",
+                "alpha": 1,
+                "backFaceCulling": true,
+                "textureRepetitionMode": 0,
+                "textureRepetitionHexTilingParams": [
+                  1,
+                  0.6,
+                  7,
+                  0.5
+                ],
+                "cullBackFaces": true,
+                "_alphaMode": [
+                  2
+                ],
+                "_needDepthPrePass": false,
+                "disableDepthWrite": false,
+                "disableColorWrite": false,
+                "forceDepthWrite": false,
+                "depthFunction": 0,
+                "separateCullingPass": false,
+                "fogEnabled": true,
+                "pointSize": 1,
+                "zOffset": 0,
+                "zOffsetUnits": 0,
+                "_isVertexOutputInvariant": false,
+                "stencil": {
+                  "tags": null,
+                  "func": 519,
+                  "backFunc": 519,
+                  "funcRef": 1,
+                  "funcMask": 255,
+                  "opStencilFail": 7680,
+                  "opDepthFail": 7680,
+                  "opStencilDepthPass": 7681,
+                  "backOpStencilFail": 7680,
+                  "backOpDepthFail": 7680,
+                  "backOpStencilDepthPass": 7681,
+                  "mask": 255,
+                  "enabled": false
+                },
+                "uniqueId": 1793201308599,
+                "plugins": {
+                  "PBRBRDFConfiguration": {
+                    "tags": null,
+                    "useEnergyConservation": true,
+                    "useSmithVisibilityHeightCorrelated": true,
+                    "useSphericalHarmonics": true,
+                    "useSpecularGlossinessInputEnergyConservation": true,
+                    "mixIblRadianceWithIrradiance": true,
+                    "useLegacySpecularEnergyConservation": true,
+                    "baseDiffuseModel": 0,
+                    "dielectricSpecularModel": 0,
+                    "conductorSpecularModel": 0,
+                    "name": "PBRBRDF",
+                    "priority": 90,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRClearCoatConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "indexOfRefraction": 1.5,
+                    "useRoughnessFromMainTexture": true,
+                    "remapF0OnInterfaceChange": true,
+                    "isTintEnabled": false,
+                    "intensity": 1,
+                    "roughness": 0,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "tintThickness": 1,
+                    "name": "PBRClearCoat",
+                    "priority": 100,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRIridescenceConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "intensity": 1,
+                    "minimumThickness": 100,
+                    "maximumThickness": 400,
+                    "indexOfRefraction": 1.3,
+                    "name": "PBRIridescence",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRAnisotropicConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "legacy": false,
+                    "intensity": 1,
+                    "direction": [
+                      1,
+                      0
+                    ],
+                    "name": "PBRAnisotropic",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSheenConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "linkSheenWithAlbedo": false,
+                    "useRoughnessFromMainTexture": true,
+                    "albedoScaling": false,
+                    "intensity": 1,
+                    "color": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "name": "Sheen",
+                    "priority": 120,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  },
+                  "PBRSubSurfaceConfiguration": {
+                    "tags": null,
+                    "isRefractionEnabled": false,
+                    "isTranslucencyEnabled": false,
+                    "isDispersionEnabled": false,
+                    "isScatteringEnabled": false,
+                    "useAlbedoToTintRefraction": false,
+                    "useAlbedoToTintTranslucency": false,
+                    "indexOfRefraction": 1.5,
+                    "invertRefractionY": false,
+                    "linkRefractionWithTransparency": false,
+                    "useMaskFromThicknessTexture": false,
+                    "useGltfStyleTextures": true,
+                    "_scatteringDiffusionProfileIndex": 0,
+                    "refractionIntensity": 1,
+                    "translucencyIntensity": 1,
+                    "_volumeIndexOfRefraction": -1,
+                    "minimumThickness": 0,
+                    "maximumThickness": 1,
+                    "useThicknessAsDepth": false,
+                    "tintColor": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "dispersion": 0,
+                    "diffusionDistance": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "applyAlbedoAfterSubSurface": false,
+                    "legacyTranslucency": false,
+                    "name": "PBRSubSurface",
+                    "priority": 130,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": true
+                  },
+                  "DetailMapConfiguration": {
+                    "tags": null,
+                    "normalBlendMethod": 0,
+                    "isEnabled": false,
+                    "diffuseBlendLevel": 1,
+                    "roughnessBlendLevel": 1,
+                    "bumpLevel": 1,
+                    "name": "DetailMap",
+                    "priority": 140,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                  }
+                },
+                "customType": "BABYLON.PBRMaterial"
+              }
+            ],
+            "geometries": {
+              "boxes": [],
+              "spheres": [],
+              "cylinders": [],
+              "toruses": [],
+              "grounds": [],
+              "planes": [],
+              "torusKnots": [],
+              "vertexData": []
+            },
+            "metadata": {
+              "scripts": [],
+              "parentId": 181829353005469
+            },
+            "basePoseMatrix": [
+              -1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        }
+      ],
+      "geometryHashes": {
+        "0ba89c0a-1fc1-414a-af14-ffbc7ee3200d.babylonbinarymeshdata": "62909b968bb6b0a063b8333af2f185b9f41f557716d2d798daab40d57519bdf4",
+        "352e4457-749a-4c69-bf96-afb17421e4a3.babylonbinarymeshdata": "9571863dbbc4151766e406b2a937838d6b79591195590dbd0d6593292288bdf4",
+        "fa4be5bf-7e53-4da5-8976-f2f037d975df.babylonbinarymeshdata": "3a714f5531957e41d9810761f18e39502d3168961945719b03d5ef18f12e0ac1"
+      }
+    },
+    "objects": [
+      {
+        "sourceId": "block-west",
+        "kind": "box",
+        "meshId": "735ff681-fc32-4a12-aeff-63af5a13294b",
+        "uniqueId": 126855994801202,
+        "childId": "8e5678d4-0a49-4d55-a0ae-32e7a8bf8616",
+        "childUniqueId": 156502045493833
+      },
+      {
+        "sourceId": "block-east",
+        "kind": "box",
+        "meshId": "65ee87f6-829e-47bd-ad7c-0c270e7bb125",
+        "uniqueId": 112075157701278,
+        "childId": "eb2b4cab-b53f-4d43-a30d-6c491302b0ef",
+        "childUniqueId": 258571202442559
+      },
+      {
+        "sourceId": "box-2921410f",
+        "kind": "box",
+        "meshId": "d2d09e05-8b81-4734-a3c2-03516fe16d47",
+        "uniqueId": 231793446194049,
+        "childId": "72e6e4f0-6141-40e8-a392-7ca4663f4add",
+        "childUniqueId": 126336009003329
+      },
+      {
+        "sourceId": "copy-a490a544",
+        "kind": "box",
+        "meshId": "3a57cc19-13f3-475f-abdf-17ab41b2482c",
+        "uniqueId": 64148760761331,
+        "childId": "3c3826df-98e0-483c-aaeb-6c328c657138",
+        "childUniqueId": 66211868023008
+      },
+      {
+        "sourceId": "marker-a",
+        "kind": "marker",
+        "meshId": "a55f71fe-e19d-40c9-a092-1360a43f95a8",
+        "uniqueId": 181829353005469,
+        "childId": "f86f0266-466f-433b-a8f0-8fa55bf340ce",
+        "childUniqueId": 273155665315439
+      },
+      {
+        "sourceId": "marker-b",
+        "kind": "marker",
+        "meshId": "f1f1ffa5-eca1-4f65-aa13-dc70b33e52be",
+        "uniqueId": 266021678476449,
+        "childId": "2dd3834d-deac-42ea-a6de-8715d6fed5ca",
+        "childUniqueId": 50386464267948
+      },
+      {
+        "sourceId": "marker-2b5ddd16",
+        "kind": "marker",
+        "meshId": "13ba4651-cd42-49be-ad6c-4ec8bdafe225",
+        "uniqueId": 21690764610882,
+        "childId": "cc775c20-c8e1-4fe2-ab2b-89ddc7f8a973",
+        "childUniqueId": 224813018826977
+      },
+      {
+        "sourceId": "copy-a210e6a9",
+        "kind": "marker",
+        "meshId": "82e62aa7-1d95-4563-a542-ec7839a7cd9c",
+        "uniqueId": 143925069684117,
+        "childId": "928f3abd-b337-431c-a618-78e3fe4d8daf",
+        "childUniqueId": 161143863489335
+      }
+    ],
+    "assetHash": "b4fe16f70b124c8544bd1d5898e3df4861a3bd7020922b8fae83c855c5767158"
+  },
+  "treeHash": "18b2f6accee6672d143a64307c70c0e854aa9ca647ab64c2dc2be3de95d94b51"
+}

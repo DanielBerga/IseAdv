@@ -1,0 +1,32 @@
+{
+  "freePhysicalKiB": 754668,
+  "totalVisibleKiB": 8106488,
+  "stage": "dashboard-project-creating",
+  "processes": [
+    {
+      "Id": 15388,
+      "ProcessName": "BabylonJS Editor",
+      "WorkingSet64": 50036736,
+      "PrivateMemorySize64": 12972032
+    },
+    {
+      "Id": 18620,
+      "ProcessName": "BabylonJS Editor",
+      "WorkingSet64": 132128768,
+      "PrivateMemorySize64": 222334976
+    },
+    {
+      "Id": 26784,
+      "ProcessName": "BabylonJS Editor",
+      "WorkingSet64": 181448704,
+      "PrivateMemorySize64": 238657536
+    },
+    {
+      "Id": 29544,
+      "ProcessName": "BabylonJS Editor",
+      "WorkingSet64": 156729344,
+      "PrivateMemorySize64": 140349440
+    }
+  ],
+  "capturedAt": "2026-10-28T15:11:22.0413310Z"
+}

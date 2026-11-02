@@ -1,0 +1,13 @@
+npm notice run isekai-adventures@0.1.0 typecheck
+npm notice run npm run content:build && npm run typecheck --workspaces && tsc -p tsconfig.tests.json
+npm notice run isekai-adventures@0.1.0 content:build
+npm notice run npm run build -w @isekai/shared && node --import tsx scripts/content-build.ts
+npm notice run @isekai/shared@0.1.0 build
+npm notice run tsc -p tsconfig.json
+Conteúdo validado: technical-region-m01; 8 objetos; regras 36f5b8e235cb
+Conteúdo validado: garden-echo-prototype; 57 objetos; regras a9145cb84f5f
+npm notice run @isekai/shared@0.1.0 typecheck
+npm notice run tsc -p tsconfig.json --noEmit
+npm notice run @isekai/server@0.1.0 typecheck
+npm notice run @isekai/client@0.1.0 typecheck
+npm notice run tsc -p tsconfig.json

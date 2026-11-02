@@ -1,0 +1,141 @@
+npm notice run isekai-adventures@0.1.0 test
+npm notice run npm run content:build && node --import tsx --test tests/*.test.ts
+npm notice run isekai-adventures@0.1.0 content:build
+npm notice run npm run build -w @isekai/shared && node --import tsx scripts/content-build.ts
+npm notice run @isekai/shared@0.1.0 build
+npm notice run tsc -p tsconfig.json
+Conteúdo validado: technical-region-m01; 8 objetos; regras 36f5b8e235cb
+Conteúdo validado: garden-echo-prototype; 57 objetos; regras a9145cb84f5f
+✔ aventura v2: migração explícita e referências/tuning validados, técnica v1 preservada (52.5871ms)
+✔ descoberta/poder: distância, IDs, repetição, desbloqueio, direção, recarga, LOS e progresso individual (3.4749ms)
+✔ ataque anunciado, esquiva espacial, dano/retorno seguro e cancelamento de ameaça na queda (0.609ms)
+✔ dash varrido respeita parede, previsão/ACK não duplica ação e mantém buffer limitado (2.9067ms)
+[sala 8DqwfexKO] criada
+[sala 8DqwfexKO] entrou vcBro1BTu
+[sala PNuDTYWBd] criada
+[sala PNuDTYWBd] entrou m-UyRdZcu
+@colyseus/sdk: onMessage() not registered for type 'notice'.
+[sala 8DqwfexKO] saiu vcBro1BTu
+[sala 8DqwfexKO] encerrada
+[sala PNuDTYWBd] saiu m-UyRdZcu
+[sala PNuDTYWBd] encerrada
+✔ salas reais: regiões permitidas separadas, mapa do join ignorado, dash repetido não compra distância (1092.2697ms)
+[sala UqS5tpP04] criada
+[sala UqS5tpP04] entrou jNaTHAQ90
+@colyseus/sdk: onMessage() not registered for type 'notice'.
+[sala UqS5tpP04] saiu jNaTHAQ90
+[sala UqS5tpP04] encerrada
+✔ atraso TCP 150 ms: movimento/dash convergem e ações continuam autoritativas (2896.0593ms)
+BJS - [01:42:03]: Babylon.js v9.32.0 - Null engine
+✔ câmera acompanha por translação sem alterar raio, alpha ou beta (42.2362ms)
+✔ configuração recusa bind público, origem inválida e modo restrito incompleto (4.9252ms)
+[sala ZD9W1xArV] criada
+[sala ZD9W1xArV] encerrada
+[sala 5c8FROBb-] criada
+Room connection was closed unexpectedly (4002): 
+[sala 5c8FROBb-] entrou 6hhk2sU31
+Room connection was closed unexpectedly (1006): 
+[sala 5c8FROBb-] saiu 6hhk2sU31
+[sala 5c8FROBb-] encerrada
+✔ acesso restrito: chave e origem exata são exigidas, sem chave no estado público (493.105ms)
+[sala w9yUpp-xf] criada
+[sala w9yUpp-xf] entrou MJ4418L0Q
+[sala w9yUpp-xf] entrou lkAqxtkMy
+[sala w9yUpp-xf] saiu MJ4418L0Q
+[sala w9yUpp-xf] saiu lkAqxtkMy
+[sala w9yUpp-xf] encerrada
+✔ região compilada: duas sessões confirmam revisão e colisão alterada só por dados (4170.3814ms)
+BJS - [01:42:06]: Babylon.js v9.32.0 - Null engine
+✔ conteúdo: valida versão, finitos, IDs, arquivos, referências e transformações recusadas (14.9276ms)
+✔ conteúdo: alterar colisor altera regra e representação sem outra transformação concorrente (2.0855ms)
+BJS - [01:42:06]: Babylon.js v9.32.0 - Null engine
+✔ GLB real: duas instâncias compartilham material, transformam pivô e liberam dez ciclos (460.6946ms)
+✔ assets: falha recupera na próxima tentativa e descarte durante carga não deixa referências (92.1367ms)
+BJS - [01:42:06]: Babylon.js v9.32.0 - Null engine
+✔ filho ciano confirmado: GLB real mantém todos os vértices mundiais e altera apenas a decoração (98.2757ms)
+✔ conversão explícita recusa wrapper, rotação/pivô/parent, geometria e identidade ambíguos (2.9873ms)
+✔ Editor real 5.5.2: IDs explícitos, cm/metragem, quaternion/yaw e preservação do documento (23.696ms)
+✔ Editor: rejeita IDs ausentes/duplicados, parent, transformações e conversão/filho alterados (24.8749ms)
+✔ Editor: valida fonte completa, arquivo de asset, limites e correspondência da baseline (5.0912ms)
+✔ Editor: exportação idempotente, conflito após edição manual e reversão protegida em arquivo real (41.5542ms)
+✔ relay: semente reproduzível e bytes preservados/ordenados com jitter (874.5534ms)
+[sala IDQAb7G0z] criada
+[sala IDQAb7G0z] entrou _3bXN-Lnj
+[sala IDQAb7G0z] saiu _3bXN-Lnj
+[sala IDQAb7G0z] encerrada
+✔ relay atrasa handshake, estado, entrada e ping/pong reais do Colyseus (1070.0101ms)
+[sala DrZvfYJT4] criada
+[sala DrZvfYJT4] entrou 6XMsUYXXY
+[sala DrZvfYJT4] entrou 5U52mMkZE
+[sala DrZvfYJT4] saiu 6XMsUYXXY
+[sala DrZvfYJT4] saiu 5U52mMkZE
+[sala DrZvfYJT4] encerrada
+✔ 150 ms+jitter: replay, pressão no bloco, parada e reconexão convergem sem duplicação (7046.6459ms)
+[sala fjVwUhCoR] criada
+[sala fjVwUhCoR] entrou IgCmjmyDo
+[sala fjVwUhCoR] saiu IgCmjmyDo
+[sala fjVwUhCoR] encerrada
+✔ comandos: rajada não acelera e passo expirado é consumido sem movimento (1122.9327ms)
+[sala EhDOf20Xm] criada
+[sala EhDOf20Xm] entrou dzRcPOK1n
+[sala EhDOf20Xm] saiu dzRcPOK1n
+[sala EhDOf20Xm] encerrada
+✔ reconciliação também converge ao parar após comandos descartados por fila cheia (873.2245ms)
+✔ resolução: histerese, cooldown e limites conservadores (6.8473ms)
+✔ métricas calculam percentis e FPS por intervalo, sem supor 60 (0.8392ms)
+✔ movimento: diagonal, independência do frame, limites e obstáculos (6.1297ms)
+[sala YjCr7jaqw] criada
+[sala YjCr7jaqw] entrou TzTAjM9b9
+[sala YjCr7jaqw] saiu TzTAjM9b9
+[sala YjCr7jaqw] encerrada
+✔ rede: validação, repetição, excesso e parada por ausência de intenção (1906.8703ms)
+✔ previsão: ACK parcial repete somente comandos pendentes e converge na colisão (5.9726ms)
+✔ previsão: buffer limitado abandona extrapolação até ACK recuperar a história (2.0928ms)
+[sala rkR4K3gSk] criada
+[sala rkR4K3gSk] entrou kdWqn-ylh
+[sala rkR4K3gSk] entrou B6kJ6GA53
+[sala rkR4K3gSk] saiu B6kJ6GA53
+[sala rkR4K3gSk] entrou ojucvK15l
+[sala rkR4K3gSk] saiu ojucvK15l
+PASSOU: mesmo roomId, sessionIds distintos, estados iguais, posições do servidor, saída, nova entrada, queda e apelido inválido.
+[sala rkR4K3gSk] saiu kdWqn-ylh
+[sala rkR4K3gSk] encerrada
+Room connection was closed unexpectedly (4002): 
+✔ duas conexões reais: estado inicial, entrada, autoridade, saída e nova sessão (802.2535ms)
+[sala izEfYCfp2] criada
+[sala izEfYCfp2] entrou s-vviZh8K
+[sala izEfYCfp2] entrou m9-Bi6EUE
+[sala om4p7lUr-] criada
+[sala om4p7lUr-] entrou Vh5or7OfV
+[sala izEfYCfp2] saiu m9-Bi6EUE
+❌ reconnection token invalid or expired. Did you miss .allowReconnection()?
+👉 https://docs.colyseus.io/room#allow-reconnection
+[sala izEfYCfp2] saiu s-vviZh8K
+[sala om4p7lUr-] saiu Vh5or7OfV
+[sala om4p7lUr-] encerrada
+[sala izEfYCfp2] encerrada
+✔ chat isolado, limites, reconexão sem duplicação e expiração (2179.0585ms)
+[sala SU5Q3SvSQ] criada
+[sala SU5Q3SvSQ] entrou AO0em14gN
+[sala SU5Q3SvSQ] entrou CclYyr4he
+[sala SU5Q3SvSQ] saiu CclYyr4he
+[sala SU5Q3SvSQ] saiu AO0em14gN
+[sala SU5Q3SvSQ] encerrada
+✔ shutdown encerra visitantes conectados e reservados sem tentar reconectar sala descartada (1492.2904ms)
+✔ M2 autoria inicia dos fontes TypeScript sem exigir dist compartilhado previamente (181.7574ms)
+✔ M2 geração do JSON: todos os objetos, IDs estáveis, GLB/conversão e caixas com pivô na base (10.0906ms)
+✔ M2 transformações e limites: conversão automática, altura na base, campos fora do recorte preservados (13.7125ms)
+✔ M2 composição explícita: adicionar, duplicar, remover pares e testar colisão derivada (7.4075ms)
+✔ M2 primeiro Ctrl+S real 5.5.2: caminhos e parent repetido já são gerados corretamente (9.6341ms)
+✔ M2 workspace real: três ciclos, no-op, dry-run e reversão sem apagar edição posterior (699.3244ms)
+✔ M2 conflitos dos dois lados, cópias preservadas, falhas sem escrita parcial e regeneração do JSON (575.142ms)
+✔ M2 arquivo ausente e GLB substituído não apagam nem aplicam parcialmente a fonte (187.4489ms)
+✔ M2 salvar só a vista do Editor: no-op aceita a vista e libera composição sem mexer na fonte (225.4202ms)
+ℹ tests 43
+ℹ suites 0
+ℹ pass 43
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13328.6076

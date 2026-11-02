@@ -1,0 +1,70 @@
+Browser tab: 2, Title: "ISEKAI ADVENTURES · Protótipo técnico", URL: "http://127.0.0.1:5183/".
+0 AXWebArea ISEKAI ADVENTURES · Protótipo técnico, URL: 127.0.0.1:5183/
+	1 container
+		2 text PROTÓTIPO LOCAL · M1
+		3 heading ISEKAI ADVENTURES, Value: 1
+			4 text ISEKAI ADVENTURES
+		5 button Diagnóstico, ID: toggle-diagnostics
+	6 container
+		7 container Acesso de visitante
+			8 heading Região técnica, Value: 2
+				9 text Região técnica
+			10 text Entre como visitante para testar a presença na mesma sala.
+			11 container join-form
+				12 text Apelido provisório
+				13 text field (disabled) Apelido provisório, Value: M2 Visitante B, ID: nickname
+				14 text Sala específica (opcional)
+				15 text field (disabled) Sala específica (opcional), Value: H4378McK0, ID: target-room
+				16 text Chave de acesso (se solicitada)
+				17 text field (disabled) Chave de acesso (se solicitada)
+				18 button (disabled) Entrar na região, ID: join
+			54 button Sair da região, ID: leave
+			19 button (collapsed) Teste de conexão, Secondary Actions: Expand
+				20 text Teste de conexão
+			55 text Conectado · visitante temporário
+			22 definition list
+				23 container Sala
+					24 text Sala
+				56 text H4378McK0
+				26 container Sua sessão
+					27 text Sua sessão
+				57 text J0RoeKf8b
+			29 heading Visitantes 2, Value: 3
+				30 text Visitantes 
+				58 text 2
+			32 content list Description: Visitantes na sala, ID: visitors
+				59 container
+					60 AXListMarker • 
+					61 text M2 Visitante A · sntLtHFh3
+				62 container
+					63 AXListMarker • 
+					64 text M2 Visitante B (você · claro) · J0RoeKf8b
+			33 heading Entrada e saída, Value: 3
+				34 text Entrada e saída
+			35 content list Description: Eventos de presença, ID: events
+				65 container
+					66 AXListMarker 1. 
+					67 text M2 Visitante B entrou (J0RoeKf8b).
+				68 container
+					69 AXListMarker 2. 
+					70 text M2 Visitante A entrou (sntLtHFh3).
+			36 heading Chat da sala, Value: 3
+				37 text Chat da sala
+			104 text 4 objetos GLB/glTF de teste carregados.
+			39 content list Description: Mensagens da sala, ID: chat-messages
+			40 container chat-form
+				41 text Mensagem
+				42 text field (settable) Mensagem, ID: chat-text
+				43 button Enviar, ID: chat-send
+		44 container Visualização da região
+			45 image Description: Região 3D com personagens provisórios, ID: scene
+			46 container
+				47 text WebGL 2 · resolução interna até 1280×720
+				105 text 2 personagens na cena
+				106 text Servidor: x 2.00 · z 0.00
+			50 container
+				51 text WASD para mover · Arraste para girar · Roda para aproximar
+				52 text Clique na cena para jogar · Cápsula clara e anel: você
+	53 text Geometria de teste. Direção artística D será trabalhada em outra etapa. Sem progresso salvo.
+
+The focused UI element is 45 image Description: Região 3D com personagens provisórios, ID: scene

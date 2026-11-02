@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#14212c" />
+    <title>ISEKAI ADVENTURES · Expedição local</title>
+  </head>
+  <body>
+    <header><p class="eyebrow">EXPEDIÇÃO LOCAL · PROTÓTIPO</p><h1>ISEKAI ADVENTURES</h1><button id="toggle-diagnostics" type="button">Diagnóstico</button></header>
+    <main>
+      <section class="panel" aria-label="Acesso de visitante">
+        <h2 id="region-title">Jardim do Eco</h2>
+        <label for="region-select">Destino</label><select id="region-select"><option value="adventure">Protótipo de aventura</option><option value="technical">Área técnica preservada</option></select>
+        <p id="region-intro">Entre como visitante. Descubra o Eco, supere a sentinela e volte ao átrio.</p>
+        <form id="join-form">
+          <label for="nickname">Apelido provisório</label>
+          <input id="nickname" name="nickname" maxlength="20" required autocomplete="off" placeholder="Seu apelido" />
+          <label for="target-room">Sala específica (opcional)</label>
+          <input id="target-room" maxlength="64" autocomplete="off" placeholder="ID da sala de outra janela" />
+          <label for="access-key">Chave de acesso (se solicitada)</label>
+          <input id="access-key" type="password" maxlength="128" autocomplete="off" placeholder="Vazio para teste local aberto" />
+          <button id="join" type="submit">Entrar na região</button>
+        </form>
+        <button id="leave" type="button" hidden>Sair da região</button>
+        <details><summary>Teste de conexão</summary><button id="test-drop" type="button" disabled>Testar reconexão</button><p>Interrompe sua conexão e tenta restaurar a mesma sessão.</p></details>
+        <p id="status" role="status" aria-live="polite">Desconectado.</p>
+        <p id="error" role="alert" hidden></p>
+        <dl><dt>Sala</dt><dd id="room-id">—</dd><dt>Sua sessão</dt><dd id="session-id">—</dd></dl>
+        <h3>Visitantes <span id="count">0</span></h3>
+        <ul id="visitors" aria-label="Visitantes na sala"></ul>
+        <h3>Entrada e saída</h3>
+        <ol id="events" aria-label="Eventos de presença" aria-live="polite"></ol>
+        <h3>Chat da sala</h3>
+        <p id="content-status" aria-live="polite">Carregando objetos…</p>
+        <button id="retry-content" type="button" hidden>Tentar carregar objetos novamente</button>
+        <ol id="chat-messages" aria-label="Mensagens da sala" aria-live="polite"></ol>
+        <form id="chat-form">
+          <label for="chat-text">Mensagem</label>
+          <input id="chat-text" maxlength="240" autocomplete="off" disabled placeholder="Converse com a sala" />
+          <button id="chat-send" type="submit" disabled>Enviar</button>
+        </form>
+      </section>
+      <section class="viewport" aria-label="Visualização da região">
+        <canvas id="scene" aria-label="Região 3D com personagens provisórios" tabindex="0"></canvas>
+        <div class="scene-info"><span id="graphics">Inicializando WebGL 2…</span><span id="rendered">0 personagens na cena</span><span id="position">Posição: —</span></div>
+        <div id="adventure-hud" hidden><strong id="objective"></strong><p id="interaction"></p><div id="ability-status"></div><p id="attack-warning"></p><p id="adventure-notice" role="status" aria-live="polite">A luz turquesa espera no fim da trilha. Sem progresso permanente.</p></div>
+        <p id="controls-hint" class="hint">WASD para mover · Arraste para girar · Roda para aproximar<br />Clique na cena para jogar · Espaço: dash · E: interagir · F: poder</p>
+      </section>
+    </main>
+    <section id="diagnostics" class="panel diagnostics" aria-label="Diagnóstico técnico" hidden>
+      <h2>Diagnóstico</h2>
+      <pre id="diagnostic-values">Clique na página para iniciar a medição.</pre>
+      <label for="quality">Resolução interna máxima</label>
+      <select id="quality"><option value="auto">Automático · até 1280×720</option><option value="high">Até 1280×720</option><option value="reference">Referência · buffer fixo 1280×720</option><option value="medium">960×540</option><option value="low">640×360</option></select>
+      <label for="test-figures">Total de figuras no teste gráfico local</label>
+      <select id="test-figures"><option value="0">Apenas visitantes reais</option><option value="10">10 figuras</option><option value="20">20 figuras</option><option value="30">30 figuras</option></select>
+      <p>Figuras extras são cápsulas estáticas locais para medir desenho. Não são jogadores conectados.</p>
+      <label for="measure-duration">Duração da medição ativa</label><select id="measure-duration"><option value="30">30 segundos</option><option value="600">10 minutos · estabilidade</option></select><button id="measure" type="button">Medir 30 s</button>
+      <button id="download-report" type="button" disabled>Salvar relatório JSON</button>
+      <pre id="measurement-report" aria-label="Relatório de medição">Nenhuma medição concluída.</pre>
+      <section aria-label="Verificação de conteúdo">
+        <h3>Conteúdo de teste · M1</h3>
+        <button id="content-load" type="button">Carregar objetos</button>
+        <button id="content-remove" type="button">Remover primeiro objeto</button>
+        <button id="content-release" type="button">Liberar objetos</button>
+        <button id="content-cycles" type="button">Verificar 10 ciclos de objetos</button>
+        <pre id="content-report" aria-label="Relatório de conteúdo">Nenhuma verificação de conteúdo executada.</pre>
+      </section>
+      <section id="network-lab" hidden>
+        <h3>M0.6 · Simulação local de rede (opt-in)</h3>
+        <label for="network-profile">Perfil para próxima entrada</label>
+        <select id="network-profile"><option value="0">Baseline · 0 ms adicionais</option><option value="1">50 ms RTT adicional</option><option value="2">100 ms RTT adicional</option><option value="3">150 ms RTT adicional</option><option value="4">250 ms RTT adicional</option><option value="5">150 ms + jitter ±15 ms/sentido · seed 6006</option></select>
+        <button id="response-batch" type="button">Comparar resposta nos 6 perfis</button>
+        <button id="soak-start" type="button">Ensaio gráfico com movimento · 15 min</button>
+        <button id="soak-stop" type="button">Parar ensaio M0.6</button>
+        <button id="capture-controls" type="button">Capturar controles M0.6</button>
+        <p id="input-held">Teclas: nenhuma</p>
+        <pre id="lab-status" aria-live="polite">Laboratório local parado. Nenhuma simulação de internet/perda TCP.</pre>
+        <pre id="lab-report" aria-label="Relatório M0.6"></pre>
+      </section>
+    </section>
+    <footer id="prototype-footer">Protótipo experimental original · Direção D como referência · Progresso apenas nesta sessão.</footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

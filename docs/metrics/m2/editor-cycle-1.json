@@ -1,0 +1,36 @@
+{
+  "at": "2026-10-29T18:26:50.7127557Z",
+  "scope": "Processos do Editor aberto com região técnica; working sets podem compartilhar páginas; private bytes não são RAM residente/GPU",
+  "processes": [
+    {
+      "Id": 468,
+      "WorkingSet64": 157978624,
+      "PrivateMemorySize64": 232562688,
+      "StartTime": "2026-10-29T15:23:49.0628011-03:00"
+    },
+    {
+      "Id": 5844,
+      "WorkingSet64": 61587456,
+      "PrivateMemorySize64": 11177984,
+      "StartTime": "2026-10-29T15:24:07.1147267-03:00"
+    },
+    {
+      "Id": 9352,
+      "WorkingSet64": 887529472,
+      "PrivateMemorySize64": 1059229696,
+      "StartTime": "2026-10-29T15:23:50.9993928-03:00"
+    },
+    {
+      "Id": 23384,
+      "WorkingSet64": 228659200,
+      "PrivateMemorySize64": 243240960,
+      "StartTime": "2026-10-29T15:23:50.7118647-03:00"
+    },
+    {
+      "Id": 23816,
+      "WorkingSet64": 52531200,
+      "PrivateMemorySize64": 13344768,
+      "StartTime": "2026-10-29T15:23:50.7490039-03:00"
+    }
+  ]
+}

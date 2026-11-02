@@ -1,0 +1,926 @@
+Window: ".", App: BabylonJS Editor.exe.
+	0 janela . Secondary Actions: Raise
+		1 painel (disabled)
+		2 região .
+			3 região
+				4 região
+					5 região
+						6 região
+							7 região
+								8 região
+									9 documento Babylon.js Editor Value: file:///C:/Users/vaniv/AppData/Local/Programs/BabylonJS%20Editor/resources/app.asar/index.html?isWebGPU=false ID: RootWebArea
+										10 grupo
+											11 grupo ID: babylonjs-editor-main-div
+												177 barra de menus
+													178 item de menu File ID: radix-:r1:
+													179 item de menu Edit ID: radix-:r5:
+													180 item de menu Preview ID: radix-:r9:
+													181 item de menu Add ID: radix-:rd:
+													182 item de menu Views ID: radix-:rh:
+													183 item de menu Window ID: radix-:rl:
+													184 item de menu Help ID: radix-:rp:
+												185 botão
+													186 gráfico
+												187 botão
+													188 gráfico
+												189 botão
+													190 gráfico
+												191 grupo
+													192 grupo
+														193 text Graph
+													194 botão Maximize tabset Description: Maximize tabset
+														195 gráfico
+												196 grupo
+													197 grupo
+														198 text Preview
+													199 botão Maximize tabset Description: Maximize tabset
+														200 gráfico
+												201 grupo
+													202 grupo
+														203 text Assets Browser
+													204 grupo
+														205 text Animations
+													206 grupo
+														207 text Console
+													208 grupo
+														209 text Terminal
+													210 grupo
+														211 text Marketplace
+														212 grupo Description: Close
+															213 gráfico
+													214 botão Maximize tabset Description: Maximize tabset
+														215 gráfico
+												216 grupo
+													217 grupo
+														218 text Inspector
+													219 botão Maximize tabset Description: Maximize tabset
+														220 gráfico
+												221 grupo
+													222 editar (settable, string) Search... Description: Search...
+													223 botão ID: radix-:r1c:
+													224 Lista
+														225 item de lista Scene
+															226 grupo
+																227 gráfico
+																228 text Scene
+														229 item de lista Clustered Light Container
+															230 grupo
+																231 grupo
+																	232 gráfico
+																233 text Clustered Light Container
+														234 item de lista isekai:copy-a490a544
+															235 grupo
+																236 grupo
+																	237 gráfico Expand group Description: Expand group
+																238 grupo
+																	239 gráfico
+																240 text isekai:copy-a490a544
+														241 item de lista isekai:box-2921410f
+															242 grupo
+																243 grupo
+																	244 gráfico Expand group Description: Expand group
+																245 grupo
+																	246 gráfico
+																247 text isekai:box-2921410f
+														248 item de lista isekai:marker-2b5ddd16
+															249 grupo
+																250 grupo
+																	251 gráfico Expand group Description: Expand group
+																252 grupo
+																	253 gráfico
+																254 text isekai:marker-2b5ddd16
+														255 item de lista isekai:block-west
+															256 grupo
+																257 grupo
+																	258 gráfico Expand group Description: Expand group
+																259 grupo
+																	260 gráfico
+																261 text isekai:block-west
+														262 item de lista isekai:marker-b
+															263 grupo
+																264 grupo
+																	265 gráfico Expand group Description: Expand group
+																266 grupo
+																	267 gráfico
+																268 text isekai:marker-b
+														269 item de lista isekai:marker-a
+															270 grupo
+																271 grupo
+																	272 gráfico Expand group Description: Expand group
+																273 grupo
+																	274 gráfico
+																275 text isekai:marker-a
+														276 item de lista isekai:block-east
+															277 grupo
+																278 grupo
+																	279 gráfico Expand group Description: Expand group
+																280 grupo
+																	281 gráfico
+																282 text isekai:block-east
+														283 item de lista isekai:copy-a210e6a9
+															284 grupo
+																285 grupo
+																	286 gráfico Expand group Description: Expand group
+																287 grupo
+																	288 gráfico
+																289 text isekai:copy-a210e6a9
+														290 item de lista referencia:piso (nao exportar)
+															291 grupo
+																292 grupo
+																	293 gráfico
+																294 text referencia:piso (nao exportar)
+														295 item de lista sun
+															296 grupo
+																297 grupo
+																	298 gráfico
+																299 text sun
+												300 caixa de combinação (settable, string) Value: camera
+													301 grupo
+														473 text Editor preview
+												303 grupo de rádio (settable, string)
+													304 botão de opção (selectable, settable, string)
+														305 gráfico
+													306 botão de opção (selectable, settable, string)
+														307 gráfico
+													308 botão de opção (selectable, settable, string)
+														309 gráfico
+													310 botão de opção (selectable, settable, string)
+														311 gráfico
+												312 botão Snap
+												313 botão "alternar"
+													314 gráfico
+												315 caixa de combinação (settable, string) Value: Local
+													316 grupo
+														317 text Local
+												318 botão ID: radix-:r1p:
+													319 gráfico
+												320 botão ID: radix-:r1r:
+													321 gráfico
+												322 botão Play
+													323 gráfico
+												324 Imagem
+												325 text X
+												326 text Y
+												327 text Z
+												328 indicador de progresso oval-loading Value: 0
+												329 editar (settable, string) Search marketplace... Description: Search marketplace...
+												330 gráfico
+												331 caixa de combinação (settable, string) Value: ambientCG
+													332 grupo
+														333 text ambientCG
+												334 botão Filters
+													335 gráfico
+												336 botão
+													337 gráfico
+												338 grupo
+													339 gráfico Fabric 086
+													340 text Fabric 086
+												341 grupo
+													342 gráfico Bricks 113 A
+													343 text Bricks 113 A
+												344 grupo
+													345 gráfico Fabric 085
+													346 text Fabric 085
+												347 grupo
+													348 gráfico Wood 096
+													349 text Wood 096
+												350 grupo
+													351 gráfico Bricks 106 A
+													352 text Bricks 106 A
+												353 grupo
+													354 gráfico Fabric 084
+													355 text Fabric 084
+												356 grupo
+													357 gráfico Bricks 108 A
+													358 text Bricks 108 A
+												359 grupo
+													360 gráfico Clay 005
+													361 text Clay 005
+												362 grupo
+													363 gráfico Bricks 105
+													364 text Bricks 105
+												365 grupo
+													366 gráfico Bricks 109 A
+													367 text Bricks 109 A
+												368 grupo
+													369 gráfico Ground 111
+													370 text Ground 111
+												371 grupo
+													372 gráfico Bricks 112 A
+													373 text Bricks 112 A
+												374 grupo
+													375 gráfico Day Environment HDRI 113
+													376 text Day Environment HDRI 113
+												377 grupo
+													378 gráfico Ground 110
+													379 text Ground 110
+												380 text 100
+												381 text results on page
+												382 text 1
+												383 text |
+												384 text Total:
+												385 text Unknown
+												386 botão (disabled) Previous
+												387 botão Next
+												388 tabulação
+													389 item de tabulação (selectable) Entity ID: radix-:r29:-trigger-entity
+														390 gráfico
+													391 item de tabulação (selectable) Decal ID: radix-:r29:-trigger-decals
+														392 gráfico
+												393 editar (settable, string) Search... Description: Search...
+												394 painel de guias Entity ID: radix-:r29:-content-entity
+													474 grupo
+														475 text Common
+													476 text Type
+													477 text Mesh
+													478 text Name
+													479 editar (settable, string) Value: isekai:block-east
+													480 grupo
+														481 text Transforms
+													482 text Position
+													483 editar (settable, string) Value: 650
+													484 editar (settable, string) Value: 0
+													485 editar (settable, string) Value: 500
+													486 text Rotation
+													487 editar (settable, string) Value: 0
+													488 editar (settable, string) Value: 0
+													489 editar (settable, string) Value: 0
+													490 text Scaling
+													491 editar (settable, string) Value: 3.5
+													492 editar (settable, string) Value: 3.25
+													493 editar (settable, string) Value: 2
+													494 text Billboard Mode
+													495 caixa de combinação (settable, string) Value: None
+														496 text None
+													497 grupo
+														498 text Scripts
+													499 Lista
+													500 text Drag'n'drop a script here
+													501 grupo
+														502 text LODs
+													503 grupo
+														504 text Enabled
+														505 alternar (settable, string)
+													506 grupo
+														507 text Metadata
+													508 text No metadata found. Click "Add" to create a new key-value pair.
+													509 botão Add
+														510 gráfico
+								100 região
+
+Document text: ```
+File
+Edit
+Preview
+Add
+Views
+Window
+Help
+￼
+￼
+￼
+Graph
+￼
+Preview
+￼
+Assets Browser
+Animations
+Console
+Terminal
+Marketplace
+￼
+￼
+Inspector
+￼
+￼
+￼
+￼
+Scene
+￼
+Clustered Light Container
+￼
+￼
+isekai:copy-a490a544
+￼
+￼
+isekai:box-2921410f
+￼
+￼
+isekai:marker-2b5ddd16
+￼
+￼
+isekai:block-west
+￼
+￼
+isekai:marker-b
+￼
+￼
+isekai:marker-a
+￼
+￼
+isekai:block-east
+￼
+￼
+isekai:copy-a210e6a9
+￼
+referencia:piso (nao exportar)
+￼
+sun
+Editor preview
+￼
+￼
+￼
+￼
+Snap
+￼
+Local
+￼
+￼
+￼
+Play
+￼
+￼
+X
+Y
+Z
+oval-loading
+￼
+￼
+ambientCG
+￼
+Filters
+￼
+￼
+Fabric 086
+￼
+Bricks 113 A
+￼
+Fabric 085
+￼
+Wood 096
+￼
+Bricks 106 A
+￼
+Fabric 084
+￼
+Bricks 108 A
+￼
+Clay 005
+￼
+Bricks 105
+￼
+Bricks 109 A
+￼
+Ground 111
+￼
+Bricks 112 A
+￼
+Day Environment HDRI 113Day Environment HD…
+￼
+Ground 110
+￼
+Asphalt 033
+￼
+Bricks 107 A
+￼
+Ground 112
+￼
+Bricks 111 A
+￼
+Bricks 108 B
+￼
+Bricks 109 B
+￼
+Wood 095
+￼
+Clay 006
+￼
+Bricks 113 B
+￼
+Tiles 141
+￼
+Bricks 110 A
+￼
+Clay 007
+￼
+Bricks 111 B
+￼
+Bricks 107 B
+￼
+Clay 009
+￼
+Ground 109
+￼
+Ground 108
+￼
+Bricks 106 B
+￼
+Bricks 112 B
+￼
+Bricks 110 B
+￼
+Clay 008
+￼
+Paving Stones 151
+￼
+Grass 005
+￼
+Rock 064
+￼
+Tiles 139
+￼
+Ground 106
+￼
+Metal 063
+￼
+Tiles 143
+￼
+Gravel 043
+￼
+Evening Sky HDRI 048 BEvening Sky HDRI 04…
+￼
+Day Sky HDRI 069 A
+￼
+Ground 103
+￼
+Corrugated Steel 009
+￼
+Wood 094
+￼
+Scattered Leaves 009
+￼
+Wood 092
+￼
+Wood Floor 051
+￼
+Concrete 048
+￼
+Bricks 104
+￼
+Concrete 034
+￼
+Tiles 140
+￼
+Ground 107
+￼
+Metal 049 A
+￼
+Evening Sky HDRI 046 BEvening Sky HDRI 04…
+￼
+Rock 063
+￼
+Grass 001
+￼
+Road 012 A
+￼
+Grass 004
+￼
+Tiles 142
+￼
+Wood 051
+￼
+Marble 012
+￼
+Day Sky HDRI 071 B
+￼
+Asphalt 031
+￼
+Road 007
+￼
+Ground 037
+￼
+Metal 055 A
+￼
+Wood Floor 064
+￼
+Paving Stones 150
+￼
+Carpet 016
+￼
+Onyx 015
+￼
+Concrete 047 A
+￼
+Metal 046 B
+￼
+Plaster 001
+￼
+Day Sky HDRI 069 B
+￼
+Wood 049
+￼
+Wood 066
+￼
+Bricks 097
+￼
+Concrete 046
+￼
+Evening Sky HDRI 048 AEvening Sky HDRI 04…
+￼
+Ground 054
+￼
+Metal 048 A
+￼
+Travertine 009
+￼
+Day Sky HDRI 071 A
+￼
+Tiles 144
+￼
+Night Sky HDRI 003
+￼
+Day Sky HDRI 070 B
+￼
+Concrete 042 A
+￼
+Tiles 107
+￼
+Tiles 138
+￼
+Rock 058
+￼
+Painted Plaster 017
+￼
+Road 008 A
+￼
+Marble 016
+￼
+Day Sky HDRI 063 B
+￼
+Bricks 102
+￼
+Paving Stones 138
+100 results on page 1
+|
+Total: Unknown
+Previous
+Next
+￼
+Entity
+￼
+Decal
+￼
+Common
+Type
+Mesh
+Name
+isekai:block-east
+Transforms
+Position
+650
+0
+500
+Rotation
+0
+0
+0
+Scaling
+3.5
+3.25
+2
+Billboard Mode
+None
+Scripts
+￼
+Drag'n'drop a script here
+LODs
+Enabled
+￼
+Metadata
+No metadata found. Click "Add" to create a new key-value pair.
+￼
+Add
+￼
+￼
+￼
+￼
+```
+
+Focused element: 0 janela . Secondary Actions: Raise
+
+Document text:
+File
+Edit
+Preview
+Add
+Views
+Window
+Help
+￼
+￼
+￼
+Graph
+￼
+Preview
+￼
+Assets Browser
+Animations
+Console
+Terminal
+Marketplace
+￼
+￼
+Inspector
+￼
+￼
+￼
+￼
+Scene
+￼
+Clustered Light Container
+￼
+￼
+isekai:copy-a490a544
+￼
+￼
+isekai:box-2921410f
+￼
+￼
+isekai:marker-2b5ddd16
+￼
+￼
+isekai:block-west
+￼
+￼
+isekai:marker-b
+￼
+￼
+isekai:marker-a
+￼
+￼
+isekai:block-east
+￼
+￼
+isekai:copy-a210e6a9
+￼
+referencia:piso (nao exportar)
+￼
+sun
+Editor preview
+￼
+￼
+￼
+￼
+Snap
+￼
+Local
+￼
+￼
+￼
+Play
+￼
+￼
+X
+Y
+Z
+oval-loading
+￼
+￼
+ambientCG
+￼
+Filters
+￼
+￼
+Fabric 086
+￼
+Bricks 113 A
+￼
+Fabric 085
+￼
+Wood 096
+￼
+Bricks 106 A
+￼
+Fabric 084
+￼
+Bricks 108 A
+￼
+Clay 005
+￼
+Bricks 105
+￼
+Bricks 109 A
+￼
+Ground 111
+￼
+Bricks 112 A
+￼
+Day Environment HDRI 113Day Environment HD…
+￼
+Ground 110
+￼
+Asphalt 033
+￼
+Bricks 107 A
+￼
+Ground 112
+￼
+Bricks 111 A
+￼
+Bricks 108 B
+￼
+Bricks 109 B
+￼
+Wood 095
+￼
+Clay 006
+￼
+Bricks 113 B
+￼
+Tiles 141
+￼
+Bricks 110 A
+￼
+Clay 007
+￼
+Bricks 111 B
+￼
+Bricks 107 B
+￼
+Clay 009
+￼
+Ground 109
+￼
+Ground 108
+￼
+Bricks 106 B
+￼
+Bricks 112 B
+￼
+Bricks 110 B
+￼
+Clay 008
+￼
+Paving Stones 151
+￼
+Grass 005
+￼
+Rock 064
+￼
+Tiles 139
+￼
+Ground 106
+￼
+Metal 063
+￼
+Tiles 143
+￼
+Gravel 043
+￼
+Evening Sky HDRI 048 BEvening Sky HDRI 04…
+￼
+Day Sky HDRI 069 A
+￼
+Ground 103
+￼
+Corrugated Steel 009
+￼
+Wood 094
+￼
+Scattered Leaves 009
+￼
+Wood 092
+￼
+Wood Floor 051
+￼
+Concrete 048
+￼
+Bricks 104
+￼
+Concrete 034
+￼
+Tiles 140
+￼
+Ground 107
+￼
+Metal 049 A
+￼
+Evening Sky HDRI 046 BEvening Sky HDRI 04…
+￼
+Rock 063
+￼
+Grass 001
+￼
+Road 012 A
+￼
+Grass 004
+￼
+Tiles 142
+￼
+Wood 051
+￼
+Marble 012
+￼
+Day Sky HDRI 071 B
+￼
+Asphalt 031
+￼
+Road 007
+￼
+Ground 037
+￼
+Metal 055 A
+￼
+Wood Floor 064
+￼
+Paving Stones 150
+￼
+Carpet 016
+￼
+Onyx 015
+￼
+Concrete 047 A
+￼
+Metal 046 B
+￼
+Plaster 001
+￼
+Day Sky HDRI 069 B
+￼
+Wood 049
+￼
+Wood 066
+￼
+Bricks 097
+￼
+Concrete 046
+￼
+Evening Sky HDRI 048 AEvening Sky HDRI 04…
+￼
+Ground 054
+￼
+Metal 048 A
+￼
+Travertine 009
+￼
+Day Sky HDRI 071 A
+￼
+Tiles 144
+￼
+Night Sky HDRI 003
+￼
+Day Sky HDRI 070 B
+￼
+Concrete 042 A
+￼
+Tiles 107
+￼
+Tiles 138
+￼
+Rock 058
+￼
+Painted Plaster 017
+￼
+Road 008 A
+￼
+Marble 016
+￼
+Day Sky HDRI 063 B
+￼
+Bricks 102
+￼
+Paving Stones 138
+100 results on page 1
+|
+Total: Unknown
+Previous
+Next
+￼
+Entity
+￼
+Decal
+￼
+Common
+Type
+Mesh
+Name
+isekai:block-east
+Transforms
+Position
+650
+0
+500
+Rotation
+0
+0
+0
+Scaling
+3.5
+3.25
+2
+Billboard Mode
+None
+Scripts
+￼
+Drag'n'drop a script here
+LODs
+Enabled
+￼
+Metadata
+No metadata found. Click "Add" to create a new key-value pair.
+￼
+Add
+￼
+￼
+￼
+￼

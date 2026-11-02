@@ -1,0 +1,147 @@
+{
+  "date": "2026-10-29",
+  "scope": "Autoria M2 local; não é benchmark amplo do jogo",
+  "cycles": [
+    {
+      "cycle": 1,
+      "transaction": "3c15559f-a77a-43a6-a5d2-b59523072b3e",
+      "applyElapsedMs": 408.8509,
+      "commandMemory": {
+        "rss": 91062272,
+        "heapTotal": 31305728,
+        "heapUsed": 12867920,
+        "external": 6302114,
+        "arrayBuffers": 3596118
+      },
+      "editorProcessCount": 5,
+      "editorWorkingSetSumMiB": 1323.97265625,
+      "editorPrivateBytesSumMiB": 1487.30859375
+    },
+    {
+      "cycle": 2,
+      "transaction": "271e63f0-f015-4b2e-a81a-79bdb0392b20",
+      "applyElapsedMs": 490.77030000000013,
+      "commandMemory": {
+        "rss": 90341376,
+        "heapTotal": 31305728,
+        "heapUsed": 13031120,
+        "external": 6302118,
+        "arrayBuffers": 3596122
+      },
+      "editorProcessCount": 6,
+      "editorWorkingSetSumMiB": 1314.984375,
+      "editorPrivateBytesSumMiB": 1392.171875
+    },
+    {
+      "cycle": 3,
+      "transaction": "4116eb73-ccae-4711-be2c-b992bece1098",
+      "applyElapsedMs": 366.9284,
+      "commandMemory": {
+        "rss": 90791936,
+        "heapTotal": 31567872,
+        "heapUsed": 12837872,
+        "external": 6302132,
+        "arrayBuffers": 3596136
+      },
+      "editorProcessCount": 5,
+      "editorWorkingSetSumMiB": 1292.25,
+      "editorPrivateBytesSumMiB": 1299.1953125
+    }
+  ],
+  "editorVersionsObserved": [
+    "5.5.2",
+    "5.5.3"
+  ],
+  "sourceHash": "4ab52b03a4c06d215ed2800debb49d00bbca71baaa30b36286c9a698daa0ad55",
+  "rulesHash": "e60303c793b85da8089d8d1d61690ee0f33cb173cd7472762396718dbc5ab6c4",
+  "objects": 8,
+  "boxes": 4,
+  "decorations": 4,
+  "editorMeshes": 17,
+  "browser": {
+    "room": "H4378McK0",
+    "sessions": [
+      "sntLtHFh3",
+      "J0RoeKf8b"
+    ],
+    "realVisitors": 2,
+    "containersPerClient": 1,
+    "glbInstancesPerClient": 4,
+    "loadFailures": 0,
+    "loadedResources": {
+      "meshes": 16,
+      "materials": 13,
+      "textures": 1,
+      "geometries": 9,
+      "transformNodes": 4
+    },
+    "releasedResources": {
+      "meshes": 8,
+      "materials": 12,
+      "textures": 1,
+      "geometries": 8,
+      "transformNodes": 0,
+      "observers": {
+        "pointer": 2,
+        "beforeRender": 0,
+        "sceneDispose": 1,
+        "contextRestored": 1,
+        "telemetry": 1
+      }
+    },
+    "cycles": 10,
+    "allReleasedCountsMatch": true,
+    "jsHeapRangeBytes": [
+      18689151,
+      34580181
+    ]
+  },
+  "collision": {
+    "box": "box-2921410f",
+    "position": {
+      "x": -10,
+      "z": -8
+    },
+    "dimensions": {
+      "width": 1,
+      "depth": 1,
+      "height": 1
+    },
+    "observed": {
+      "x": -10,
+      "z": -7
+    },
+    "heldExtraMs": 700,
+    "derivedNorthEdge": -7.12
+  },
+  "originalUserSceneHash": "014415f54609e31d525df2884c789c1c23ea398cea8e0546191b27c45d96fc40",
+  "confirmedM13SceneHash": "014415f54609e31d525df2884c789c1c23ea398cea8e0546191b27c45d96fc40",
+  "limitations": [
+    "Reinício manual explícito do dev existente",
+    "Composição nova por comandos; Add/Duplicate/Delete do Editor recusados",
+    "Foco real Windows não testado",
+    "Amostras pontuais de memória, sem ensaio prolongado novo",
+    "marker-a fora do piso preservado",
+    "Não foi atualizado o ZIP histórico M1.3"
+  ],
+  "verification": {
+    "typecheck": "passed",
+    "scriptTypecheck": "passed",
+    "productionBuild": "passed",
+    "tests": {
+      "passed": 37,
+      "failed": 0,
+      "skipped": 0,
+      "durationMs": 15355.2247
+    },
+    "buildChunk": {
+      "rawKB": 1588.53,
+      "gzipKB": 386.69,
+      "warningUnchanged": true
+    },
+    "sourceHashAfterTests": "4ab52b03a4c06d215ed2800debb49d00bbca71baaa30b36286c9a698daa0ad55"
+  },
+  "appliedScope": "JSON e cena técnica; sem alteração do runtime de rede/renderização",
+  "runtime": "Ensaio próprio 2583/5183 e abas encerrados normalmente; dev original preservado; Editor fechado",
+  "timingScope": "elapsedMs é trecho interno do comando, exclui bootstrap/imports Node, abertura do Editor, salvamento humano e build"
+}

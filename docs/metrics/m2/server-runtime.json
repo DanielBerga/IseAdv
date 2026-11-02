@@ -1,0 +1,15 @@
+{
+  "pid": 34204,
+  "uptimeSeconds": 1.1036407,
+  "memory": {
+    "rss": 76304384,
+    "heapTotal": 32419840,
+    "heapUsed": 13628080,
+    "external": 4254567,
+    "arrayBuffers": 212144
+  },
+  "cpuMicroseconds": {
+    "user": 578000,
+    "system": 234000
+  }
+}

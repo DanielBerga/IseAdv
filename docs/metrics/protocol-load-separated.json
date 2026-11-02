@@ -1,0 +1,119 @@
+{
+  "capturedAt": "2026-10-27T04:16:59.976Z",
+  "node": "v24.19.0",
+  "platform": "win32",
+  "endpoint": "LOAD_SERVER_URL configurado",
+  "results": [
+    {
+      "clients": 10,
+      "roomId": "m0hPx3bU-",
+      "durationMs": 10411.9481,
+      "rtt": {
+        "samples": 190,
+        "meanMs": 0.6425063157894711,
+        "p95Ms": 1.529399999999896,
+        "p99Ms": 2.0666000000001077
+      },
+      "pingTimeouts": 0,
+      "canonicalSnapshotsEqual": true,
+      "memoryBefore": {
+        "rss": 107651072,
+        "heapTotal": 38436864,
+        "heapUsed": 24741744,
+        "external": 7602719,
+        "arrayBuffers": 3550133
+      },
+      "memoryAfter": {
+        "rss": 97390592,
+        "heapTotal": 29143040,
+        "heapUsed": 24304928,
+        "external": 7960181,
+        "arrayBuffers": 3645395
+      },
+      "eventLoopMs": {
+        "mean": 15.610226546546548,
+        "p95": 17.154047,
+        "max": 38.699007
+      },
+      "cpuMs": {
+        "user": 750,
+        "system": 78
+      },
+      "scope": "SDKs bots neste processo; servidor separado em LOAD_SERVER_URL. Sem renderização."
+    },
+    {
+      "clients": 20,
+      "roomId": "Y-NyC78Kb",
+      "durationMs": 10406.739800000001,
+      "rtt": {
+        "samples": 380,
+        "meanMs": 1.092618421052626,
+        "p95Ms": 3.7010000000009313,
+        "p99Ms": 5.36960000000181
+      },
+      "pingTimeouts": 0,
+      "canonicalSnapshotsEqual": true,
+      "memoryBefore": {
+        "rss": 97570816,
+        "heapTotal": 29143040,
+        "heapUsed": 24591968,
+        "external": 7960329,
+        "arrayBuffers": 3645543
+      },
+      "memoryAfter": {
+        "rss": 105275392,
+        "heapTotal": 35958784,
+        "heapUsed": 28596088,
+        "external": 8542882,
+        "arrayBuffers": 4228096
+      },
+      "eventLoopMs": {
+        "mean": 15.555682107784431,
+        "p95": 17.530879,
+        "max": 20.283391
+      },
+      "cpuMs": {
+        "user": 344,
+        "system": 140
+      },
+      "scope": "SDKs bots neste processo; servidor separado em LOAD_SERVER_URL. Sem renderização."
+    },
+    {
+      "clients": 30,
+      "roomId": "lw3RQaFHT",
+      "durationMs": 10416.097000000002,
+      "rtt": {
+        "samples": 570,
+        "meanMs": 0.8984643859650341,
+        "p95Ms": 2.4686000000001513,
+        "p99Ms": 3.671200000000681
+      },
+      "pingTimeouts": 0,
+      "canonicalSnapshotsEqual": true,
+      "memoryBefore": {
+        "rss": 105889792,
+        "heapTotal": 35958784,
+        "heapUsed": 28775752,
+        "external": 8542962,
+        "arrayBuffers": 4228176
+      },
+      "memoryAfter": {
+        "rss": 114442240,
+        "heapTotal": 45658112,
+        "heapUsed": 27945184,
+        "external": 8312063,
+        "arrayBuffers": 3997277
+      },
+      "eventLoopMs": {
+        "mean": 15.592894752623689,
+        "p95": 17.973247,
+        "max": 19.693567
+      },
+      "cpuMs": {
+        "user": 312,
+        "system": 94
+      },
+      "scope": "SDKs bots neste processo; servidor separado em LOAD_SERVER_URL. Sem renderização."
+    }
+  ]
+}

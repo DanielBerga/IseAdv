@@ -1,0 +1,3 @@
+ADICIONAR colisor copy-a490a544: {"id":"copy-a490a544","x":10,"z":-8,"width":1,"depth":1,"height":1}
+
+ADICIONAR visual visual-copy-a490a544: {"id":"visual-copy-a490a544","kind":"collider","colliderId":"copy-a490a544"}

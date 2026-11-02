@@ -1,0 +1,24 @@
+{
+  "recordedAt": "2026-10-30T19:49:17.688Z",
+  "checkpointSourceFilesUnchangedAtResume": true,
+  "technicalSHA256": "10f0cd0e74b042a3d4e69014f9c09a166d25e7917b5320b9b905b8ef3fb8ec87",
+  "tests": {
+    "passed": 45,
+    "failed": 0,
+    "durationMs": 13442.5684,
+    "networkPermissions": "execução local permitida; tentativa inicial restrita interrompida"
+  },
+  "runtime": "v24.19.0",
+  "gameplay": {
+    "room": "9S6M7XLHM",
+    "a": "jxxrjOZei — conclusão quest4, vida100, um retorno seguro; screenshot/DOM salvos",
+    "b": "ZnUlUti4m — quest0 enquanto A concluiu; progresso independente",
+    "previousB": "sYFEBpZTv concluiu na execução anterior e reconectou com mesmo ID"
+  },
+  "graphicsSource": "2026-10-30T12:50:19.321Z",
+  "gui": "compilada; inspeção visual pendente",
+  "fallback": "play-local iniciou e encerrou por Q com saída0",
+  "operator": "operator-smoke.json — passed",
+  "technicalUI": "Build final: ?region=technical, sala eZ14mJSeu, sessão gLLpa0D9c, quatroGLBs e uma cápsula, textos corretos; technical-final.txt",
+  "deliveryBuild": "typecheck e build raiz passaram após ajuste de textos"
+}

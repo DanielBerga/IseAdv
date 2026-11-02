@@ -1,0 +1,10 @@
+													509 editar (settable, string) Value: isekai:marker-a
+													513 editar (settable, string) Value: -300
+													514 editar (settable, string) Value: 0
+													515 editar (settable, string) Value: -300
+													517 editar (settable, string) Value: 0
+													518 editar (settable, string) Value: 29.999999999999993
+													519 editar (settable, string) Value: 0
+													521 editar (settable, string) Value: 100
+													522 editar (settable, string) Value: 100
+													523 editar (settable, string) Value: 100

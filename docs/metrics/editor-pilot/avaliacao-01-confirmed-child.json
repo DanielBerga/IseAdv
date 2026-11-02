@@ -1,0 +1,74 @@
+{
+  "capturedAt": "2026-10-28T18:07:06.845Z",
+  "session": "avaliacao-01",
+  "userConfirmedObject": "A decoração ciana (test-cube-base-pivot)",
+  "applied": true,
+  "sourceHashBefore": "02485196146c00ede6f111cb71a1a74a6e26cdbb78d4f9c928d7145749d719ce",
+  "sourceHashAfter": "e9d39cfe2edd9f374834ceaedcc9651db8c2ecc59f8488851ec041e53c0254b3",
+  "normalization": {
+    "inputSceneHash": "efc92526a64105b5270b06ab26e42784d573ee432e0978bd22734313b3cd0fb3",
+    "childId": "ee15a28c-619e-4875-831a-354328198fa5",
+    "wrapperId": "e35dc480-085d-4de9-b7c8-32533d09d96f",
+    "scope": "marker-a"
+  },
+  "transform": {
+    "position": {
+      "x": 40.30127018922193,
+      "y": 0,
+      "z": -27.999999999999996
+    },
+    "rotationY": 0.5235987755982988,
+    "scale": {
+      "x": 3.0599999999999983,
+      "y": 2.1899999999999995,
+      "z": 0.32999999999999974
+    }
+  },
+  "collidersUnchanged": true,
+  "editorProjectRewritten": false,
+  "positionOutsideTechnicalBounds": true,
+  "tests": {
+    "passed": 28,
+    "failed": 0,
+    "durationMs": 15271.5611
+  },
+  "typesPassed": true,
+  "buildPassed": true,
+  "worldVertexCheck": {
+    "editorVertices": 24,
+    "gameVertices": 24,
+    "maxAllowedWorldErrorMetres": 0.00001,
+    "matching": "both directions with original GLB"
+  },
+  "browser": {
+    "sessions": 2,
+    "room": "IpbONTC6P",
+    "sessionIds": [
+      "ZJh84ocbg",
+      "YJocixRl8"
+    ],
+    "assetsLoadedPerSession": 2,
+    "editedDecorationVisibleFromInitialCamera": false,
+    "evidence": "docs/evidence/avaliacao-01-decoration-applied.png"
+  },
+  "runtime": {
+    "clientUrl": "http://127.0.0.1:5173",
+    "serverStartedAt": "2026-10-28T17:50:03.1402528Z",
+    "serverUrl": "http://127.0.0.1:2567",
+    "editorChangesApplied": true,
+    "clientPid": 10860,
+    "clientStartedAt": "2026-10-28T17:50:03.1559026Z",
+    "build": "production",
+    "startedAt": "2026-10-28T17:50:03.8168338Z",
+    "serverPid": 26276,
+    "initialReviewReason": "ID isekai:block-east ausente e filho de decoracao alterado fora do recorte",
+    "sourceHash": "e9d39cfe2edd9f374834ceaedcc9651db8c2ecc59f8488851ec041e53c0254b3",
+    "appliedScope": "marker-a only; confirmed child normalization",
+    "buildVerifiedAt": "2026-10-28T18:07:06.840Z",
+    "clientBundle": "/assets/index-CQRv_KBW.js",
+    "clientBundleSha256": "a741464c615cac3301066f0a5d8202d3bd46997f72085912f219b44d8f82776c"
+  },
+  "repeatedApply": "no-op observed",
+  "revert": "dry-run only; applied result kept",
+  "packageZipUpdated": false
+}

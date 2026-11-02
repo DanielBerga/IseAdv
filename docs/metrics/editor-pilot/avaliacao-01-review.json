@@ -1,0 +1,138 @@
+{
+  "capturedAt": "2026-10-28T17:48:22.188Z",
+  "session": "avaliacao-01",
+  "applied": false,
+  "reason": "ID explícito isekai:block-east ausente; filho do GLB alterado fora do wrapper",
+  "sourceHash": "02485196146c00ede6f111cb71a1a74a6e26cdbb78d4f9c928d7145749d719ce",
+  "editorSnapshot": "artifacts/avaliacao-01-review/editor-saved-2026-10-28T17-48-22-149Z",
+  "entities": [
+    {
+      "name": "ground",
+      "id": "0fe36208-15f6-4366-a95f-7a324d858364",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "scaling": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "sky",
+      "id": "6a927ea7-51d9-4248-9b80-4d34b53b386e",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "scaling": [
+        100,
+        150,
+        100
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "box",
+      "id": "c04fac55-2089-4c99-bb08-39044d112145",
+      "position": [
+        0,
+        50,
+        0
+      ],
+      "scaling": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "isekai:marker-a",
+      "id": "e35dc480-085d-4de9-b7c8-32533d09d96f",
+      "position": [
+        -300,
+        0,
+        -300
+      ],
+      "scaling": [
+        100,
+        100,
+        100
+      ],
+      "rotationQuaternion": [
+        0,
+        0.25881904510252074,
+        0,
+        0.9659258262890683
+      ]
+    },
+    {
+      "name": "test-cube-base-pivot",
+      "id": "ee15a28c-619e-4875-831a-354328198fa5",
+      "position": [
+        50,
+        0,
+        0
+      ],
+      "scaling": [
+        3.0599999999999983,
+        2.1899999999999995,
+        0.32999999999999974
+      ],
+      "rotationQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "clarificationRequested": true,
+  "typecheckPassed": true,
+  "buildPassed": true,
+  "tests": {
+    "passed": 26,
+    "failed": 0,
+    "durationMs": 14346.4006
+  },
+  "runtime": {
+    "clientUrl": "http://127.0.0.1:5173",
+    "serverStartedAt": "2026-10-28T17:50:03.1402528Z",
+    "serverUrl": "http://127.0.0.1:2567",
+    "editorChangesApplied": false,
+    "reviewReason": "ID isekai:block-east ausente e filho de decoracao alterado fora do recorte",
+    "clientPid": 10860,
+    "clientStartedAt": "2026-10-28T17:50:03.1559026Z",
+    "build": "production",
+    "startedAt": "2026-10-28T17:50:03.8168338Z",
+    "serverPid": 26276
+  },
+  "browser": {
+    "connected": true,
+    "roomId": "7kDp21I18",
+    "sessionId": "wzyoK2sl7",
+    "assetsLoaded": 2,
+    "evidence": "docs/evidence/avaliacao-01-current-valid.png"
+  },
+  "resolution": {
+    "applied": true,
+    "report": "docs/metrics/editor-pilot/avaliacao-01-confirmed-child.json"
+  }
+}

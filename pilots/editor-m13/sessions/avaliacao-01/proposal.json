@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "baselineHash": "02485196146c00ede6f111cb71a1a74a6e26cdbb78d4f9c928d7145749d719ce",
+  "targetHash": "e9d39cfe2edd9f374834ceaedcc9651db8c2ecc59f8488851ec041e53c0254b3",
+  "sceneHash": "060d73756d1abbb7c1f24e427e7a3122ee07dead095fec9777bf03b11d6e816e",
+  "changes": {
+    "collider": {
+      "id": "block-east",
+      "before": {
+        "id": "block-east",
+        "x": 7,
+        "z": 5,
+        "width": 3.5,
+        "depth": 2,
+        "height": 3
+      },
+      "after": {
+        "id": "block-east",
+        "x": 7,
+        "z": 5,
+        "width": 3.5,
+        "depth": 2,
+        "height": 3
+      }
+    },
+    "decoration": {
+      "id": "marker-a",
+      "before": {
+        "position": {
+          "x": -3,
+          "y": 0,
+          "z": -3
+        },
+        "rotationY": 0.5235987755982988,
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      },
+      "after": {
+        "position": {
+          "x": 40.30127018922193,
+          "y": 0,
+          "z": -27.999999999999996
+        },
+        "rotationY": 0.5235987755982988,
+        "scale": {
+          "x": 3.0599999999999983,
+          "y": 2.1899999999999995,
+          "z": 0.32999999999999974
+        }
+      }
+    }
+  },
+  "confirmedChild": {
+    "inputSceneHash": "efc92526a64105b5270b06ab26e42784d573ee432e0978bd22734313b3cd0fb3",
+    "childId": "ee15a28c-619e-4875-831a-354328198fa5",
+    "wrapperId": "e35dc480-085d-4de9-b7c8-32533d09d96f",
+    "scope": "marker-a"
+  }
+}

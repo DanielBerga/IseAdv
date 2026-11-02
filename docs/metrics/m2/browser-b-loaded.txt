@@ -1,0 +1,136 @@
+Browser tab: 2, Title: "ISEKAI ADVENTURES · Protótipo técnico", URL: "http://127.0.0.1:5183/".
+0 AXWebArea ISEKAI ADVENTURES · Protótipo técnico, URL: 127.0.0.1:5183/
+	1 container
+		2 text PROTÓTIPO LOCAL · M1
+		3 heading ISEKAI ADVENTURES, Value: 1
+			4 text ISEKAI ADVENTURES
+		5 button Diagnóstico, ID: toggle-diagnostics
+	6 container
+		7 container Acesso de visitante
+			8 heading Região técnica, Value: 2
+				9 text Região técnica
+			10 text Entre como visitante para testar a presença na mesma sala.
+			11 container join-form
+				12 text Apelido provisório
+				13 text field (disabled) Apelido provisório, Value: M2 Visitante B, ID: nickname
+				14 text Sala específica (opcional)
+				15 text field (disabled) Sala específica (opcional), Value: H4378McK0, ID: target-room
+				16 text Chave de acesso (se solicitada)
+				17 text field (disabled) Chave de acesso (se solicitada)
+				18 button (disabled) Entrar na região, ID: join
+			54 button Sair da região, ID: leave
+			19 button (collapsed) Teste de conexão, Secondary Actions: Expand
+				20 text Teste de conexão
+			55 text Conectado · visitante temporário
+			22 definition list
+				23 container Sala
+					24 text Sala
+				56 text H4378McK0
+				26 container Sua sessão
+					27 text Sua sessão
+				57 text J0RoeKf8b
+			29 heading Visitantes 2, Value: 3
+				30 text Visitantes 
+				58 text 2
+			32 content list Description: Visitantes na sala, ID: visitors
+				59 container
+					60 AXListMarker • 
+					61 text M2 Visitante A · sntLtHFh3
+				62 container
+					63 AXListMarker • 
+					64 text M2 Visitante B (você · claro) · J0RoeKf8b
+			33 heading Entrada e saída, Value: 3
+				34 text Entrada e saída
+			35 content list Description: Eventos de presença, ID: events
+				65 container
+					66 AXListMarker 1. 
+					67 text M2 Visitante B entrou (J0RoeKf8b).
+				68 container
+					69 AXListMarker 2. 
+					70 text M2 Visitante A entrou (sntLtHFh3).
+			36 heading Chat da sala, Value: 3
+				37 text Chat da sala
+			104 text 4 objetos GLB/glTF de teste carregados.
+			39 content list Description: Mensagens da sala, ID: chat-messages
+			40 container chat-form
+				41 text Mensagem
+				42 text field (settable) Mensagem, ID: chat-text
+				43 button Enviar, ID: chat-send
+		44 container Visualização da região
+			45 image Description: Região 3D com personagens provisórios, ID: scene
+			46 container
+				47 text WebGL 2 · resolução interna até 1280×720
+				71 text 2 personagens na cena
+				72 text Servidor: x 2.00 · z 0.00
+			50 container
+				51 text WASD para mover · Arraste para girar · Roda para aproximar
+				52 text Clique na cena para jogar · Cápsula clara e anel: você
+	73 container Description: Diagnóstico técnico, ID: diagnostics
+		74 heading Diagnóstico, Value: 2
+			75 text Diagnóstico
+		105 text 60.6 FPS · frame médio 16.49 ms · p95 22.20 ms
+CPU render médio 0.81 ms · 917×502
+2 visitantes reais + 0 figuras de teste
+RTT da sala 3.2 ms · qualidade auto
+Câmera: raio 18.00 · distância 18.00 · posição x 2.00 z -15.61
+		77 text Resolução interna máxima
+		78 pop up button (collapsed, settable) Resolução interna máxima, Value: Automático · até 1280×720, ID: quality, Secondary Actions: Expand
+			79 menu
+				80 (selected) Automático · até 1280×720
+				81 1280×720
+				82 960×540
+				83 640×360
+		84 text Total de figuras no teste gráfico local
+		85 pop up button (collapsed, settable) Total de figuras no teste gráfico local, Value: Apenas visitantes reais, ID: test-figures, Secondary Actions: Expand
+			86 menu
+				87 (selected) Apenas visitantes reais
+				88 10 figuras
+				89 20 figuras
+				90 30 figuras
+		91 text Figuras extras são cápsulas estáticas locais para medir desenho. Não são jogadores conectados.
+		92 button Medir 30 s, ID: measure
+		93 button (disabled) Salvar relatório JSON, ID: download-report
+		94 container Description: Relatório de medição, ID: measurement-report
+			95 text Nenhuma medição concluída.
+		96 container Verificação de conteúdo
+			97 heading Conteúdo de teste · M1, Value: 3
+				98 text Conteúdo de teste · M1
+			99 button Carregar objetos, ID: content-load
+			100 button Remover primeiro objeto, ID: content-remove
+			101 button Liberar objetos, ID: content-release
+			102 button Verificar 10 ciclos de objetos, ID: content-cycles
+			103 container Description: Relatório de conteúdo, ID: content-report
+				106 text {
+  "regionId": "technical-region-m01",
+  "rulesHash": "e60303c793b85da8089d8d1d61690ee0f33cb173cd7472762396718dbc5ab6c4",
+  "objects": [
+    "marker-a",
+    "marker-b",
+    "marker-2b5ddd16",
+    "copy-a210e6a9"
+  ],
+  "assets": {
+    "containers": 1,
+    "instances": 4,
+    "references": 4,
+    "loadRequests": 1,
+    "loadFailures": 0
+  },
+  "resources": {
+    "meshes": 16,
+    "materials": 13,
+    "textures": 1,
+    "geometries": 9,
+    "transformNodes": 4,
+    "observers": {
+      "pointer": 2,
+      "beforeRender": 0,
+      "sceneDispose": 2,
+      "contextRestored": 2,
+      "telemetry": 1
+    }
+  }
+}
+	53 text Geometria de teste. Direção artística D será trabalhada em outra etapa. Sem progresso salvo.
+
+The focused UI element is 99 button Carregar objetos, ID: content-load

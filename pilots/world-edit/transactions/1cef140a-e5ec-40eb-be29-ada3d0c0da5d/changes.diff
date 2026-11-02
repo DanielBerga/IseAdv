@@ -1,0 +1,3 @@
+ADICIONAR colisor box-2921410f: {"id":"box-2921410f","x":-10,"z":-8,"width":1,"depth":1,"height":1}
+
+ADICIONAR visual visual-box-2921410f: {"id":"visual-box-2921410f","kind":"collider","colliderId":"box-2921410f"}

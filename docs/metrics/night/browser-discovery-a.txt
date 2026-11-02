@@ -1,0 +1,77 @@
+Browser tab: 3, Title: "ISEKAI ADVENTURES · Protótipo técnico", URL: "http://127.0.0.1:5190/".
+0 AXWebArea ISEKAI ADVENTURES · Protótipo técnico, URL: 127.0.0.1:5190/
+	1 container
+		2 text EXPEDIÇÃO LOCAL · PROTÓTIPO
+		3 heading ISEKAI ADVENTURES, Value: 1
+			4 text ISEKAI ADVENTURES
+		5 button Diagnóstico, ID: toggle-diagnostics
+	6 container
+		7 container Acesso de visitante
+			8 heading Jardim do Eco, Value: 2, ID: region-title
+				9 text Jardim do Eco
+			10 text Destino
+			11 pop up button (collapsed, settable) Destino, Value: Protótipo de aventura, ID: region-select, Secondary Actions: Expand
+				12 menu
+					13 (selected) Protótipo de aventura
+					14 Área técnica preservada
+			15 text Entre como visitante. Descubra o Eco, supere a sentinela e volte ao átrio.
+			16 container join-form
+				17 text Apelido provisório
+				18 text field (disabled) Apelido provisório, Value: Expedicao A, ID: nickname
+				19 text Sala específica (opcional)
+				20 text field (disabled) Sala específica (opcional), ID: target-room
+				21 text Chave de acesso (se solicitada)
+				22 text field (disabled) Chave de acesso (se solicitada)
+				23 button (disabled) Entrar na região, ID: join
+			61 button Sair da região, ID: leave
+			24 button (collapsed) Teste de conexão, Secondary Actions: Expand
+				25 text Teste de conexão
+			62 text Conectado · visitante temporário
+			27 definition list
+				28 container Sala
+					29 text Sala
+				63 text Qf3Fl3omZ
+				31 container Sua sessão
+					32 text Sua sessão
+				64 text FUBbeQ58x
+			34 heading Visitantes 2, Value: 3
+				35 text Visitantes 
+				72 text 2
+			37 content list Description: Visitantes na sala, ID: visitors
+				73 container
+					74 AXListMarker • 
+					75 text Expedicao A (você · claro) · FUBbeQ58x
+				76 container
+					77 AXListMarker • 
+					78 text Expedicao B · pGvnX4hEf
+			38 heading Entrada e saída, Value: 3
+				39 text Entrada e saída
+			40 content list Description: Eventos de presença, ID: events
+				79 container
+					80 AXListMarker 1. 
+					81 text Expedicao B entrou (pGvnX4hEf).
+				69 container
+					70 AXListMarker 2. 
+					71 text Expedicao A entrou (FUBbeQ58x).
+			41 heading Chat da sala, Value: 3
+				42 text Chat da sala
+			43 text 51 objetos GLB/glTF de teste carregados.
+			44 content list Description: Mensagens da sala, ID: chat-messages
+			45 container chat-form
+				46 text Mensagem
+				47 text field (settable) Mensagem, ID: chat-text
+				48 button Enviar, ID: chat-send
+		49 container Visualização da região
+			50 image Description: Região 3D com personagens provisórios, ID: scene
+			82 text 2 personagens na cena
+			52 container adventure-hud
+				83 text Eco descoberto! Procure a sentinela à esquerda do relicário. Mire com a câmera e use F.
+				84 text F · Pulso na direção da câmera | Espaço · escapar da marca laranja
+				85 text Vida 100/100 · Espaço: dash pronto · F: Eco pronto · Sentinela 180/180
+				86 text Pulso do Eco descoberto! Use F mirando a sentinela. Espaço: dash para sair do círculo.
+			57 container
+				58 text WASD para mover · Arraste para girar · Roda para aproximar
+				59 text Clique na cena para jogar · Espaço: dash · E: interagir · F: poder
+	60 text Protótipo experimental original · Direção D como referência · Progresso apenas nesta sessão.
+
+The focused UI element is 50 image Description: Região 3D com personagens provisórios, ID: scene

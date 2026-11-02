@@ -1,0 +1,6 @@
+block-east
+- {"id":"block-east","x":7,"z":5,"width":3.5,"depth":2,"height":3}
++ {"id":"block-east","x":7,"z":5,"width":3.5,"depth":2,"height":3}
+marker-a.transform
+- {"position":{"x":-3,"y":0,"z":-3},"rotationY":0.5235987755982988,"scale":{"x":1,"y":1,"z":1}}
++ {"position":{"x":40.30127018922193,"y":0,"z":-27.999999999999996},"rotationY":0.5235987755982988,"scale":{"x":3.0599999999999983,"y":2.1899999999999995,"z":0.32999999999999974}}

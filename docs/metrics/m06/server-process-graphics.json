@@ -1,0 +1,4693 @@
+{
+  "scope": "Processo do servidor compilado separado",
+  "pid": 32132,
+  "samples": [
+    {
+      "at": "2026-10-28T03:17:14.637Z",
+      "sample": {
+        "type": "m06-ready",
+        "pid": 32132
+      }
+    },
+    {
+      "at": "2026-10-28T03:17:19.676Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 5.7976289,
+        "memory": {
+          "rss": 85221376,
+          "heapTotal": 35528704,
+          "heapUsed": 20372040,
+          "external": 7571980,
+          "arrayBuffers": 3358144
+        },
+        "cpuMicroseconds": {
+          "user": 937000,
+          "system": 265000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:17:24.680Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 10.8020694,
+        "memory": {
+          "rss": 72196096,
+          "heapTotal": 20324352,
+          "heapUsed": 17603576,
+          "external": 7572036,
+          "arrayBuffers": 3358160
+        },
+        "cpuMicroseconds": {
+          "user": 968000,
+          "system": 296000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:17:29.683Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 15.8055769,
+        "memory": {
+          "rss": 72146944,
+          "heapTotal": 20324352,
+          "heapUsed": 17626288,
+          "external": 7572058,
+          "arrayBuffers": 3358182
+        },
+        "cpuMicroseconds": {
+          "user": 968000,
+          "system": 296000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:17:34.689Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 20.811659,
+        "memory": {
+          "rss": 72155136,
+          "heapTotal": 20324352,
+          "heapUsed": 17631232,
+          "external": 7572080,
+          "arrayBuffers": 3358204
+        },
+        "cpuMicroseconds": {
+          "user": 984000,
+          "system": 296000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:17:39.699Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 25.8214805,
+        "memory": {
+          "rss": 72159232,
+          "heapTotal": 20324352,
+          "heapUsed": 17636248,
+          "external": 7572102,
+          "arrayBuffers": 3358226
+        },
+        "cpuMicroseconds": {
+          "user": 984000,
+          "system": 296000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:17:44.699Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 30.8216117,
+        "memory": {
+          "rss": 72179712,
+          "heapTotal": 20324352,
+          "heapUsed": 17641960,
+          "external": 7572124,
+          "arrayBuffers": 3358248
+        },
+        "cpuMicroseconds": {
+          "user": 984000,
+          "system": 296000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:17:49.707Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 35.8293547,
+        "memory": {
+          "rss": 72183808,
+          "heapTotal": 20324352,
+          "heapUsed": 17648016,
+          "external": 7572146,
+          "arrayBuffers": 3358270
+        },
+        "cpuMicroseconds": {
+          "user": 984000,
+          "system": 312000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:17:54.720Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 40.8430445,
+        "memory": {
+          "rss": 72192000,
+          "heapTotal": 20324352,
+          "heapUsed": 17661432,
+          "external": 7572168,
+          "arrayBuffers": 3358292
+        },
+        "cpuMicroseconds": {
+          "user": 984000,
+          "system": 312000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:17:59.730Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 45.8525655,
+        "memory": {
+          "rss": 69787648,
+          "heapTotal": 20324352,
+          "heapUsed": 17675752,
+          "external": 7572190,
+          "arrayBuffers": 3358314
+        },
+        "cpuMicroseconds": {
+          "user": 984000,
+          "system": 312000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:18:04.732Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 50.8547121,
+        "memory": {
+          "rss": 67424256,
+          "heapTotal": 20324352,
+          "heapUsed": 17690184,
+          "external": 7572212,
+          "arrayBuffers": 3358336
+        },
+        "cpuMicroseconds": {
+          "user": 984000,
+          "system": 312000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:18:09.741Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 55.863398,
+        "memory": {
+          "rss": 66658304,
+          "heapTotal": 20324352,
+          "heapUsed": 17695624,
+          "external": 7572234,
+          "arrayBuffers": 3358358
+        },
+        "cpuMicroseconds": {
+          "user": 984000,
+          "system": 312000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:18:14.755Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 60.8770509,
+        "memory": {
+          "rss": 63561728,
+          "heapTotal": 20324352,
+          "heapUsed": 17701744,
+          "external": 7572256,
+          "arrayBuffers": 3358380
+        },
+        "cpuMicroseconds": {
+          "user": 984000,
+          "system": 312000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:18:19.764Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 65.8864094,
+        "memory": {
+          "rss": 58986496,
+          "heapTotal": 20324352,
+          "heapUsed": 17706912,
+          "external": 7572278,
+          "arrayBuffers": 3358402
+        },
+        "cpuMicroseconds": {
+          "user": 984000,
+          "system": 312000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:18:24.778Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 70.9000722,
+        "memory": {
+          "rss": 55222272,
+          "heapTotal": 20324352,
+          "heapUsed": 17711896,
+          "external": 7572300,
+          "arrayBuffers": 3358424
+        },
+        "cpuMicroseconds": {
+          "user": 1000000,
+          "system": 312000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:18:29.788Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 75.9108845,
+        "memory": {
+          "rss": 50987008,
+          "heapTotal": 20324352,
+          "heapUsed": 17716584,
+          "external": 7572322,
+          "arrayBuffers": 3358446
+        },
+        "cpuMicroseconds": {
+          "user": 1000000,
+          "system": 312000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:18:34.796Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 80.9180281,
+        "memory": {
+          "rss": 45973504,
+          "heapTotal": 20324352,
+          "heapUsed": 17721592,
+          "external": 7572344,
+          "arrayBuffers": 3358468
+        },
+        "cpuMicroseconds": {
+          "user": 1000000,
+          "system": 312000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:18:39.809Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 85.9312176,
+        "memory": {
+          "rss": 43577344,
+          "heapTotal": 20324352,
+          "heapUsed": 17726600,
+          "external": 7572366,
+          "arrayBuffers": 3358490
+        },
+        "cpuMicroseconds": {
+          "user": 1000000,
+          "system": 328000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:18:44.813Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 90.9350833,
+        "memory": {
+          "rss": 43585536,
+          "heapTotal": 20324352,
+          "heapUsed": 17731584,
+          "external": 7572388,
+          "arrayBuffers": 3358512
+        },
+        "cpuMicroseconds": {
+          "user": 1000000,
+          "system": 328000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:18:49.827Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 95.9496477,
+        "memory": {
+          "rss": 43606016,
+          "heapTotal": 20324352,
+          "heapUsed": 17742792,
+          "external": 7572410,
+          "arrayBuffers": 3358534
+        },
+        "cpuMicroseconds": {
+          "user": 1000000,
+          "system": 328000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:18:54.832Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 100.9547944,
+        "memory": {
+          "rss": 43610112,
+          "heapTotal": 20324352,
+          "heapUsed": 17747832,
+          "external": 7572432,
+          "arrayBuffers": 3358556
+        },
+        "cpuMicroseconds": {
+          "user": 1000000,
+          "system": 328000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:18:59.836Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 105.958012,
+        "memory": {
+          "rss": 43057152,
+          "heapTotal": 20324352,
+          "heapUsed": 17752440,
+          "external": 7572454,
+          "arrayBuffers": 3358578
+        },
+        "cpuMicroseconds": {
+          "user": 1000000,
+          "system": 328000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:19:04.850Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 110.9725754,
+        "memory": {
+          "rss": 42389504,
+          "heapTotal": 20324352,
+          "heapUsed": 17757448,
+          "external": 7572476,
+          "arrayBuffers": 3358600
+        },
+        "cpuMicroseconds": {
+          "user": 1000000,
+          "system": 328000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:19:09.855Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 115.9769199,
+        "memory": {
+          "rss": 41947136,
+          "heapTotal": 20324352,
+          "heapUsed": 17762464,
+          "external": 7572498,
+          "arrayBuffers": 3358622
+        },
+        "cpuMicroseconds": {
+          "user": 1000000,
+          "system": 328000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:19:14.862Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 120.9839823,
+        "memory": {
+          "rss": 52101120,
+          "heapTotal": 20848640,
+          "heapUsed": 18900032,
+          "external": 7606261,
+          "arrayBuffers": 3392385
+        },
+        "cpuMicroseconds": {
+          "user": 1156000,
+          "system": 343000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:19:19.863Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 125.9853803,
+        "memory": {
+          "rss": 52908032,
+          "heapTotal": 20848640,
+          "heapUsed": 19447472,
+          "external": 7615384,
+          "arrayBuffers": 3401508
+        },
+        "cpuMicroseconds": {
+          "user": 1515000,
+          "system": 421000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:19:24.866Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 130.9882499,
+        "memory": {
+          "rss": 54243328,
+          "heapTotal": 22421504,
+          "heapUsed": 19057912,
+          "external": 7597108,
+          "arrayBuffers": 3383232
+        },
+        "cpuMicroseconds": {
+          "user": 1546000,
+          "system": 421000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:19:29.875Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 135.9976354,
+        "memory": {
+          "rss": 55099392,
+          "heapTotal": 22421504,
+          "heapUsed": 19236616,
+          "external": 7597272,
+          "arrayBuffers": 3383396
+        },
+        "cpuMicroseconds": {
+          "user": 1578000,
+          "system": 421000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:19:34.891Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 141.0122491,
+        "memory": {
+          "rss": 55173120,
+          "heapTotal": 22421504,
+          "heapUsed": 19365704,
+          "external": 7597448,
+          "arrayBuffers": 3383572
+        },
+        "cpuMicroseconds": {
+          "user": 1593000,
+          "system": 437000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:19:39.896Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 146.017256,
+        "memory": {
+          "rss": 55996416,
+          "heapTotal": 21635072,
+          "heapUsed": 19135384,
+          "external": 7597282,
+          "arrayBuffers": 3383406
+        },
+        "cpuMicroseconds": {
+          "user": 1640000,
+          "system": 437000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:19:44.898Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 151.0203856,
+        "memory": {
+          "rss": 55173120,
+          "heapTotal": 21635072,
+          "heapUsed": 19746976,
+          "external": 7599381,
+          "arrayBuffers": 3385505
+        },
+        "cpuMicroseconds": {
+          "user": 1796000,
+          "system": 468000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:19:49.906Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 156.0281115,
+        "memory": {
+          "rss": 55652352,
+          "heapTotal": 21897216,
+          "heapUsed": 19874120,
+          "external": 7599557,
+          "arrayBuffers": 3385681
+        },
+        "cpuMicroseconds": {
+          "user": 1796000,
+          "system": 468000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:19:54.915Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 161.0373145,
+        "memory": {
+          "rss": 55681024,
+          "heapTotal": 21897216,
+          "heapUsed": 19189304,
+          "external": 7597044,
+          "arrayBuffers": 3383168
+        },
+        "cpuMicroseconds": {
+          "user": 1859000,
+          "system": 500000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:19:59.928Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 166.0507786,
+        "memory": {
+          "rss": 55443456,
+          "heapTotal": 21897216,
+          "heapUsed": 19303112,
+          "external": 7597208,
+          "arrayBuffers": 3383332
+        },
+        "cpuMicroseconds": {
+          "user": 1859000,
+          "system": 500000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:20:04.937Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 171.0596552,
+        "memory": {
+          "rss": 55422976,
+          "heapTotal": 21897216,
+          "heapUsed": 19411936,
+          "external": 7597384,
+          "arrayBuffers": 3383508
+        },
+        "cpuMicroseconds": {
+          "user": 1906000,
+          "system": 515000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:20:09.939Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 176.0617113,
+        "memory": {
+          "rss": 55750656,
+          "heapTotal": 21897216,
+          "heapUsed": 19532592,
+          "external": 7597560,
+          "arrayBuffers": 3383684
+        },
+        "cpuMicroseconds": {
+          "user": 1921000,
+          "system": 515000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:20:14.943Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 181.0658465,
+        "memory": {
+          "rss": 55771136,
+          "heapTotal": 21897216,
+          "heapUsed": 19639576,
+          "external": 7597724,
+          "arrayBuffers": 3383848
+        },
+        "cpuMicroseconds": {
+          "user": 1953000,
+          "system": 515000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:20:19.955Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 186.0771906,
+        "memory": {
+          "rss": 55775232,
+          "heapTotal": 21897216,
+          "heapUsed": 19748016,
+          "external": 7597901,
+          "arrayBuffers": 3384025
+        },
+        "cpuMicroseconds": {
+          "user": 1984000,
+          "system": 515000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:20:24.959Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 191.0817516,
+        "memory": {
+          "rss": 55775232,
+          "heapTotal": 21897216,
+          "heapUsed": 19853432,
+          "external": 7598086,
+          "arrayBuffers": 3384210
+        },
+        "cpuMicroseconds": {
+          "user": 1984000,
+          "system": 515000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:20:29.971Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 196.0930136,
+        "memory": {
+          "rss": 55783424,
+          "heapTotal": 21897216,
+          "heapUsed": 19958192,
+          "external": 7598260,
+          "arrayBuffers": 3384384
+        },
+        "cpuMicroseconds": {
+          "user": 2000000,
+          "system": 562000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:20:34.983Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 201.1052379,
+        "memory": {
+          "rss": 55808000,
+          "heapTotal": 21897216,
+          "heapUsed": 19268688,
+          "external": 7597079,
+          "arrayBuffers": 3383203
+        },
+        "cpuMicroseconds": {
+          "user": 2000000,
+          "system": 562000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:20:39.990Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 206.1128181,
+        "memory": {
+          "rss": 55808000,
+          "heapTotal": 21897216,
+          "heapUsed": 19374048,
+          "external": 7597265,
+          "arrayBuffers": 3383389
+        },
+        "cpuMicroseconds": {
+          "user": 2000000,
+          "system": 562000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:20:44.992Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 211.1139067,
+        "memory": {
+          "rss": 53719040,
+          "heapTotal": 21897216,
+          "heapUsed": 19650320,
+          "external": 7597577,
+          "arrayBuffers": 3383701
+        },
+        "cpuMicroseconds": {
+          "user": 2078000,
+          "system": 562000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:20:50.004Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 216.1266192,
+        "memory": {
+          "rss": 52035584,
+          "heapTotal": 21897216,
+          "heapUsed": 19833488,
+          "external": 7598413,
+          "arrayBuffers": 3384537
+        },
+        "cpuMicroseconds": {
+          "user": 2093000,
+          "system": 609000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:20:55.005Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 221.1272521,
+        "memory": {
+          "rss": 52211712,
+          "heapTotal": 21897216,
+          "heapUsed": 19956848,
+          "external": 7598599,
+          "arrayBuffers": 3384723
+        },
+        "cpuMicroseconds": {
+          "user": 2125000,
+          "system": 625000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:21:00.016Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 226.138388,
+        "memory": {
+          "rss": 52482048,
+          "heapTotal": 21897216,
+          "heapUsed": 19474688,
+          "external": 7597614,
+          "arrayBuffers": 3383738
+        },
+        "cpuMicroseconds": {
+          "user": 2265000,
+          "system": 671000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:21:05.031Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 231.1527187,
+        "memory": {
+          "rss": 52981760,
+          "heapTotal": 21897216,
+          "heapUsed": 19721176,
+          "external": 7598561,
+          "arrayBuffers": 3384685
+        },
+        "cpuMicroseconds": {
+          "user": 2281000,
+          "system": 671000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:21:10.033Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 236.1554952,
+        "memory": {
+          "rss": 52981760,
+          "heapTotal": 21897216,
+          "heapUsed": 19827216,
+          "external": 7598747,
+          "arrayBuffers": 3384871
+        },
+        "cpuMicroseconds": {
+          "user": 2281000,
+          "system": 671000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:21:15.045Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 241.1675548,
+        "memory": {
+          "rss": 53002240,
+          "heapTotal": 21897216,
+          "heapUsed": 19943088,
+          "external": 7598921,
+          "arrayBuffers": 3385045
+        },
+        "cpuMicroseconds": {
+          "user": 2328000,
+          "system": 671000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:21:20.054Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 246.1759508,
+        "memory": {
+          "rss": 53006336,
+          "heapTotal": 21897216,
+          "heapUsed": 20050448,
+          "external": 7599107,
+          "arrayBuffers": 3385231
+        },
+        "cpuMicroseconds": {
+          "user": 2328000,
+          "system": 671000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:21:25.060Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 251.1825409,
+        "memory": {
+          "rss": 53006336,
+          "heapTotal": 21897216,
+          "heapUsed": 20154448,
+          "external": 7599293,
+          "arrayBuffers": 3385417
+        },
+        "cpuMicroseconds": {
+          "user": 2359000,
+          "system": 671000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:21:30.061Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 256.1837837,
+        "memory": {
+          "rss": 53047296,
+          "heapTotal": 21897216,
+          "heapUsed": 19476840,
+          "external": 7597142,
+          "arrayBuffers": 3383266
+        },
+        "cpuMicroseconds": {
+          "user": 2359000,
+          "system": 671000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:21:35.067Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 261.1890951,
+        "memory": {
+          "rss": 53051392,
+          "heapTotal": 21897216,
+          "heapUsed": 19583024,
+          "external": 7597328,
+          "arrayBuffers": 3383452
+        },
+        "cpuMicroseconds": {
+          "user": 2359000,
+          "system": 671000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:21:40.082Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 266.2037566,
+        "memory": {
+          "rss": 53084160,
+          "heapTotal": 21897216,
+          "heapUsed": 19700576,
+          "external": 7597514,
+          "arrayBuffers": 3383638
+        },
+        "cpuMicroseconds": {
+          "user": 2468000,
+          "system": 671000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:21:45.087Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 271.209539,
+        "memory": {
+          "rss": 53092352,
+          "heapTotal": 21897216,
+          "heapUsed": 19807896,
+          "external": 7597688,
+          "arrayBuffers": 3383812
+        },
+        "cpuMicroseconds": {
+          "user": 2515000,
+          "system": 687000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:21:50.098Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 276.2204041,
+        "memory": {
+          "rss": 53092352,
+          "heapTotal": 21897216,
+          "heapUsed": 19918128,
+          "external": 7597874,
+          "arrayBuffers": 3383998
+        },
+        "cpuMicroseconds": {
+          "user": 2515000,
+          "system": 687000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:21:55.106Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 281.2287163,
+        "memory": {
+          "rss": 53100544,
+          "heapTotal": 21897216,
+          "heapUsed": 20032752,
+          "external": 7598060,
+          "arrayBuffers": 3384184
+        },
+        "cpuMicroseconds": {
+          "user": 2593000,
+          "system": 703000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:22:00.119Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 286.239981,
+        "memory": {
+          "rss": 52506624,
+          "heapTotal": 21897216,
+          "heapUsed": 20139280,
+          "external": 7598234,
+          "arrayBuffers": 3384358
+        },
+        "cpuMicroseconds": {
+          "user": 2593000,
+          "system": 703000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:22:05.122Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 291.2445491,
+        "memory": {
+          "rss": 52510720,
+          "heapTotal": 21897216,
+          "heapUsed": 20243072,
+          "external": 7598420,
+          "arrayBuffers": 3384544
+        },
+        "cpuMicroseconds": {
+          "user": 2640000,
+          "system": 703000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:22:10.126Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 296.2481858,
+        "memory": {
+          "rss": 52613120,
+          "heapTotal": 21897216,
+          "heapUsed": 19893832,
+          "external": 7598476,
+          "arrayBuffers": 3384600
+        },
+        "cpuMicroseconds": {
+          "user": 2640000,
+          "system": 703000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:22:15.134Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 301.2564092,
+        "memory": {
+          "rss": 51818496,
+          "heapTotal": 21897216,
+          "heapUsed": 20244144,
+          "external": 7599466,
+          "arrayBuffers": 3385590
+        },
+        "cpuMicroseconds": {
+          "user": 2640000,
+          "system": 703000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:22:20.144Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 306.2665523,
+        "memory": {
+          "rss": 52289536,
+          "heapTotal": 21897216,
+          "heapUsed": 20373992,
+          "external": 7599652,
+          "arrayBuffers": 3385776
+        },
+        "cpuMicroseconds": {
+          "user": 2671000,
+          "system": 765000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:22:25.146Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 311.2684397,
+        "memory": {
+          "rss": 52350976,
+          "heapTotal": 21897216,
+          "heapUsed": 19676608,
+          "external": 7597291,
+          "arrayBuffers": 3383415
+        },
+        "cpuMicroseconds": {
+          "user": 2734000,
+          "system": 796000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:22:30.151Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 316.2734229,
+        "memory": {
+          "rss": 52350976,
+          "heapTotal": 21897216,
+          "heapUsed": 19773960,
+          "external": 7597465,
+          "arrayBuffers": 3383589
+        },
+        "cpuMicroseconds": {
+          "user": 2750000,
+          "system": 796000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:22:35.158Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 321.2799974,
+        "memory": {
+          "rss": 52543488,
+          "heapTotal": 21897216,
+          "heapUsed": 20294880,
+          "external": 7599471,
+          "arrayBuffers": 3385595
+        },
+        "cpuMicroseconds": {
+          "user": 2781000,
+          "system": 812000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:22:40.160Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 326.282246,
+        "memory": {
+          "rss": 52879360,
+          "heapTotal": 22159360,
+          "heapUsed": 20550400,
+          "external": 7600845,
+          "arrayBuffers": 3386969
+        },
+        "cpuMicroseconds": {
+          "user": 3125000,
+          "system": 890000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:22:45.163Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 331.2846401,
+        "memory": {
+          "rss": 53268480,
+          "heapTotal": 22421504,
+          "heapUsed": 19893720,
+          "external": 7597445,
+          "arrayBuffers": 3383569
+        },
+        "cpuMicroseconds": {
+          "user": 3406000,
+          "system": 921000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:22:50.162Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 336.2843162,
+        "memory": {
+          "rss": 53256192,
+          "heapTotal": 22683648,
+          "heapUsed": 19984272,
+          "external": 7597675,
+          "arrayBuffers": 3383799
+        },
+        "cpuMicroseconds": {
+          "user": 3515000,
+          "system": 937000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:22:55.162Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 341.2840148,
+        "memory": {
+          "rss": 53252096,
+          "heapTotal": 22683648,
+          "heapUsed": 20055104,
+          "external": 7597912,
+          "arrayBuffers": 3384036
+        },
+        "cpuMicroseconds": {
+          "user": 3656000,
+          "system": 1015000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:23:00.162Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 346.2840345,
+        "memory": {
+          "rss": 53440512,
+          "heapTotal": 22683648,
+          "heapUsed": 20105872,
+          "external": 7598093,
+          "arrayBuffers": 3384217
+        },
+        "cpuMicroseconds": {
+          "user": 3921000,
+          "system": 1125000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:23:05.178Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 351.2996201,
+        "memory": {
+          "rss": 53489664,
+          "heapTotal": 22683648,
+          "heapUsed": 20117888,
+          "external": 7663770,
+          "arrayBuffers": 3449894
+        },
+        "cpuMicroseconds": {
+          "user": 4015000,
+          "system": 1140000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:23:10.177Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 356.2983559,
+        "memory": {
+          "rss": 53583872,
+          "heapTotal": 22683648,
+          "heapUsed": 20149592,
+          "external": 7663686,
+          "arrayBuffers": 3449810
+        },
+        "cpuMicroseconds": {
+          "user": 4125000,
+          "system": 1187000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:23:15.190Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 361.3120207,
+        "memory": {
+          "rss": 53501952,
+          "heapTotal": 22683648,
+          "heapUsed": 20121456,
+          "external": 7663674,
+          "arrayBuffers": 3449798
+        },
+        "cpuMicroseconds": {
+          "user": 4265000,
+          "system": 1234000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:23:20.191Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 366.3133322,
+        "memory": {
+          "rss": 53547008,
+          "heapTotal": 22683648,
+          "heapUsed": 20109736,
+          "external": 7663526,
+          "arrayBuffers": 3449650
+        },
+        "cpuMicroseconds": {
+          "user": 4453000,
+          "system": 1281000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:23:25.198Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 371.3200676,
+        "memory": {
+          "rss": 53551104,
+          "heapTotal": 22683648,
+          "heapUsed": 20085872,
+          "external": 7663358,
+          "arrayBuffers": 3449482
+        },
+        "cpuMicroseconds": {
+          "user": 4484000,
+          "system": 1281000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:23:30.203Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 376.3255593,
+        "memory": {
+          "rss": 53657600,
+          "heapTotal": 22683648,
+          "heapUsed": 20047168,
+          "external": 7663076,
+          "arrayBuffers": 3449200
+        },
+        "cpuMicroseconds": {
+          "user": 4531000,
+          "system": 1281000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:23:35.214Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 381.3361786,
+        "memory": {
+          "rss": 53805056,
+          "heapTotal": 22683648,
+          "heapUsed": 20066840,
+          "external": 7662838,
+          "arrayBuffers": 3448962
+        },
+        "cpuMicroseconds": {
+          "user": 4531000,
+          "system": 1281000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:23:40.223Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 386.3450374,
+        "memory": {
+          "rss": 53805056,
+          "heapTotal": 22683648,
+          "heapUsed": 20855048,
+          "external": 7667527,
+          "arrayBuffers": 3453651
+        },
+        "cpuMicroseconds": {
+          "user": 4593000,
+          "system": 1281000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:23:45.226Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 391.347814,
+        "memory": {
+          "rss": 53940224,
+          "heapTotal": 22683648,
+          "heapUsed": 20840408,
+          "external": 7667405,
+          "arrayBuffers": 3453529
+        },
+        "cpuMicroseconds": {
+          "user": 4718000,
+          "system": 1296000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:23:50.225Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 396.3471521,
+        "memory": {
+          "rss": 53948416,
+          "heapTotal": 22683648,
+          "heapUsed": 20777488,
+          "external": 7667268,
+          "arrayBuffers": 3453392
+        },
+        "cpuMicroseconds": {
+          "user": 4906000,
+          "system": 1390000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:23:55.225Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 401.3477592,
+        "memory": {
+          "rss": 53968896,
+          "heapTotal": 22683648,
+          "heapUsed": 20712312,
+          "external": 7666863,
+          "arrayBuffers": 3452987
+        },
+        "cpuMicroseconds": {
+          "user": 4906000,
+          "system": 1390000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:24:00.226Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 406.3487366,
+        "memory": {
+          "rss": 54005760,
+          "heapTotal": 22683648,
+          "heapUsed": 20632048,
+          "external": 7666417,
+          "arrayBuffers": 3452541
+        },
+        "cpuMicroseconds": {
+          "user": 4984000,
+          "system": 1437000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:24:05.226Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 411.3478309,
+        "memory": {
+          "rss": 53583872,
+          "heapTotal": 22683648,
+          "heapUsed": 20572880,
+          "external": 7665967,
+          "arrayBuffers": 3452091
+        },
+        "cpuMicroseconds": {
+          "user": 5312000,
+          "system": 1500000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:24:10.229Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 416.3509802,
+        "memory": {
+          "rss": 53649408,
+          "heapTotal": 22683648,
+          "heapUsed": 20508752,
+          "external": 7665533,
+          "arrayBuffers": 3451657
+        },
+        "cpuMicroseconds": {
+          "user": 5359000,
+          "system": 1546000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:24:15.242Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 421.3631511,
+        "memory": {
+          "rss": 53682176,
+          "heapTotal": 22683648,
+          "heapUsed": 20471104,
+          "external": 7665068,
+          "arrayBuffers": 3451192
+        },
+        "cpuMicroseconds": {
+          "user": 5468000,
+          "system": 1546000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:24:20.242Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 426.3631809,
+        "memory": {
+          "rss": 53866496,
+          "heapTotal": 22683648,
+          "heapUsed": 20407280,
+          "external": 7664782,
+          "arrayBuffers": 3450906
+        },
+        "cpuMicroseconds": {
+          "user": 5515000,
+          "system": 1562000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:24:25.246Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 431.3677258,
+        "memory": {
+          "rss": 53874688,
+          "heapTotal": 22683648,
+          "heapUsed": 20333848,
+          "external": 7664348,
+          "arrayBuffers": 3450472
+        },
+        "cpuMicroseconds": {
+          "user": 5671000,
+          "system": 1671000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:24:30.252Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 436.3738311,
+        "memory": {
+          "rss": 53846016,
+          "heapTotal": 22683648,
+          "heapUsed": 20266824,
+          "external": 7663886,
+          "arrayBuffers": 3450010
+        },
+        "cpuMicroseconds": {
+          "user": 5875000,
+          "system": 1671000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:24:35.257Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 441.3783784,
+        "memory": {
+          "rss": 54255616,
+          "heapTotal": 22683648,
+          "heapUsed": 20228224,
+          "external": 7663632,
+          "arrayBuffers": 3449756
+        },
+        "cpuMicroseconds": {
+          "user": 5875000,
+          "system": 1671000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:24:40.271Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 446.3924139,
+        "memory": {
+          "rss": 54624256,
+          "heapTotal": 22683648,
+          "heapUsed": 20204992,
+          "external": 7728760,
+          "arrayBuffers": 3514884
+        },
+        "cpuMicroseconds": {
+          "user": 5921000,
+          "system": 1687000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:24:45.273Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 451.3948908,
+        "memory": {
+          "rss": 54624256,
+          "heapTotal": 22683648,
+          "heapUsed": 20157344,
+          "external": 7728478,
+          "arrayBuffers": 3514602
+        },
+        "cpuMicroseconds": {
+          "user": 6000000,
+          "system": 1687000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:24:50.273Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 456.3949046,
+        "memory": {
+          "rss": 54616064,
+          "heapTotal": 22683648,
+          "heapUsed": 20920248,
+          "external": 7733169,
+          "arrayBuffers": 3519293
+        },
+        "cpuMicroseconds": {
+          "user": 6046000,
+          "system": 1687000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:24:55.273Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 461.3941635,
+        "memory": {
+          "rss": 52981760,
+          "heapTotal": 22683648,
+          "heapUsed": 20856032,
+          "external": 7741055,
+          "arrayBuffers": 3527179
+        },
+        "cpuMicroseconds": {
+          "user": 6046000,
+          "system": 1687000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:25:00.275Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 466.3958649,
+        "memory": {
+          "rss": 52203520,
+          "heapTotal": 22683648,
+          "heapUsed": 20776992,
+          "external": 7740593,
+          "arrayBuffers": 3526717
+        },
+        "cpuMicroseconds": {
+          "user": 6078000,
+          "system": 1687000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:25:05.276Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 471.3978355,
+        "memory": {
+          "rss": 51048448,
+          "heapTotal": 22683648,
+          "heapUsed": 20736312,
+          "external": 7740159,
+          "arrayBuffers": 3526283
+        },
+        "cpuMicroseconds": {
+          "user": 6265000,
+          "system": 1703000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:25:10.288Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 476.4099154,
+        "memory": {
+          "rss": 50790400,
+          "heapTotal": 22683648,
+          "heapUsed": 20667504,
+          "external": 7739856,
+          "arrayBuffers": 3525980
+        },
+        "cpuMicroseconds": {
+          "user": 6437000,
+          "system": 1703000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:25:15.299Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 481.4218617,
+        "memory": {
+          "rss": 50823168,
+          "heapTotal": 22683648,
+          "heapUsed": 20605192,
+          "external": 7739379,
+          "arrayBuffers": 3525503
+        },
+        "cpuMicroseconds": {
+          "user": 6609000,
+          "system": 1781000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:25:20.305Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 486.4271123,
+        "memory": {
+          "rss": 50839552,
+          "heapTotal": 22683648,
+          "heapUsed": 20572376,
+          "external": 7739005,
+          "arrayBuffers": 3525129
+        },
+        "cpuMicroseconds": {
+          "user": 6609000,
+          "system": 1781000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:25:25.313Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 491.4351536,
+        "memory": {
+          "rss": 50315264,
+          "heapTotal": 22683648,
+          "heapUsed": 20557896,
+          "external": 7738825,
+          "arrayBuffers": 3524949
+        },
+        "cpuMicroseconds": {
+          "user": 6843000,
+          "system": 1875000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:25:30.317Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 496.4396371,
+        "memory": {
+          "rss": 50327552,
+          "heapTotal": 22683648,
+          "heapUsed": 20502224,
+          "external": 7738528,
+          "arrayBuffers": 3524652
+        },
+        "cpuMicroseconds": {
+          "user": 6890000,
+          "system": 1875000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:25:35.322Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 501.4438901,
+        "memory": {
+          "rss": 50372608,
+          "heapTotal": 22683648,
+          "heapUsed": 20468088,
+          "external": 7738211,
+          "arrayBuffers": 3524335
+        },
+        "cpuMicroseconds": {
+          "user": 7078000,
+          "system": 1875000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:25:40.334Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 506.4566049,
+        "memory": {
+          "rss": 50548736,
+          "heapTotal": 22683648,
+          "heapUsed": 20454808,
+          "external": 7737986,
+          "arrayBuffers": 3524110
+        },
+        "cpuMicroseconds": {
+          "user": 7093000,
+          "system": 1875000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:25:45.345Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 511.4670186,
+        "memory": {
+          "rss": 50384896,
+          "heapTotal": 22683648,
+          "heapUsed": 20421552,
+          "external": 7737704,
+          "arrayBuffers": 3523828
+        },
+        "cpuMicroseconds": {
+          "user": 7218000,
+          "system": 1921000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:25:50.357Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 516.4797399,
+        "memory": {
+          "rss": 50147328,
+          "heapTotal": 22683648,
+          "heapUsed": 20384088,
+          "external": 7737509,
+          "arrayBuffers": 3523633
+        },
+        "cpuMicroseconds": {
+          "user": 7234000,
+          "system": 1937000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:25:55.365Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 521.487022,
+        "memory": {
+          "rss": 50163712,
+          "heapTotal": 22683648,
+          "heapUsed": 20323728,
+          "external": 7737282,
+          "arrayBuffers": 3523406
+        },
+        "cpuMicroseconds": {
+          "user": 7265000,
+          "system": 1937000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:26:00.379Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 526.501464,
+        "memory": {
+          "rss": 50294784,
+          "heapTotal": 22683648,
+          "heapUsed": 20284632,
+          "external": 7736865,
+          "arrayBuffers": 3522989
+        },
+        "cpuMicroseconds": {
+          "user": 7625000,
+          "system": 1968000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:26:05.380Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 531.5027919,
+        "memory": {
+          "rss": 49983488,
+          "heapTotal": 22683648,
+          "heapUsed": 20216632,
+          "external": 7736611,
+          "arrayBuffers": 3522735
+        },
+        "cpuMicroseconds": {
+          "user": 7656000,
+          "system": 1968000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:26:10.391Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 536.5131419,
+        "memory": {
+          "rss": 50548736,
+          "heapTotal": 22683648,
+          "heapUsed": 21004000,
+          "external": 7741302,
+          "arrayBuffers": 3527426
+        },
+        "cpuMicroseconds": {
+          "user": 7671000,
+          "system": 1968000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:26:15.394Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 541.5163875,
+        "memory": {
+          "rss": 50585600,
+          "heapTotal": 22683648,
+          "heapUsed": 20957632,
+          "external": 7806444,
+          "arrayBuffers": 3592568
+        },
+        "cpuMicroseconds": {
+          "user": 7687000,
+          "system": 1984000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:26:20.397Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 546.5183802,
+        "memory": {
+          "rss": 50393088,
+          "heapTotal": 22683648,
+          "heapUsed": 20943712,
+          "external": 7806141,
+          "arrayBuffers": 3592265
+        },
+        "cpuMicroseconds": {
+          "user": 7906000,
+          "system": 2015000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:26:25.398Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 551.5205623,
+        "memory": {
+          "rss": 50737152,
+          "heapTotal": 22683648,
+          "heapUsed": 20910640,
+          "external": 7805901,
+          "arrayBuffers": 3592025
+        },
+        "cpuMicroseconds": {
+          "user": 8015000,
+          "system": 2046000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:26:30.410Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 556.5328662,
+        "memory": {
+          "rss": 50679808,
+          "heapTotal": 22683648,
+          "heapUsed": 20833824,
+          "external": 7805515,
+          "arrayBuffers": 3591639
+        },
+        "cpuMicroseconds": {
+          "user": 8062000,
+          "system": 2046000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:26:35.412Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 561.5340525,
+        "memory": {
+          "rss": 50806784,
+          "heapTotal": 22683648,
+          "heapUsed": 20734432,
+          "external": 7805050,
+          "arrayBuffers": 3591174
+        },
+        "cpuMicroseconds": {
+          "user": 8109000,
+          "system": 2062000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:26:40.423Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 566.5457145,
+        "memory": {
+          "rss": 50696192,
+          "heapTotal": 22683648,
+          "heapUsed": 20639112,
+          "external": 7804361,
+          "arrayBuffers": 3590485
+        },
+        "cpuMicroseconds": {
+          "user": 8109000,
+          "system": 2062000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:26:45.423Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 571.5453085,
+        "memory": {
+          "rss": 50663424,
+          "heapTotal": 22683648,
+          "heapUsed": 20560224,
+          "external": 7803645,
+          "arrayBuffers": 3589769
+        },
+        "cpuMicroseconds": {
+          "user": 8187000,
+          "system": 2062000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:26:50.433Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 576.555586,
+        "memory": {
+          "rss": 50667520,
+          "heapTotal": 22683648,
+          "heapUsed": 20449184,
+          "external": 7803128,
+          "arrayBuffers": 3589252
+        },
+        "cpuMicroseconds": {
+          "user": 8250000,
+          "system": 2109000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:26:55.442Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 581.5643793,
+        "memory": {
+          "rss": 50667520,
+          "heapTotal": 22683648,
+          "heapUsed": 20346896,
+          "external": 7802369,
+          "arrayBuffers": 3588493
+        },
+        "cpuMicroseconds": {
+          "user": 8328000,
+          "system": 2125000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:27:00.448Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 586.5702399,
+        "memory": {
+          "rss": 50671616,
+          "heapTotal": 22683648,
+          "heapUsed": 21073024,
+          "external": 7807053,
+          "arrayBuffers": 3593177
+        },
+        "cpuMicroseconds": {
+          "user": 8546000,
+          "system": 2187000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:27:05.450Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 591.5723193,
+        "memory": {
+          "rss": 50696192,
+          "heapTotal": 22683648,
+          "heapUsed": 20966016,
+          "external": 7806371,
+          "arrayBuffers": 3592495
+        },
+        "cpuMicroseconds": {
+          "user": 8609000,
+          "system": 2203000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:27:10.459Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 596.5810627,
+        "memory": {
+          "rss": 50761728,
+          "heapTotal": 22683648,
+          "heapUsed": 20861792,
+          "external": 7805666,
+          "arrayBuffers": 3591790
+        },
+        "cpuMicroseconds": {
+          "user": 8609000,
+          "system": 2203000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:27:15.466Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 601.5872927,
+        "memory": {
+          "rss": 51040256,
+          "heapTotal": 22683648,
+          "heapUsed": 20749336,
+          "external": 7804949,
+          "arrayBuffers": 3591073
+        },
+        "cpuMicroseconds": {
+          "user": 8781000,
+          "system": 2250000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:27:20.476Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 606.5977083,
+        "memory": {
+          "rss": 51134464,
+          "heapTotal": 22683648,
+          "heapUsed": 20649200,
+          "external": 7804274,
+          "arrayBuffers": 3590398
+        },
+        "cpuMicroseconds": {
+          "user": 8781000,
+          "system": 2250000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:27:25.489Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 611.6103142,
+        "memory": {
+          "rss": 50966528,
+          "heapTotal": 22683648,
+          "heapUsed": 20585504,
+          "external": 7803569,
+          "arrayBuffers": 3589693
+        },
+        "cpuMicroseconds": {
+          "user": 8828000,
+          "system": 2312000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:27:30.491Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 616.6125928,
+        "memory": {
+          "rss": 50810880,
+          "heapTotal": 22683648,
+          "heapUsed": 20464968,
+          "external": 7802987,
+          "arrayBuffers": 3589111
+        },
+        "cpuMicroseconds": {
+          "user": 9015000,
+          "system": 2343000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:27:35.491Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 621.6130552,
+        "memory": {
+          "rss": 50700288,
+          "heapTotal": 22683648,
+          "heapUsed": 20386912,
+          "external": 7802252,
+          "arrayBuffers": 3588376
+        },
+        "cpuMicroseconds": {
+          "user": 9062000,
+          "system": 2359000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:27:40.492Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 626.6140147,
+        "memory": {
+          "rss": 50597888,
+          "heapTotal": 22683648,
+          "heapUsed": 21124984,
+          "external": 7806948,
+          "arrayBuffers": 3593072
+        },
+        "cpuMicroseconds": {
+          "user": 9078000,
+          "system": 2390000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:27:45.501Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 631.6215847,
+        "memory": {
+          "rss": 50876416,
+          "heapTotal": 22683648,
+          "heapUsed": 21014432,
+          "external": 7806395,
+          "arrayBuffers": 3592519
+        },
+        "cpuMicroseconds": {
+          "user": 9218000,
+          "system": 2437000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:27:50.503Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 636.6243805,
+        "memory": {
+          "rss": 50880512,
+          "heapTotal": 22683648,
+          "heapUsed": 20887488,
+          "external": 7871091,
+          "arrayBuffers": 3657215
+        },
+        "cpuMicroseconds": {
+          "user": 9296000,
+          "system": 2453000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:27:55.505Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 641.6266652,
+        "memory": {
+          "rss": 50892800,
+          "heapTotal": 22683648,
+          "heapUsed": 20780728,
+          "external": 7870116,
+          "arrayBuffers": 3656240
+        },
+        "cpuMicroseconds": {
+          "user": 9312000,
+          "system": 2453000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:28:00.518Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 646.6391432,
+        "memory": {
+          "rss": 50892800,
+          "heapTotal": 22683648,
+          "heapUsed": 20653856,
+          "external": 7869540,
+          "arrayBuffers": 3655664
+        },
+        "cpuMicroseconds": {
+          "user": 9531000,
+          "system": 2515000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:28:05.519Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 651.6407291,
+        "memory": {
+          "rss": 51212288,
+          "heapTotal": 22683648,
+          "heapUsed": 20522104,
+          "external": 7868610,
+          "arrayBuffers": 3654734
+        },
+        "cpuMicroseconds": {
+          "user": 9718000,
+          "system": 2546000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:28:10.530Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 656.6511326,
+        "memory": {
+          "rss": 51224576,
+          "heapTotal": 22683648,
+          "heapUsed": 20398288,
+          "external": 7867725,
+          "arrayBuffers": 3653849
+        },
+        "cpuMicroseconds": {
+          "user": 9718000,
+          "system": 2546000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:28:15.531Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 661.652546,
+        "memory": {
+          "rss": 51032064,
+          "heapTotal": 22683648,
+          "heapUsed": 21112632,
+          "external": 7872409,
+          "arrayBuffers": 3658533
+        },
+        "cpuMicroseconds": {
+          "user": 9828000,
+          "system": 2625000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:28:20.537Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 666.6584688,
+        "memory": {
+          "rss": 50913280,
+          "heapTotal": 22683648,
+          "heapUsed": 21015336,
+          "external": 7871577,
+          "arrayBuffers": 3657701
+        },
+        "cpuMicroseconds": {
+          "user": 9984000,
+          "system": 2625000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:28:25.547Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 671.6691382,
+        "memory": {
+          "rss": 50757632,
+          "heapTotal": 22683648,
+          "heapUsed": 20902352,
+          "external": 7870932,
+          "arrayBuffers": 3657056
+        },
+        "cpuMicroseconds": {
+          "user": 10156000,
+          "system": 2687000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:28:30.549Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 676.6710154,
+        "memory": {
+          "rss": 50757632,
+          "heapTotal": 22683648,
+          "heapUsed": 20771216,
+          "external": 7870125,
+          "arrayBuffers": 3656249
+        },
+        "cpuMicroseconds": {
+          "user": 10234000,
+          "system": 2734000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:28:35.555Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 681.6760762,
+        "memory": {
+          "rss": 50765824,
+          "heapTotal": 22683648,
+          "heapUsed": 20651040,
+          "external": 7877522,
+          "arrayBuffers": 3663646
+        },
+        "cpuMicroseconds": {
+          "user": 10250000,
+          "system": 2750000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:28:40.567Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 686.6891236,
+        "memory": {
+          "rss": 50765824,
+          "heapTotal": 22683648,
+          "heapUsed": 20523024,
+          "external": 7876682,
+          "arrayBuffers": 3662806
+        },
+        "cpuMicroseconds": {
+          "user": 10468000,
+          "system": 2781000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:28:45.577Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 691.6988048,
+        "memory": {
+          "rss": 50765824,
+          "heapTotal": 22683648,
+          "heapUsed": 21224376,
+          "external": 7881366,
+          "arrayBuffers": 3667490
+        },
+        "cpuMicroseconds": {
+          "user": 10546000,
+          "system": 2812000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:28:50.576Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 696.6980968,
+        "memory": {
+          "rss": 50778112,
+          "heapTotal": 22683648,
+          "heapUsed": 21116816,
+          "external": 7880459,
+          "arrayBuffers": 3666583
+        },
+        "cpuMicroseconds": {
+          "user": 10640000,
+          "system": 2875000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:28:55.577Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 701.6983996,
+        "memory": {
+          "rss": 50778112,
+          "heapTotal": 22683648,
+          "heapUsed": 20979416,
+          "external": 7879754,
+          "arrayBuffers": 3665878
+        },
+        "cpuMicroseconds": {
+          "user": 10765000,
+          "system": 2890000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:29:00.577Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 706.6985944,
+        "memory": {
+          "rss": 50778112,
+          "heapTotal": 22683648,
+          "heapUsed": 20842592,
+          "external": 7878812,
+          "arrayBuffers": 3664936
+        },
+        "cpuMicroseconds": {
+          "user": 10828000,
+          "system": 2921000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:29:05.582Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 711.7037079,
+        "memory": {
+          "rss": 50409472,
+          "heapTotal": 22683648,
+          "heapUsed": 20712320,
+          "external": 7877882,
+          "arrayBuffers": 3664006
+        },
+        "cpuMicroseconds": {
+          "user": 11078000,
+          "system": 3000000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:29:10.591Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 716.7131421,
+        "memory": {
+          "rss": 49836032,
+          "heapTotal": 22683648,
+          "heapUsed": 20571528,
+          "external": 7876907,
+          "arrayBuffers": 3663031
+        },
+        "cpuMicroseconds": {
+          "user": 11328000,
+          "system": 3015000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:29:15.598Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 721.7205228,
+        "memory": {
+          "rss": 49364992,
+          "heapTotal": 22683648,
+          "heapUsed": 20451976,
+          "external": 7875830,
+          "arrayBuffers": 3661954
+        },
+        "cpuMicroseconds": {
+          "user": 11406000,
+          "system": 3015000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:29:20.597Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 726.7198935,
+        "memory": {
+          "rss": 49393664,
+          "heapTotal": 22683648,
+          "heapUsed": 21141560,
+          "external": 7946062,
+          "arrayBuffers": 3732186
+        },
+        "cpuMicroseconds": {
+          "user": 11453000,
+          "system": 3046000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:29:25.606Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 731.7287949,
+        "memory": {
+          "rss": 49651712,
+          "heapTotal": 22683648,
+          "heapUsed": 21018688,
+          "external": 7945245,
+          "arrayBuffers": 3731369
+        },
+        "cpuMicroseconds": {
+          "user": 11562000,
+          "system": 3078000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:29:30.613Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 736.7347837,
+        "memory": {
+          "rss": 49655808,
+          "heapTotal": 22683648,
+          "heapUsed": 20887224,
+          "external": 7944393,
+          "arrayBuffers": 3730517
+        },
+        "cpuMicroseconds": {
+          "user": 11609000,
+          "system": 3093000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:29:35.624Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 741.7460341,
+        "memory": {
+          "rss": 49758208,
+          "heapTotal": 22683648,
+          "heapUsed": 20760120,
+          "external": 7943463,
+          "arrayBuffers": 3729587
+        },
+        "cpuMicroseconds": {
+          "user": 11671000,
+          "system": 3109000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:29:40.623Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 746.74609,
+        "memory": {
+          "rss": 50339840,
+          "heapTotal": 22683648,
+          "heapUsed": 20611504,
+          "external": 7942488,
+          "arrayBuffers": 3728612
+        },
+        "cpuMicroseconds": {
+          "user": 11671000,
+          "system": 3125000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:29:45.633Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 751.7553959,
+        "memory": {
+          "rss": 49639424,
+          "heapTotal": 22683648,
+          "heapUsed": 20491904,
+          "external": 7941411,
+          "arrayBuffers": 3727535
+        },
+        "cpuMicroseconds": {
+          "user": 11765000,
+          "system": 3187000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:29:50.644Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 756.7670015,
+        "memory": {
+          "rss": 50360320,
+          "heapTotal": 22683648,
+          "heapUsed": 21174704,
+          "external": 7946107,
+          "arrayBuffers": 3732231
+        },
+        "cpuMicroseconds": {
+          "user": 11890000,
+          "system": 3187000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:29:55.658Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 761.7803108,
+        "memory": {
+          "rss": 50061312,
+          "heapTotal": 22683648,
+          "heapUsed": 21050320,
+          "external": 7945155,
+          "arrayBuffers": 3731279
+        },
+        "cpuMicroseconds": {
+          "user": 11968000,
+          "system": 3218000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:30:00.663Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 766.7853799,
+        "memory": {
+          "rss": 49876992,
+          "heapTotal": 22683648,
+          "heapUsed": 20912872,
+          "external": 7944213,
+          "arrayBuffers": 3730337
+        },
+        "cpuMicroseconds": {
+          "user": 12062000,
+          "system": 3218000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:30:05.663Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 771.7859835,
+        "memory": {
+          "rss": 50110464,
+          "heapTotal": 22683648,
+          "heapUsed": 20799248,
+          "external": 7943238,
+          "arrayBuffers": 3729362
+        },
+        "cpuMicroseconds": {
+          "user": 12296000,
+          "system": 3234000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:30:10.672Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 776.7943377,
+        "memory": {
+          "rss": 50397184,
+          "heapTotal": 22683648,
+          "heapUsed": 20671200,
+          "external": 7942392,
+          "arrayBuffers": 3728516
+        },
+        "cpuMicroseconds": {
+          "user": 12375000,
+          "system": 3265000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:30:15.673Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 781.7960727,
+        "memory": {
+          "rss": 50700288,
+          "heapTotal": 22683648,
+          "heapUsed": 21341800,
+          "external": 7947082,
+          "arrayBuffers": 3733206
+        },
+        "cpuMicroseconds": {
+          "user": 12453000,
+          "system": 3265000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:30:20.673Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 786.7957293,
+        "memory": {
+          "rss": 50724864,
+          "heapTotal": 22683648,
+          "heapUsed": 21151592,
+          "external": 7945860,
+          "arrayBuffers": 3731984
+        },
+        "cpuMicroseconds": {
+          "user": 12578000,
+          "system": 3296000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:30:25.673Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 791.7961745,
+        "memory": {
+          "rss": 50597888,
+          "heapTotal": 22683648,
+          "heapUsed": 20983728,
+          "external": 7944489,
+          "arrayBuffers": 3730613
+        },
+        "cpuMicroseconds": {
+          "user": 12625000,
+          "system": 3296000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:30:30.685Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 796.8085399,
+        "memory": {
+          "rss": 50200576,
+          "heapTotal": 22683648,
+          "heapUsed": 20799496,
+          "external": 7943133,
+          "arrayBuffers": 3729257
+        },
+        "cpuMicroseconds": {
+          "user": 12843000,
+          "system": 3359000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:30:35.699Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 801.821902,
+        "memory": {
+          "rss": 50319360,
+          "heapTotal": 22683648,
+          "heapUsed": 20663744,
+          "external": 7941882,
+          "arrayBuffers": 3728006
+        },
+        "cpuMicroseconds": {
+          "user": 12890000,
+          "system": 3359000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:30:40.704Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 806.8275169,
+        "memory": {
+          "rss": 50319360,
+          "heapTotal": 22683648,
+          "heapUsed": 21317160,
+          "external": 7946572,
+          "arrayBuffers": 3732696
+        },
+        "cpuMicroseconds": {
+          "user": 12937000,
+          "system": 3375000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:30:45.715Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 811.8388893,
+        "memory": {
+          "rss": 50188288,
+          "heapTotal": 22683648,
+          "heapUsed": 21160920,
+          "external": 7945473,
+          "arrayBuffers": 3731597
+        },
+        "cpuMicroseconds": {
+          "user": 13015000,
+          "system": 3406000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:30:50.728Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 816.8513625,
+        "memory": {
+          "rss": 50065408,
+          "heapTotal": 22683648,
+          "heapUsed": 20972544,
+          "external": 7944348,
+          "arrayBuffers": 3730472
+        },
+        "cpuMicroseconds": {
+          "user": 13046000,
+          "system": 3406000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:30:55.730Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 821.8539305,
+        "memory": {
+          "rss": 49950720,
+          "heapTotal": 22683648,
+          "heapUsed": 20813256,
+          "external": 8008453,
+          "arrayBuffers": 3794577
+        },
+        "cpuMicroseconds": {
+          "user": 13218000,
+          "system": 3484000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:31:00.732Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 826.8552366,
+        "memory": {
+          "rss": 49958912,
+          "heapTotal": 22683648,
+          "heapUsed": 20618792,
+          "external": 8007277,
+          "arrayBuffers": 3793401
+        },
+        "cpuMicroseconds": {
+          "user": 13328000,
+          "system": 3531000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:31:05.746Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 831.8691191,
+        "memory": {
+          "rss": 50278400,
+          "heapTotal": 22683648,
+          "heapUsed": 21291560,
+          "external": 8011973,
+          "arrayBuffers": 3798097
+        },
+        "cpuMicroseconds": {
+          "user": 13328000,
+          "system": 3531000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:31:10.746Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 836.8698425,
+        "memory": {
+          "rss": 50286592,
+          "heapTotal": 22683648,
+          "heapUsed": 21103312,
+          "external": 8010730,
+          "arrayBuffers": 3796854
+        },
+        "cpuMicroseconds": {
+          "user": 13421000,
+          "system": 3546000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:31:15.758Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 841.8821663,
+        "memory": {
+          "rss": 50774016,
+          "heapTotal": 22945792,
+          "heapUsed": 20993648,
+          "external": 8009344,
+          "arrayBuffers": 3795468
+        },
+        "cpuMicroseconds": {
+          "user": 13468000,
+          "system": 3562000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:31:20.762Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 846.8860962,
+        "memory": {
+          "rss": 50376704,
+          "heapTotal": 22945792,
+          "heapUsed": 20844464,
+          "external": 8008264,
+          "arrayBuffers": 3794388
+        },
+        "cpuMicroseconds": {
+          "user": 13546000,
+          "system": 3609000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:31:25.762Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 851.8860078,
+        "memory": {
+          "rss": 50413568,
+          "heapTotal": 22945792,
+          "heapUsed": 20693120,
+          "external": 8007088,
+          "arrayBuffers": 3793212
+        },
+        "cpuMicroseconds": {
+          "user": 13765000,
+          "system": 3625000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:31:30.766Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 856.8907526,
+        "memory": {
+          "rss": 50352128,
+          "heapTotal": 22945792,
+          "heapUsed": 21328200,
+          "external": 8011778,
+          "arrayBuffers": 3797902
+        },
+        "cpuMicroseconds": {
+          "user": 13796000,
+          "system": 3703000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:31:35.773Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 861.8976016,
+        "memory": {
+          "rss": 50442240,
+          "heapTotal": 22945792,
+          "heapUsed": 21127680,
+          "external": 8010496,
+          "arrayBuffers": 3796620
+        },
+        "cpuMicroseconds": {
+          "user": 13812000,
+          "system": 3703000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:31:40.782Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 866.9069171,
+        "memory": {
+          "rss": 50319360,
+          "heapTotal": 22945792,
+          "heapUsed": 20929696,
+          "external": 8008993,
+          "arrayBuffers": 3795117
+        },
+        "cpuMicroseconds": {
+          "user": 13859000,
+          "system": 3750000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:31:45.794Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 871.9183844,
+        "memory": {
+          "rss": 50221056,
+          "heapTotal": 22945792,
+          "heapUsed": 20729712,
+          "external": 8007457,
+          "arrayBuffers": 3793581
+        },
+        "cpuMicroseconds": {
+          "user": 13875000,
+          "system": 3750000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:31:50.807Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 876.9310288,
+        "memory": {
+          "rss": 50241536,
+          "heapTotal": 22945792,
+          "heapUsed": 21367376,
+          "external": 8020345,
+          "arrayBuffers": 3806469
+        },
+        "cpuMicroseconds": {
+          "user": 13875000,
+          "system": 3750000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:31:55.818Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 881.9414422,
+        "memory": {
+          "rss": 50245632,
+          "heapTotal": 22945792,
+          "heapUsed": 21167400,
+          "external": 8018877,
+          "arrayBuffers": 3805001
+        },
+        "cpuMicroseconds": {
+          "user": 13875000,
+          "system": 3750000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:32:00.819Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 886.9430939,
+        "memory": {
+          "rss": 50262016,
+          "heapTotal": 22945792,
+          "heapUsed": 20993656,
+          "external": 8017371,
+          "arrayBuffers": 3803495
+        },
+        "cpuMicroseconds": {
+          "user": 13937000,
+          "system": 3796000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:32:05.820Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 891.9446786,
+        "memory": {
+          "rss": 50597888,
+          "heapTotal": 22945792,
+          "heapUsed": 20803312,
+          "external": 8016081,
+          "arrayBuffers": 3802205
+        },
+        "cpuMicroseconds": {
+          "user": 14093000,
+          "system": 3828000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:32:10.831Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 896.9557777,
+        "memory": {
+          "rss": 50601984,
+          "heapTotal": 22945792,
+          "heapUsed": 21433824,
+          "external": 8020765,
+          "arrayBuffers": 3806889
+        },
+        "cpuMicroseconds": {
+          "user": 14093000,
+          "system": 3828000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:32:15.839Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 901.9655628,
+        "memory": {
+          "rss": 50651136,
+          "heapTotal": 22945792,
+          "heapUsed": 21253552,
+          "external": 8019291,
+          "arrayBuffers": 3805415
+        },
+        "cpuMicroseconds": {
+          "user": 14125000,
+          "system": 3890000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:32:20.845Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 906.9716162,
+        "memory": {
+          "rss": 50671616,
+          "heapTotal": 22945792,
+          "heapUsed": 21086624,
+          "external": 8017806,
+          "arrayBuffers": 3803930
+        },
+        "cpuMicroseconds": {
+          "user": 14125000,
+          "system": 3890000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:32:25.857Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 911.9840953,
+        "memory": {
+          "rss": 50569216,
+          "heapTotal": 22945792,
+          "heapUsed": 20892776,
+          "external": 8016534,
+          "arrayBuffers": 3802658
+        },
+        "cpuMicroseconds": {
+          "user": 14234000,
+          "system": 3890000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:32:30.866Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 916.9927052,
+        "memory": {
+          "rss": 50421760,
+          "heapTotal": 22945792,
+          "heapUsed": 20735488,
+          "external": 8080765,
+          "arrayBuffers": 3866889
+        },
+        "cpuMicroseconds": {
+          "user": 14265000,
+          "system": 3921000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:32:35.878Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 922.0044485,
+        "memory": {
+          "rss": 50331648,
+          "heapTotal": 22945792,
+          "heapUsed": 21378136,
+          "external": 8085461,
+          "arrayBuffers": 3871585
+        },
+        "cpuMicroseconds": {
+          "user": 14281000,
+          "system": 3921000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:32:40.888Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 927.014885,
+        "memory": {
+          "rss": 50331648,
+          "heapTotal": 22945792,
+          "heapUsed": 21171248,
+          "external": 8084182,
+          "arrayBuffers": 3870306
+        },
+        "cpuMicroseconds": {
+          "user": 14312000,
+          "system": 3953000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:32:45.889Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 932.0157329,
+        "memory": {
+          "rss": 50339840,
+          "heapTotal": 22945792,
+          "heapUsed": 21002512,
+          "external": 8082637,
+          "arrayBuffers": 3868761
+        },
+        "cpuMicroseconds": {
+          "user": 14375000,
+          "system": 3968000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:32:50.889Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 937.0160779,
+        "memory": {
+          "rss": 50348032,
+          "heapTotal": 22945792,
+          "heapUsed": 20800168,
+          "external": 8081377,
+          "arrayBuffers": 3867501
+        },
+        "cpuMicroseconds": {
+          "user": 14500000,
+          "system": 3968000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:32:55.901Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 942.0280616,
+        "memory": {
+          "rss": 50352128,
+          "heapTotal": 22945792,
+          "heapUsed": 21436952,
+          "external": 8086061,
+          "arrayBuffers": 3872185
+        },
+        "cpuMicroseconds": {
+          "user": 14812000,
+          "system": 4046000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:33:00.914Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 947.0408275,
+        "memory": {
+          "rss": 50372608,
+          "heapTotal": 22945792,
+          "heapUsed": 21238520,
+          "external": 8084677,
+          "arrayBuffers": 3870801
+        },
+        "cpuMicroseconds": {
+          "user": 14875000,
+          "system": 4062000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:33:05.917Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 952.0440925,
+        "memory": {
+          "rss": 50384896,
+          "heapTotal": 22945792,
+          "heapUsed": 21033856,
+          "external": 8083147,
+          "arrayBuffers": 3869271
+        },
+        "cpuMicroseconds": {
+          "user": 15078000,
+          "system": 4093000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:33:10.926Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 957.0527461,
+        "memory": {
+          "rss": 50393088,
+          "heapTotal": 22945792,
+          "heapUsed": 20825672,
+          "external": 8081605,
+          "arrayBuffers": 3867729
+        },
+        "cpuMicroseconds": {
+          "user": 15109000,
+          "system": 4093000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:33:15.936Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 962.0642396,
+        "memory": {
+          "rss": 50036736,
+          "heapTotal": 22945792,
+          "heapUsed": 21463976,
+          "external": 8086301,
+          "arrayBuffers": 3872425
+        },
+        "cpuMicroseconds": {
+          "user": 15156000,
+          "system": 4093000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:33:20.948Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 967.0765417,
+        "memory": {
+          "rss": 49827840,
+          "heapTotal": 22945792,
+          "heapUsed": 21282752,
+          "external": 8084824,
+          "arrayBuffers": 3870948
+        },
+        "cpuMicroseconds": {
+          "user": 15265000,
+          "system": 4156000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:33:25.954Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 972.0819038,
+        "memory": {
+          "rss": 49586176,
+          "heapTotal": 22945792,
+          "heapUsed": 21096440,
+          "external": 8083477,
+          "arrayBuffers": 3869601
+        },
+        "cpuMicroseconds": {
+          "user": 15328000,
+          "system": 4156000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:33:30.968Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 977.0956769,
+        "memory": {
+          "rss": 48254976,
+          "heapTotal": 22945792,
+          "heapUsed": 20950288,
+          "external": 8082205,
+          "arrayBuffers": 3868329
+        },
+        "cpuMicroseconds": {
+          "user": 15515000,
+          "system": 4203000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:33:35.973Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 982.1011181,
+        "memory": {
+          "rss": 48328704,
+          "heapTotal": 22945792,
+          "heapUsed": 20790744,
+          "external": 8080990,
+          "arrayBuffers": 3867114
+        },
+        "cpuMicroseconds": {
+          "user": 15687000,
+          "system": 4265000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:33:40.978Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 987.1062262,
+        "memory": {
+          "rss": 48332800,
+          "heapTotal": 22945792,
+          "heapUsed": 21429632,
+          "external": 8085674,
+          "arrayBuffers": 3871798
+        },
+        "cpuMicroseconds": {
+          "user": 15718000,
+          "system": 4281000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:33:45.980Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 992.1086756,
+        "memory": {
+          "rss": 48340992,
+          "heapTotal": 22945792,
+          "heapUsed": 21232080,
+          "external": 8084452,
+          "arrayBuffers": 3870576
+        },
+        "cpuMicroseconds": {
+          "user": 15750000,
+          "system": 4296000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:33:50.982Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 997.1105483,
+        "memory": {
+          "rss": 48349184,
+          "heapTotal": 22945792,
+          "heapUsed": 21031528,
+          "external": 8082997,
+          "arrayBuffers": 3869121
+        },
+        "cpuMicroseconds": {
+          "user": 15765000,
+          "system": 4343000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:33:55.988Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1002.1161107,
+        "memory": {
+          "rss": 48418816,
+          "heapTotal": 22945792,
+          "heapUsed": 20831720,
+          "external": 8081515,
+          "arrayBuffers": 3867639
+        },
+        "cpuMicroseconds": {
+          "user": 15875000,
+          "system": 4500000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:34:00.998Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1007.125125,
+        "memory": {
+          "rss": 48422912,
+          "heapTotal": 22945792,
+          "heapUsed": 21466832,
+          "external": 8086211,
+          "arrayBuffers": 3872335
+        },
+        "cpuMicroseconds": {
+          "user": 15875000,
+          "system": 4515000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:34:05.995Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1012.123749,
+        "memory": {
+          "rss": 48967680,
+          "heapTotal": 22945792,
+          "heapUsed": 21318472,
+          "external": 8150225,
+          "arrayBuffers": 3936349
+        },
+        "cpuMicroseconds": {
+          "user": 16015000,
+          "system": 4546000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:34:11.004Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1017.1329746,
+        "memory": {
+          "rss": 48967680,
+          "heapTotal": 22945792,
+          "heapUsed": 21129696,
+          "external": 8149013,
+          "arrayBuffers": 3935137
+        },
+        "cpuMicroseconds": {
+          "user": 16062000,
+          "system": 4562000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:34:16.003Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1022.1326318,
+        "memory": {
+          "rss": 48967680,
+          "heapTotal": 22945792,
+          "heapUsed": 20946728,
+          "external": 8147723,
+          "arrayBuffers": 3933847
+        },
+        "cpuMicroseconds": {
+          "user": 16125000,
+          "system": 4625000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:34:21.006Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1027.1347064,
+        "memory": {
+          "rss": 48967680,
+          "heapTotal": 22945792,
+          "heapUsed": 20749416,
+          "external": 8146292,
+          "arrayBuffers": 3932416
+        },
+        "cpuMicroseconds": {
+          "user": 16265000,
+          "system": 4671000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:34:26.008Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1032.1371811,
+        "memory": {
+          "rss": 47849472,
+          "heapTotal": 22945792,
+          "heapUsed": 21379752,
+          "external": 8150976,
+          "arrayBuffers": 3937100
+        },
+        "cpuMicroseconds": {
+          "user": 16484000,
+          "system": 4671000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:34:31.011Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1037.1405931,
+        "memory": {
+          "rss": 47857664,
+          "heapTotal": 22945792,
+          "heapUsed": 21175936,
+          "external": 8149463,
+          "arrayBuffers": 3935587
+        },
+        "cpuMicroseconds": {
+          "user": 16500000,
+          "system": 4687000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:34:36.011Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1042.1408616,
+        "memory": {
+          "rss": 47861760,
+          "heapTotal": 22945792,
+          "heapUsed": 20967840,
+          "external": 8147903,
+          "arrayBuffers": 3934027
+        },
+        "cpuMicroseconds": {
+          "user": 16578000,
+          "system": 4703000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:34:41.016Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1047.1459786,
+        "memory": {
+          "rss": 47861760,
+          "heapTotal": 22945792,
+          "heapUsed": 20758824,
+          "external": 8146391,
+          "arrayBuffers": 3932515
+        },
+        "cpuMicroseconds": {
+          "user": 16671000,
+          "system": 4718000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:34:46.021Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1052.1495389,
+        "memory": {
+          "rss": 47861760,
+          "heapTotal": 22945792,
+          "heapUsed": 21394736,
+          "external": 8151087,
+          "arrayBuffers": 3937211
+        },
+        "cpuMicroseconds": {
+          "user": 16718000,
+          "system": 4734000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:34:51.035Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1057.1644745,
+        "memory": {
+          "rss": 48226304,
+          "heapTotal": 22945792,
+          "heapUsed": 21193488,
+          "external": 8149550,
+          "arrayBuffers": 3935674
+        },
+        "cpuMicroseconds": {
+          "user": 16718000,
+          "system": 4734000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:34:56.049Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1062.1779684,
+        "memory": {
+          "rss": 48435200,
+          "heapTotal": 22945792,
+          "heapUsed": 21021704,
+          "external": 8148017,
+          "arrayBuffers": 3934141
+        },
+        "cpuMicroseconds": {
+          "user": 16734000,
+          "system": 4734000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:35:01.050Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1067.1800234,
+        "memory": {
+          "rss": 48406528,
+          "heapTotal": 22945792,
+          "heapUsed": 20854624,
+          "external": 8154988,
+          "arrayBuffers": 3941112
+        },
+        "cpuMicroseconds": {
+          "user": 16765000,
+          "system": 4781000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:35:06.052Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1072.1815726,
+        "memory": {
+          "rss": 48406528,
+          "heapTotal": 22945792,
+          "heapUsed": 21488928,
+          "external": 8159684,
+          "arrayBuffers": 3945808
+        },
+        "cpuMicroseconds": {
+          "user": 16781000,
+          "system": 4781000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:35:11.060Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1077.1892483,
+        "memory": {
+          "rss": 48422912,
+          "heapTotal": 22945792,
+          "heapUsed": 21315784,
+          "external": 8158360,
+          "arrayBuffers": 3944484
+        },
+        "cpuMicroseconds": {
+          "user": 16812000,
+          "system": 4812000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:35:16.069Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1082.2000107,
+        "memory": {
+          "rss": 48455680,
+          "heapTotal": 22945792,
+          "heapUsed": 21112040,
+          "external": 8157070,
+          "arrayBuffers": 3943194
+        },
+        "cpuMicroseconds": {
+          "user": 16859000,
+          "system": 4859000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:35:21.070Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1087.2019562,
+        "memory": {
+          "rss": 48455680,
+          "heapTotal": 22945792,
+          "heapUsed": 20940384,
+          "external": 8155570,
+          "arrayBuffers": 3941694
+        },
+        "cpuMicroseconds": {
+          "user": 16921000,
+          "system": 4859000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:35:26.084Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1092.2150019,
+        "memory": {
+          "rss": 48529408,
+          "heapTotal": 22945792,
+          "heapUsed": 21578768,
+          "external": 8160254,
+          "arrayBuffers": 3946378
+        },
+        "cpuMicroseconds": {
+          "user": 16968000,
+          "system": 4906000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:35:31.088Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1097.219265,
+        "memory": {
+          "rss": 48545792,
+          "heapTotal": 22945792,
+          "heapUsed": 21406840,
+          "external": 8158942,
+          "arrayBuffers": 3945066
+        },
+        "cpuMicroseconds": {
+          "user": 17062000,
+          "system": 4921000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:35:36.092Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1102.2236801,
+        "memory": {
+          "rss": 48549888,
+          "heapTotal": 22945792,
+          "heapUsed": 21235224,
+          "external": 8157697,
+          "arrayBuffers": 3943821
+        },
+        "cpuMicroseconds": {
+          "user": 17296000,
+          "system": 4984000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:35:41.102Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1107.2319927,
+        "memory": {
+          "rss": 48402432,
+          "heapTotal": 22945792,
+          "heapUsed": 21060184,
+          "external": 8221970,
+          "arrayBuffers": 4008094
+        },
+        "cpuMicroseconds": {
+          "user": 17546000,
+          "system": 5062000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:35:46.103Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1112.2347048,
+        "memory": {
+          "rss": 48414720,
+          "heapTotal": 22945792,
+          "heapUsed": 20893904,
+          "external": 8220719,
+          "arrayBuffers": 4006843
+        },
+        "cpuMicroseconds": {
+          "user": 17671000,
+          "system": 5156000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:35:51.118Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1117.2480849,
+        "memory": {
+          "rss": 48414720,
+          "heapTotal": 22945792,
+          "heapUsed": 21529184,
+          "external": 8225415,
+          "arrayBuffers": 4011539
+        },
+        "cpuMicroseconds": {
+          "user": 17750000,
+          "system": 5156000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:35:56.122Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1122.2538948,
+        "memory": {
+          "rss": 48418816,
+          "heapTotal": 22945792,
+          "heapUsed": 21315624,
+          "external": 8224076,
+          "arrayBuffers": 4010200
+        },
+        "cpuMicroseconds": {
+          "user": 17796000,
+          "system": 5171000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:36:01.129Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1127.2604334,
+        "memory": {
+          "rss": 48427008,
+          "heapTotal": 22945792,
+          "heapUsed": 21148384,
+          "external": 8222561,
+          "arrayBuffers": 4008685
+        },
+        "cpuMicroseconds": {
+          "user": 17937000,
+          "system": 5218000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:36:06.139Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1132.2699591,
+        "memory": {
+          "rss": 48431104,
+          "heapTotal": 22945792,
+          "heapUsed": 20977280,
+          "external": 8221256,
+          "arrayBuffers": 4007380
+        },
+        "cpuMicroseconds": {
+          "user": 17937000,
+          "system": 5218000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:36:11.153Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1137.2842897,
+        "memory": {
+          "rss": 48435200,
+          "heapTotal": 22945792,
+          "heapUsed": 20803528,
+          "external": 8219999,
+          "arrayBuffers": 4006123
+        },
+        "cpuMicroseconds": {
+          "user": 17937000,
+          "system": 5218000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:36:16.152Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1142.2860199,
+        "memory": {
+          "rss": 48439296,
+          "heapTotal": 22945792,
+          "heapUsed": 21441840,
+          "external": 8224740,
+          "arrayBuffers": 4010864
+        },
+        "cpuMicroseconds": {
+          "user": 18031000,
+          "system": 5250000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:36:21.168Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1147.3013709,
+        "memory": {
+          "rss": 48439296,
+          "heapTotal": 22945792,
+          "heapUsed": 21234136,
+          "external": 8223443,
+          "arrayBuffers": 4009567
+        },
+        "cpuMicroseconds": {
+          "user": 18078000,
+          "system": 5250000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:36:26.175Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1152.3090433,
+        "memory": {
+          "rss": 48463872,
+          "heapTotal": 22945792,
+          "heapUsed": 21025136,
+          "external": 8221895,
+          "arrayBuffers": 4008019
+        },
+        "cpuMicroseconds": {
+          "user": 18109000,
+          "system": 5250000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:36:31.184Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1157.3174123,
+        "memory": {
+          "rss": 48472064,
+          "heapTotal": 22945792,
+          "heapUsed": 20825936,
+          "external": 8220404,
+          "arrayBuffers": 4006528
+        },
+        "cpuMicroseconds": {
+          "user": 18250000,
+          "system": 5265000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:36:36.194Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1162.3278849,
+        "memory": {
+          "rss": 48402432,
+          "heapTotal": 22945792,
+          "heapUsed": 21460568,
+          "external": 8225100,
+          "arrayBuffers": 4011224
+        },
+        "cpuMicroseconds": {
+          "user": 18390000,
+          "system": 5296000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:36:41.201Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1167.3347044,
+        "memory": {
+          "rss": 48238592,
+          "heapTotal": 22945792,
+          "heapUsed": 21252016,
+          "external": 8223581,
+          "arrayBuffers": 4009705
+        },
+        "cpuMicroseconds": {
+          "user": 18468000,
+          "system": 5296000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:36:46.210Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1172.3433907,
+        "memory": {
+          "rss": 47910912,
+          "heapTotal": 22945792,
+          "heapUsed": 21082752,
+          "external": 8222051,
+          "arrayBuffers": 4008175
+        },
+        "cpuMicroseconds": {
+          "user": 18468000,
+          "system": 5296000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:36:51.216Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1177.3497685,
+        "memory": {
+          "rss": 47902720,
+          "heapTotal": 22945792,
+          "heapUsed": 20879688,
+          "external": 8220791,
+          "arrayBuffers": 4006915
+        },
+        "cpuMicroseconds": {
+          "user": 18500000,
+          "system": 5296000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:36:56.230Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1182.3641905,
+        "memory": {
+          "rss": 47902720,
+          "heapTotal": 22945792,
+          "heapUsed": 21508152,
+          "external": 8225475,
+          "arrayBuffers": 4011599
+        },
+        "cpuMicroseconds": {
+          "user": 18593000,
+          "system": 5359000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:37:01.241Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1187.3749694,
+        "memory": {
+          "rss": 47906816,
+          "heapTotal": 22945792,
+          "heapUsed": 21337168,
+          "external": 8223962,
+          "arrayBuffers": 4010086
+        },
+        "cpuMicroseconds": {
+          "user": 18671000,
+          "system": 5406000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:37:06.245Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1192.3783222,
+        "memory": {
+          "rss": 47910912,
+          "heapTotal": 22945792,
+          "heapUsed": 21168016,
+          "external": 8222666,
+          "arrayBuffers": 4008790
+        },
+        "cpuMicroseconds": {
+          "user": 18671000,
+          "system": 5406000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:37:11.260Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1197.3935868,
+        "memory": {
+          "rss": 47910912,
+          "heapTotal": 22945792,
+          "heapUsed": 20992344,
+          "external": 8286975,
+          "arrayBuffers": 4073099
+        },
+        "cpuMicroseconds": {
+          "user": 18734000,
+          "system": 5421000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:37:16.271Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1202.4064584,
+        "memory": {
+          "rss": 47910912,
+          "heapTotal": 22945792,
+          "heapUsed": 20791848,
+          "external": 8285640,
+          "arrayBuffers": 4071764
+        },
+        "cpuMicroseconds": {
+          "user": 18875000,
+          "system": 5437000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:37:21.278Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1207.4124092,
+        "memory": {
+          "rss": 47910912,
+          "heapTotal": 22945792,
+          "heapUsed": 21430304,
+          "external": 8290336,
+          "arrayBuffers": 4076460
+        },
+        "cpuMicroseconds": {
+          "user": 18921000,
+          "system": 5437000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:37:26.289Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1212.4242327,
+        "memory": {
+          "rss": 47890432,
+          "heapTotal": 22945792,
+          "heapUsed": 21253792,
+          "external": 8288847,
+          "arrayBuffers": 4074971
+        },
+        "cpuMicroseconds": {
+          "user": 18953000,
+          "system": 5437000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:37:31.291Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1217.4256699,
+        "memory": {
+          "rss": 47759360,
+          "heapTotal": 22945792,
+          "heapUsed": 21078392,
+          "external": 8287602,
+          "arrayBuffers": 4073726
+        },
+        "cpuMicroseconds": {
+          "user": 19000000,
+          "system": 5437000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:37:36.300Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1222.4354737,
+        "memory": {
+          "rss": 47460352,
+          "heapTotal": 22945792,
+          "heapUsed": 20902128,
+          "external": 8286012,
+          "arrayBuffers": 4072136
+        },
+        "cpuMicroseconds": {
+          "user": 19093000,
+          "system": 5437000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:37:41.311Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1227.4464552,
+        "memory": {
+          "rss": 47456256,
+          "heapTotal": 22945792,
+          "heapUsed": 21330256,
+          "external": 8289015,
+          "arrayBuffers": 4075139
+        },
+        "cpuMicroseconds": {
+          "user": 19093000,
+          "system": 5437000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:37:46.325Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1232.4597999,
+        "memory": {
+          "rss": 47456256,
+          "heapTotal": 22945792,
+          "heapUsed": 21406432,
+          "external": 8289211,
+          "arrayBuffers": 4075335
+        },
+        "cpuMicroseconds": {
+          "user": 19125000,
+          "system": 5437000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:37:51.326Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1237.4611339,
+        "memory": {
+          "rss": 47456256,
+          "heapTotal": 22945792,
+          "heapUsed": 21481584,
+          "external": 8289407,
+          "arrayBuffers": 4075531
+        },
+        "cpuMicroseconds": {
+          "user": 19125000,
+          "system": 5437000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:37:56.332Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1242.4671889,
+        "memory": {
+          "rss": 47456256,
+          "heapTotal": 22945792,
+          "heapUsed": 21551952,
+          "external": 8289591,
+          "arrayBuffers": 4075715
+        },
+        "cpuMicroseconds": {
+          "user": 19203000,
+          "system": 5437000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:38:01.339Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1247.473578,
+        "memory": {
+          "rss": 47464448,
+          "heapTotal": 22945792,
+          "heapUsed": 20821176,
+          "external": 8285385,
+          "arrayBuffers": 4071509
+        },
+        "cpuMicroseconds": {
+          "user": 19234000,
+          "system": 5453000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:38:06.341Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1252.4764932,
+        "memory": {
+          "rss": 47464448,
+          "heapTotal": 22945792,
+          "heapUsed": 20896048,
+          "external": 8285581,
+          "arrayBuffers": 4071705
+        },
+        "cpuMicroseconds": {
+          "user": 19250000,
+          "system": 5468000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:38:11.352Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1257.4864438,
+        "memory": {
+          "rss": 47484928,
+          "heapTotal": 22945792,
+          "heapUsed": 20966848,
+          "external": 8293957,
+          "arrayBuffers": 4080081
+        },
+        "cpuMicroseconds": {
+          "user": 19265000,
+          "system": 5484000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:38:16.357Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1262.4948089,
+        "memory": {
+          "rss": 47480832,
+          "heapTotal": 22945792,
+          "heapUsed": 21043456,
+          "external": 8294153,
+          "arrayBuffers": 4080277
+        },
+        "cpuMicroseconds": {
+          "user": 19265000,
+          "system": 5484000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:38:21.359Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1267.4962235,
+        "memory": {
+          "rss": 47329280,
+          "heapTotal": 22945792,
+          "heapUsed": 21119056,
+          "external": 8294349,
+          "arrayBuffers": 4080473
+        },
+        "cpuMicroseconds": {
+          "user": 19265000,
+          "system": 5500000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:38:26.370Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1272.50732,
+        "memory": {
+          "rss": 47128576,
+          "heapTotal": 22945792,
+          "heapUsed": 21189256,
+          "external": 8294533,
+          "arrayBuffers": 4080657
+        },
+        "cpuMicroseconds": {
+          "user": 19265000,
+          "system": 5500000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:38:31.385Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1277.5218027,
+        "memory": {
+          "rss": 47104000,
+          "heapTotal": 22945792,
+          "heapUsed": 21264856,
+          "external": 8294729,
+          "arrayBuffers": 4080853
+        },
+        "cpuMicroseconds": {
+          "user": 19281000,
+          "system": 5515000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:38:36.395Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1282.5319366,
+        "memory": {
+          "rss": 49840128,
+          "heapTotal": 22945792,
+          "heapUsed": 21329544,
+          "external": 8294781,
+          "arrayBuffers": 4080905
+        },
+        "cpuMicroseconds": {
+          "user": 19296000,
+          "system": 5515000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:38:41.407Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1287.5441956,
+        "memory": {
+          "rss": 49840128,
+          "heapTotal": 22945792,
+          "heapUsed": 21333408,
+          "external": 8294803,
+          "arrayBuffers": 4080927
+        },
+        "cpuMicroseconds": {
+          "user": 19312000,
+          "system": 5515000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:38:46.423Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1292.5598225,
+        "memory": {
+          "rss": 49840128,
+          "heapTotal": 22945792,
+          "heapUsed": 21337840,
+          "external": 8294825,
+          "arrayBuffers": 4080949
+        },
+        "cpuMicroseconds": {
+          "user": 19312000,
+          "system": 5515000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:38:51.435Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1297.5726803,
+        "memory": {
+          "rss": 49840128,
+          "heapTotal": 22945792,
+          "heapUsed": 21342000,
+          "external": 8294847,
+          "arrayBuffers": 4080971
+        },
+        "cpuMicroseconds": {
+          "user": 19312000,
+          "system": 5515000
+        }
+      }
+    },
+    {
+      "at": "2026-10-28T03:38:56.442Z",
+      "sample": {
+        "pid": 32132,
+        "uptimeSeconds": 1302.5789517,
+        "memory": {
+          "rss": 49836032,
+          "heapTotal": 22945792,
+          "heapUsed": 21345864,
+          "external": 8294869,
+          "arrayBuffers": 4080993
+        },
+        "cpuMicroseconds": {
+          "user": 19312000,
+          "system": 5515000
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "freePhysicalKiB": 822200,
+  "stage": "scene-open-after-dependencies-installed",
+  "sumWorkingSetBytes": 683339776.0,
+  "capturedAt": "2026-10-28T15:22:15.0305936Z",
+  "sumPrivateBytes": 2187268096.0,
+  "totalVisibleKiB": 8106488,
+  "processes": [
+    {
+      "Id": 15388,
+      "ProcessName": "BabylonJS Editor",
+      "WorkingSet64": 20439040,
+      "PrivateMemorySize64": 13971456
+    },
+    {
+      "Id": 18072,
+      "ProcessName": "BabylonJS Editor",
+      "WorkingSet64": 16048128,
+      "PrivateMemorySize64": 11128832
+    },
+    {
+      "Id": 18620,
+      "ProcessName": "BabylonJS Editor",
+      "WorkingSet64": 26824704,
+      "PrivateMemorySize64": 220135424
+    },
+    {
+      "Id": 23180,
+      "ProcessName": "BabylonJS Editor",
+      "WorkingSet64": 369668096,
+      "PrivateMemorySize64": 673484800
+    },
+    {
+      "Id": 26784,
+      "ProcessName": "BabylonJS Editor",
+      "WorkingSet64": 138784768,
+      "PrivateMemorySize64": 319139840
+    },
+    {
+      "Id": 29544,
+      "ProcessName": "BabylonJS Editor",
+      "WorkingSet64": 111575040,
+      "PrivateMemorySize64": 949407744
+    }
+  ]
+}

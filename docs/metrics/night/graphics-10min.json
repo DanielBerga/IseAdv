@@ -1,0 +1,1419 @@
+{
+  "capturedAt": "2026-10-30T12:50:19.321Z",
+  "build": "production",
+  "durationWallMs": 600042,
+  "activeIntervalMs": 599982.9000000954,
+  "excludedFrames": 2,
+  "frameIntervals": {
+    "samples": 35703,
+    "meanMs": 16.804831526765128,
+    "p50Ms": 16.700000047683716,
+    "p95Ms": 18,
+    "p99Ms": 23.299999952316284,
+    "fps": 59.506695940824855,
+    "over50Ms": 6
+  },
+  "cpuRender": {
+    "samples": 35703,
+    "meanMs": 4.752432568772508,
+    "p95Ms": 8.399999976158142,
+    "p99Ms": 11.199999928474426
+  },
+  "initial": {
+    "width": 1280,
+    "height": 720,
+    "realVisitors": 2,
+    "localTestFigures": 0,
+    "drawFigures": 2,
+    "quality": "reference",
+    "scale": 1,
+    "gl": {
+      "vendor": "Google Inc. (Intel)",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004628) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "content": {
+      "regionId": "garden-echo-prototype",
+      "rulesHash": "a9145cb84f5fd60c7975c0bf1086728bb376bfe8086b774721887745206d0059",
+      "objects": [
+        "discovery",
+        "sentinel",
+        "trail-arch",
+        "monument-0",
+        "monument-1",
+        "monument-2",
+        "monument-3",
+        "monument-4",
+        "walk-plaza-0",
+        "walk-plaza-1",
+        "walk-plaza-2",
+        "walk-plaza-3",
+        "walk-plaza-4",
+        "walk-plaza-5",
+        "path-0",
+        "path-1",
+        "path-2",
+        "path-3",
+        "path-4",
+        "path-5",
+        "path-6",
+        "path-7",
+        "house-0",
+        "house-1",
+        "house-2",
+        "house-3",
+        "tree-0",
+        "tree-1",
+        "tree-2",
+        "tree-3",
+        "tree-4",
+        "tree-5",
+        "tree-6",
+        "tree-7",
+        "tree-8",
+        "tree-9",
+        "rock-0",
+        "rock-1",
+        "rock-2",
+        "rock-3",
+        "rock-4",
+        "rock-5",
+        "rock-6",
+        "rock-7",
+        "hub",
+        "flag-0",
+        "flag-2",
+        "flag-4",
+        "flag-6",
+        "banner-hub",
+        "banner-relic"
+      ],
+      "assets": {
+        "containers": 9,
+        "instances": 51,
+        "references": 51,
+        "loadRequests": 9,
+        "loadFailures": 0
+      },
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    "lastInput": {
+      "seq": -1,
+      "x": 0,
+      "z": 0,
+      "at": 0
+    },
+    "position": {
+      "x": -21.5,
+      "z": -29
+    },
+    "canonical": {
+      "x": -21.5,
+      "z": -29
+    },
+    "camera": {
+      "radius": 18,
+      "distance": 18,
+      "x": -21.5,
+      "z": -44.6136180606923,
+      "targetX": -21.5,
+      "targetZ": -29
+    }
+  },
+  "final": {
+    "width": 1280,
+    "height": 720,
+    "realVisitors": 2,
+    "localTestFigures": 0,
+    "drawFigures": 2,
+    "quality": "reference",
+    "scale": 1,
+    "gl": {
+      "vendor": "Google Inc. (Intel)",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00004628) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "content": {
+      "regionId": "garden-echo-prototype",
+      "rulesHash": "a9145cb84f5fd60c7975c0bf1086728bb376bfe8086b774721887745206d0059",
+      "objects": [
+        "discovery",
+        "sentinel",
+        "trail-arch",
+        "monument-0",
+        "monument-1",
+        "monument-2",
+        "monument-3",
+        "monument-4",
+        "walk-plaza-0",
+        "walk-plaza-1",
+        "walk-plaza-2",
+        "walk-plaza-3",
+        "walk-plaza-4",
+        "walk-plaza-5",
+        "path-0",
+        "path-1",
+        "path-2",
+        "path-3",
+        "path-4",
+        "path-5",
+        "path-6",
+        "path-7",
+        "house-0",
+        "house-1",
+        "house-2",
+        "house-3",
+        "tree-0",
+        "tree-1",
+        "tree-2",
+        "tree-3",
+        "tree-4",
+        "tree-5",
+        "tree-6",
+        "tree-7",
+        "tree-8",
+        "tree-9",
+        "rock-0",
+        "rock-1",
+        "rock-2",
+        "rock-3",
+        "rock-4",
+        "rock-5",
+        "rock-6",
+        "rock-7",
+        "hub",
+        "flag-0",
+        "flag-2",
+        "flag-4",
+        "flag-6",
+        "banner-hub",
+        "banner-relic"
+      ],
+      "assets": {
+        "containers": 9,
+        "instances": 51,
+        "references": 51,
+        "loadRequests": 9,
+        "loadFailures": 0
+      },
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    "lastInput": {
+      "seq": 846,
+      "x": 0,
+      "z": 0,
+      "at": 163189
+    },
+    "position": {
+      "x": -19,
+      "z": -29
+    },
+    "canonical": {
+      "x": -19,
+      "z": -29
+    },
+    "camera": {
+      "radius": 18,
+      "distance": 18,
+      "x": -19,
+      "z": -44.6136180606923,
+      "targetX": -19,
+      "targetZ": -29
+    }
+  },
+  "resolutionRange": {
+    "minWidth": 1280,
+    "minHeight": 720,
+    "maxWidth": 1280,
+    "maxHeight": 720
+  },
+  "maxRealVisitors": 2,
+  "requestedDurationMs": 600000,
+  "snapshots": [
+    {
+      "elapsedMs": 12.700000047683716,
+      "active": true,
+      "heapBytes": 53417454,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 10022,
+      "active": true,
+      "heapBytes": 43451897,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 20024.700000047684,
+      "active": true,
+      "heapBytes": 40747983,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 30038.899999976158,
+      "active": true,
+      "heapBytes": 33749677,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 40053.5,
+      "active": true,
+      "heapBytes": 48251427,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 50070.200000047684,
+      "active": true,
+      "heapBytes": 33355790,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 60086.10000002384,
+      "active": true,
+      "heapBytes": 45231988,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 70102.10000002384,
+      "active": true,
+      "heapBytes": 30250473,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 80118.39999997616,
+      "active": true,
+      "heapBytes": 42246047,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 90134.30000007153,
+      "active": true,
+      "heapBytes": 30636029,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 100150.30000007153,
+      "active": true,
+      "heapBytes": 44059761,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 110152.20000004768,
+      "active": true,
+      "heapBytes": 45502857,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 120170.70000004768,
+      "active": true,
+      "heapBytes": 35148943,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 130182.60000002384,
+      "active": true,
+      "heapBytes": 41260798,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 140198.39999997616,
+      "active": true,
+      "heapBytes": 29429604,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 150198.89999997616,
+      "active": true,
+      "heapBytes": 38084310,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 160215.20000004768,
+      "active": true,
+      "heapBytes": 45876355,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 170231.80000007153,
+      "active": true,
+      "heapBytes": 52293018,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 180246.20000004768,
+      "active": true,
+      "heapBytes": 52437102,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 190251.5,
+      "active": true,
+      "heapBytes": 52127446,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 200263.60000002384,
+      "active": true,
+      "heapBytes": 52845733,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 210279,
+      "active": true,
+      "heapBytes": 49038870,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 220284.5,
+      "active": true,
+      "heapBytes": 39781327,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 230296.80000007153,
+      "active": true,
+      "heapBytes": 34665797,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 240303.80000007153,
+      "active": true,
+      "heapBytes": 30929736,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 250312.89999997616,
+      "active": true,
+      "heapBytes": 54481519,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 260313.60000002384,
+      "active": true,
+      "heapBytes": 48602935,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 270333.3000000715,
+      "active": true,
+      "heapBytes": 39574674,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 280342.2000000477,
+      "active": true,
+      "heapBytes": 36336183,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 290344.5,
+      "active": true,
+      "heapBytes": 43638100,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 300360.3000000715,
+      "active": true,
+      "heapBytes": 40706683,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 310364,
+      "active": true,
+      "heapBytes": 35631915,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 320376.89999997616,
+      "active": true,
+      "heapBytes": 32730385,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 330390.10000002384,
+      "active": true,
+      "heapBytes": 29570399,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 340395.2000000477,
+      "active": true,
+      "heapBytes": 32174467,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 350406.5,
+      "active": true,
+      "heapBytes": 55638765,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 360422.89999997616,
+      "active": true,
+      "heapBytes": 52343199,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 370437.3000000715,
+      "active": true,
+      "heapBytes": 31709083,
+      "resources": {
+        "meshes": 206,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 59,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 380439.7000000477,
+      "active": true,
+      "heapBytes": 30665281,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 390453.8000000715,
+      "active": true,
+      "heapBytes": 55002124,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 400468.3000000715,
+      "active": true,
+      "heapBytes": 33664848,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 410468.8000000715,
+      "active": true,
+      "heapBytes": 30327467,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 420469,
+      "active": true,
+      "heapBytes": 30043036,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 430485,
+      "active": true,
+      "heapBytes": 53769011,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 440485.7000000477,
+      "active": true,
+      "heapBytes": 50744353,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 450500.60000002384,
+      "active": true,
+      "heapBytes": 37920851,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 460515.7000000477,
+      "active": true,
+      "heapBytes": 34830334,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 470516.60000002384,
+      "active": true,
+      "heapBytes": 41233645,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 480534.8000000715,
+      "active": true,
+      "heapBytes": 38002507,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 490548.3000000715,
+      "active": true,
+      "heapBytes": 31761889,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 500564.7000000477,
+      "active": true,
+      "heapBytes": 55487751,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 510580.2000000477,
+      "active": true,
+      "heapBytes": 35500330,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 520596.89999997616,
+      "active": true,
+      "heapBytes": 32311382,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 530600.6000000238,
+      "active": true,
+      "heapBytes": 55858844,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 540611.6000000238,
+      "active": true,
+      "heapBytes": 51361785,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 550614.8000000715,
+      "active": true,
+      "heapBytes": 47086143,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 560627.8000000715,
+      "active": true,
+      "heapBytes": 42768271,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 570645.7000000477,
+      "active": true,
+      "heapBytes": 40223424,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 580660.1000000238,
+      "active": true,
+      "heapBytes": 36303677,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    },
+    {
+      "elapsedMs": 590675.6000000238,
+      "active": true,
+      "heapBytes": 32888388,
+      "resources": {
+        "meshes": 228,
+        "materials": 49,
+        "textures": 1,
+        "geometries": 80,
+        "transformNodes": 51,
+        "observers": {
+          "pointer": 2,
+          "beforeRender": 0,
+          "sceneDispose": 10,
+          "contextRestored": 10,
+          "telemetry": 1
+        }
+      }
+    }
+  ],
+  "connection": {
+    "roomId": "6IB_e4LPY",
+    "online": true,
+    "rttMs": 10.600000023841858
+  },
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+  "viewport": {
+    "width": 989,
+    "height": 572,
+    "dpr": 1
+  },
+  "bundle": "/assets/index-cnGsZjqN.js",
+  "jsHeap": {
+    "usedBytes": 54834108,
+    "totalBytes": 95610928,
+    "limitBytes": 4251189248,
+    "scope": "Heap JavaScript informado pelo navegador; não mede GPU, processo total ou RAM do sistema."
+  },
+  "conditions": "Somente frames com documento visível e foco são incluídos. Intervalo entre frames é tempo de agendamento, CPU render é medido em torno de scene.render; nenhum mede tempo de GPU diretamente. Figuras locais extras são teste gráfico, sem simular jogadores de rede."
+}

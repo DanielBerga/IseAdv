@@ -1,0 +1,62 @@
+{
+  "original": true,
+  "source": "scripts/create-night-content.mjs",
+  "reference": "content/reference/direction-d.png (fornecida pelo usuário)",
+  "assets": [
+    {
+      "name": "house",
+      "triangles": 100,
+      "materials": 5,
+      "bytes": 9856
+    },
+    {
+      "name": "arch",
+      "triangles": 168,
+      "materials": 2,
+      "bytes": 11824
+    },
+    {
+      "name": "tree",
+      "triangles": 808,
+      "materials": 3,
+      "bytes": 24376
+    },
+    {
+      "name": "rock",
+      "triangles": 100,
+      "materials": 1,
+      "bytes": 3816
+    },
+    {
+      "name": "relic",
+      "triangles": 1298,
+      "materials": 4,
+      "bytes": 37536
+    },
+    {
+      "name": "beacon",
+      "triangles": 376,
+      "materials": 4,
+      "bytes": 14808
+    },
+    {
+      "name": "sentinel",
+      "triangles": 840,
+      "materials": 5,
+      "bytes": 28660
+    },
+    {
+      "name": "banner",
+      "triangles": 64,
+      "materials": 2,
+      "bytes": 4820
+    },
+    {
+      "name": "paving",
+      "triangles": 24,
+      "materials": 2,
+      "bytes": 3196
+    }
+  ],
+  "objects": 57
+}

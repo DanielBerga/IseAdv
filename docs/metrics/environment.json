@@ -1,0 +1,12 @@
+{
+  "capturedDateLocal": "2026-10-27",
+  "timezone": "America/Sao_Paulo",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-1235U",
+  "gpu": "Intel(R) UHD Graphics",
+  "totalPhysicalMemoryReportedBytes": 8301043712,
+  "windows": { "caption": "Microsoft Windows 11 Home Single Language", "version": "10.0.26200", "build": "26200" },
+  "source": "Win32_Processor.Name, Win32_ComputerSystem.TotalPhysicalMemory, Win32_VideoController.Name e Win32_OperatingSystem.Caption/Version/BuildNumber via CIM; sem identificadores pessoais ou números de série.",
+  "conditions": "Navegador integrado do Codex, renderer ANGLE Intel UHD/D3D11, build compilado cliente e servidor no mesmo notebook. Dev pré-existente do usuário em 2567/5173 preservado; cópia de medição em 2568/5174. GPU compartilha a RAM, não é memória adicional. Não foi medido consumo total de sistema nem pico de GPU/processos.",
+  "protocolCombined": "Harness Node com servidor e bots no mesmo processo. Dados de memória são snapshots do conjunto, não pico nem servidor isolado.",
+  "protocolSeparated": "Servidor compilado em outro processo no mesmo host, em loopback. Duas abas de produção permaneceram abertas, uma com teste de 30 figuras/qualidade baixa. Memória/CPU reportadas pelo harness separado pertencem aos SDKs bots. Não representa teste entre máquinas ou internet."
+}

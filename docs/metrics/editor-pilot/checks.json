@@ -1,0 +1,56 @@
+{
+  "capturedAt": "2026-10-28T16:01:13.148Z",
+  "typecheck": {
+    "passed": true,
+    "command": "npm.cmd run typecheck"
+  },
+  "build": {
+    "passed": true,
+    "command": "npm.cmd run build",
+    "warning": "existing main chunk >500 kB",
+    "mainChunkKiB": 1587.94
+  },
+  "tests": {
+    "passed": 26,
+    "failed": 0,
+    "runnerDurationMs": 14611.1166,
+    "command": "npm.cmd test",
+    "log": "artifacts/editor-install/final-tests.log"
+  },
+  "adapterTests": 4,
+  "baselineSha256": "c847172fdc57738c19f849d8dd43cbe1c4c706fac4c89e9872df295e0a47ff31",
+  "sourceSha256": "02485196146c00ede6f111cb71a1a74a6e26cdbb78d4f9c928d7145749d719ce",
+  "regionRevision": "fe9708d27f52a85598ea98c4cb4fdb284a4e50bf8a95d8ee0a816562a86d9b39",
+  "repeatedApply": "no-op observed",
+  "newSession": "avaliacao-01: prepare, preview and apply observed without changes",
+  "conflict": "actual disposable JSON file manually changed after applying; export/revert rejected and file preserved by tests",
+  "revert": "dry-run on actual map; file write tested on disposable copy; demo remains applied",
+  "browser": {
+    "production": true,
+    "serverPort": 2582,
+    "clientPort": 5182,
+    "room": "kR8wE7ZJD",
+    "sessions": [
+      "5uQAoydNN",
+      "58ll5cuj0"
+    ],
+    "renderedVisitors": 2,
+    "contentLoaded": true,
+    "collision": {
+      "x": 7.25,
+      "z": 3.5,
+      "computedUsefulEdgeZ": 3.62,
+      "additionalPressMs": 800
+    },
+    "oldClientRejected": true,
+    "leaveObserved": true
+  },
+  "timing": {
+    "reopenNewWindowObservedSeconds": 6.419,
+    "saveFileObservedSeconds": 0.573,
+    "scope": "automation observation overhead included"
+  },
+  "newFpsBenchmark": false,
+  "windowsFocusTestProven": false,
+  "editorAdoptedByUser": false
+}

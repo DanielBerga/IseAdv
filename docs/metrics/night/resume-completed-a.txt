@@ -1,0 +1,57 @@
+- banner:
+  - paragraph: EXPEDIÇÃO LOCAL · PROTÓTIPO
+  - heading "ISEKAI ADVENTURES" [level=1]
+  - button "Diagnóstico"
+- main:
+  - region "Acesso de visitante":
+    - heading "Jardim do Eco" [level=2]
+    - text: Destino
+    - combobox "Destino":
+      - option "Protótipo de aventura" [selected]
+      - option "Área técnica preservada"
+    - paragraph: Entre como visitante. Descubra o Eco, supere a sentinela e volte ao átrio.
+    - generic: Apelido provisório
+    - textbox "Apelido provisório" [disabled]:
+      - /placeholder: Seu apelido
+      - text: Retomada A
+    - generic: Sala específica (opcional)
+    - textbox "Sala específica (opcional)" [disabled]:
+      - /placeholder: ID da sala de outra janela
+    - generic: Chave de acesso (se solicitada)
+    - textbox "Chave de acesso (se solicitada)" [disabled]:
+      - /placeholder: Vazio para teste local aberto
+    - button "Entrar na região" [disabled]
+    - button "Sair da região"
+    - generic "Teste de conexão"
+    - status: Reconectado · mesma sessão restaurada
+    - term: Sala
+    - definition: 9S6M7XLHM
+    - term: Sua sessão
+    - definition: jxxrjOZei
+    - heading "Visitantes 2" [level=3]
+    - list "Visitantes na sala":
+      - listitem: Retomada A (você · claro) · jxxrjOZei
+      - listitem: Retomada B · ZnUlUti4m
+    - heading "Entrada e saída" [level=3]
+    - list "Eventos de presença":
+      - listitem: Retomada B entrou (ZnUlUti4m).
+      - listitem: Retomada A entrou (jxxrjOZei).
+    - heading "Chat da sala" [level=3]
+    - paragraph: 51 objetos GLB/glTF de teste carregados.
+    - list "Mensagens da sala"
+    - generic: Mensagem
+    - textbox "Mensagem":
+      - /placeholder: Converse com a sala
+    - button "Enviar"
+  - region "Visualização da região":
+    - generic "Região 3D com personagens provisórios" [active]
+    - generic: 2 personagens na cena
+    - strong: Expedição concluída! O Eco permanece com você até encerrar esta sessão.
+    - paragraph: "Farol do átrio: sudoeste (estandarte azul)"
+    - generic: "Vida 100/100 · Espaço: dash pronto · F: Eco pronto · Retornos seguros: 1"
+    - paragraph
+    - status: Expedição concluída! Você descobriu o Eco, superou a sentinela e voltou ao átrio.
+    - paragraph:
+      - text: WASD para mover · Arraste para girar · Roda para aproximar
+      - text: "Clique na cena para jogar · Espaço: dash · E: interagir · F: poder"
+- contentinfo: Protótipo experimental original · Direção D como referência · Progresso apenas nesta sessão.

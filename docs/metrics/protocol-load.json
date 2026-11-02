@@ -1,0 +1,119 @@
+{
+  "capturedAt": "2026-10-27T04:02:03.004Z",
+  "node": "v24.19.0",
+  "platform": "win32",
+  "endpoint": "loopback, porta dinâmica",
+  "results": [
+    {
+      "clients": 10,
+      "roomId": "uGlJA5KNS",
+      "durationMs": 10420.2471,
+      "rtt": {
+        "samples": 190,
+        "meanMs": 1.4291421052631257,
+        "p95Ms": 4.170600000000377,
+        "p99Ms": 4.5505999999995765
+      },
+      "pingTimeouts": 0,
+      "canonicalSnapshotsEqual": true,
+      "memoryBefore": {
+        "rss": 108032000,
+        "heapTotal": 38699008,
+        "heapUsed": 23594808,
+        "external": 7574742,
+        "arrayBuffers": 3489819
+      },
+      "memoryAfter": {
+        "rss": 75489280,
+        "heapTotal": 61911040,
+        "heapUsed": 35149632,
+        "external": 8325443,
+        "arrayBuffers": 3978312
+      },
+      "eventLoopMs": {
+        "mean": 15.76675331107739,
+        "p95": 18.104319,
+        "max": 38.109183
+      },
+      "cpuMs": {
+        "user": 484,
+        "system": 78
+      },
+      "scope": "Processo combinado: servidor + SDKs bots no mesmo processo. Sem renderização. Não é FPS nem memória isolada do servidor."
+    },
+    {
+      "clients": 20,
+      "roomId": "ZY5zyKevM",
+      "durationMs": 10408.3752,
+      "rtt": {
+        "samples": 380,
+        "meanMs": 1.2346628947368836,
+        "p95Ms": 2.5960999999988417,
+        "p99Ms": 3.4778000000005704
+      },
+      "pingTimeouts": 0,
+      "canonicalSnapshotsEqual": true,
+      "memoryBefore": {
+        "rss": 78958592,
+        "heapTotal": 61911040,
+        "heapUsed": 35655136,
+        "external": 8325633,
+        "arrayBuffers": 3978502
+      },
+      "memoryAfter": {
+        "rss": 83587072,
+        "heapTotal": 30191616,
+        "heapUsed": 27069824,
+        "external": 8339417,
+        "arrayBuffers": 3992286
+      },
+      "eventLoopMs": {
+        "mean": 15.582221817091455,
+        "p95": 17.793023,
+        "max": 21.053439
+      },
+      "cpuMs": {
+        "user": 515,
+        "system": 157
+      },
+      "scope": "Processo combinado: servidor + SDKs bots no mesmo processo. Sem renderização. Não é FPS nem memória isolada do servidor."
+    },
+    {
+      "clients": 30,
+      "roomId": "eQoLi4JqD",
+      "durationMs": 10407.6881,
+      "rtt": {
+        "samples": 570,
+        "meanMs": 1.6612543859649713,
+        "p95Ms": 3.2692000000024564,
+        "p99Ms": 4.348300000005111
+      },
+      "pingTimeouts": 0,
+      "canonicalSnapshotsEqual": true,
+      "memoryBefore": {
+        "rss": 84086784,
+        "heapTotal": 30453760,
+        "heapUsed": 26819944,
+        "external": 8339797,
+        "arrayBuffers": 3988633
+      },
+      "memoryAfter": {
+        "rss": 93446144,
+        "heapTotal": 39628800,
+        "heapUsed": 31915432,
+        "external": 8749115,
+        "arrayBuffers": 4401984
+      },
+      "eventLoopMs": {
+        "mean": 15.652403740573153,
+        "p95": 18.235391,
+        "max": 25.690111
+      },
+      "cpuMs": {
+        "user": 1250,
+        "system": 422
+      },
+      "scope": "Processo combinado: servidor + SDKs bots no mesmo processo. Sem renderização. Não é FPS nem memória isolada do servidor."
+    }
+  ]
+}

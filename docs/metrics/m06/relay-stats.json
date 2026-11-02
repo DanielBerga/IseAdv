@@ -1,0 +1,98 @@
+[
+  {
+    "profile": {
+      "port": 3580,
+      "addedRttMs": 0,
+      "jitterPerDirectionMs": 0,
+      "seed": 6006
+    },
+    "stats": {
+      "connections": 3,
+      "bytesUp": 7108,
+      "bytesDown": 11391,
+      "chunksUp": 240,
+      "chunksDown": 654,
+      "maxQueuedBytes": 696
+    }
+  },
+  {
+    "profile": {
+      "port": 3581,
+      "addedRttMs": 50,
+      "jitterPerDirectionMs": 0,
+      "seed": 6006
+    },
+    "stats": {
+      "connections": 3,
+      "bytesUp": 4892,
+      "bytesDown": 2574,
+      "chunksUp": 100,
+      "chunksDown": 85,
+      "maxQueuedBytes": 696
+    }
+  },
+  {
+    "profile": {
+      "port": 3582,
+      "addedRttMs": 100,
+      "jitterPerDirectionMs": 0,
+      "seed": 6006
+    },
+    "stats": {
+      "connections": 3,
+      "bytesUp": 4892,
+      "bytesDown": 2649,
+      "chunksUp": 100,
+      "chunksDown": 87,
+      "maxQueuedBytes": 696
+    }
+  },
+  {
+    "profile": {
+      "port": 3583,
+      "addedRttMs": 150,
+      "jitterPerDirectionMs": 0,
+      "seed": 6006
+    },
+    "stats": {
+      "connections": 34,
+      "bytesUp": 6763264,
+      "bytesDown": 78109540,
+      "chunksUp": 163811,
+      "chunksDown": 164761,
+      "maxQueuedBytes": 1103
+    }
+  },
+  {
+    "profile": {
+      "port": 3584,
+      "addedRttMs": 250,
+      "jitterPerDirectionMs": 0,
+      "seed": 6006
+    },
+    "stats": {
+      "connections": 3,
+      "bytesUp": 4988,
+      "bytesDown": 2720,
+      "chunksUp": 99,
+      "chunksDown": 87,
+      "maxQueuedBytes": 696
+    }
+  },
+  {
+    "profile": {
+      "port": 3585,
+      "addedRttMs": 150,
+      "jitterPerDirectionMs": 15,
+      "seed": 6006
+    },
+    "stats": {
+      "connections": 3,
+      "bytesUp": 5714,
+      "bytesDown": 3150,
+      "chunksUp": 161,
+      "chunksDown": 148,
+      "maxQueuedBytes": 696
+    }
+  }
+]

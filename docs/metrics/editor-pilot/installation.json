@@ -1,0 +1,46 @@
+{
+  "version": "5.5.2",
+  "officialPage": "https://editor.babylonjs.com/download",
+  "url": "https://babylonjs-editor.fra1.cdn.digitaloceanspaces.com/updates/BabylonJS%20Editor%20Setup%205.5.2.exe",
+  "bytes": 300553600,
+  "sha512": "7CdWEpYw9/TvaAPjedbWfuFBHWRRwP9ObURxgM/f+unMsQIq/aY3bxuJEdHZ8tcTf9ZFjhQGKRAOnWLR01CKrA==",
+  "signatureStatus": "Valid",
+  "signer": "CN=Cesharpe, O=Cesharpe, L=Meudon, C=FR",
+  "downloadSeconds": 11.1531662,
+  "capturedAt": "2026-10-28T14:44:28.3167598Z",
+  "installed": true,
+  "installedPath": "C:/Users/vaniv/AppData/Local/Programs/BabylonJS Editor/BabylonJS Editor.exe",
+  "method": "official installer /S /currentuser",
+  "installerPath": "artifacts/editor-install/BabylonJS-Editor-Setup-5.5.2.exe",
+  "manifestPath": "artifacts/editor-install/latest.yml",
+  "installerExitCode": null,
+  "installationSeconds": null,
+  "launch": {
+    "completed": true,
+    "observedWindow": true,
+    "toolResult": "Computer Use app approval timed out",
+    "callSeconds": 300.1073,
+    "userActionRequested": true,
+    "resolvedByUser": true
+  },
+  "pilot": {
+    "savedProject": true,
+    "reopenedAndVerified": true,
+    "adapterImplemented": true,
+    "sourcePatched": true,
+    "scene": "pilots/editor-m13/project/assets/example.scene",
+    "userActions": [
+      "abrir aplicativo após timeout",
+      "arrastar GLB do Assets Browser para Preview"
+    ],
+    "agentActions": [
+      "criar projeto Vanilla isolado",
+      "propriedades/IDs",
+      "remover vínculo de script",
+      "salvar",
+      "fechar/reabrir",
+      "extrair/validar/aplicar patch",
+      "duas sessões compiladas reais"
+    ]
+  }
+}
