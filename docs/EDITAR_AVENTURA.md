@@ -23,7 +23,7 @@ No painel **Graph** (à direita do Editor), expanda a lista de objetos e selecio
 | Categoria | Raízes `isekai:<id>` | O que pode editar no Inspector | O que acontece ao aplicar |
 | :--- | :--- | :--- | :--- |
 | **Decorações** | `isekai:tree-0..9`, `isekai:rock-0..7`, `isekai:walk-plaza-0..5`, `isekai:path-0..7`, `isekai:flag-0..6`, `isekai:monument-0..4`, `isekai:banner-hub`, `isekai:banner-relic` | `Position` (`X`, `Y`, `Z`), `Rotation Y` e `Scaling` (`> 0`) | Atualiza `transform` visual no JSON (`100` unidades do Editor = `1` metro no jogo). |
-| **Obstáculos com colisor AABB** | `isekai:house-0..3` (casas), `isekai:trail-arch` (arcada da trilha) | Apenas `Position X` e `Position Z` (manter `Position Y = 0`, `Rotation Y = 0` e `Scaling` original) | Move o modelo visual **e** carrega automaticamente os colisores vinculados (`house-body-0..3` ou as duas colunas `arch-left` e `arch-right`, mantendo o vão central livre). |
+| **Obstáculos com colisor AABB** | `isekai:house-0..3` (casas), `isekai:trail-arch` (arcada da trilha) e itens adicionados | `Position X/Z` e `Rotation Y` em múltiplos de `90°` (`0°`, `±90°`, `180°`); manter `Position Y = 0` e `Scaling` original | Move o modelo visual **e** rotaciona/reposiciona automaticamente os colisores AABB vinculados (`*-body` ou colunas `*-left`/`*-right`, trocando `width`/`depth` quando em `±90°`). |
 | **Entidades interativas da aventura** | `isekai:hub` (Farol do Átrio), `isekai:discovery` (Relicário de Eco), `isekai:sentinel` (Sentinela) | `Position X` e `Position Z` no piso (`Position Y = 0`), `Rotation Y` e `Scaling` | Atualiza a posição visual **e** o ponto lógico autoritativo no servidor (alcance de interação de `3 m`, alcance de combate de `11 m` e retorno seguro do farol em `z - 3 m`). |
 
 ### Nós que NÃO devem ser editados diretamente
@@ -82,6 +82,18 @@ Para desfazer a última aplicação da região selecionada:
 
 ---
 
+## 6. Adicionar, duplicar ou remover objetos (M4A)
+
+Com o **BabylonJS Editor fechado** e sem alterações pendentes na cena:
+
+1. No **`ISEKAI-Painel.exe`**, preencha a barra de composição (`Tipo`, `X (m)`, `Z (m)` e `ID`):
+   - **`Adicionar em X,Z`:** cria o objeto no JSON e regenera a cena para a região selecionada. No **Jardim do Eco**, `house` já inclui seu colisor vinculado (`<id>-body`) e `arch` já inclui as duas colunas (`<id>-left` / `<id>-right`).
+   - **`Duplicar ID p/ X,Z`:** copia um objeto existente (ex.: `house-0` ou `tree-0`) para a nova posição, clonando colisores vinculados com IDs únicos.
+   - **`Remover ID`:** remove o objeto visual e seus colisores vinculados (os três pontos essenciais `hub`, `discovery` e `sentinel`, bem como colisores avulsos pertencentes a uma casa/arcada, são protegidos contra remoção parcial).
+2. Clique em **`Reiniciar jogo`** se o servidor já estiver rodando para aplicar ao vivo, ou em **`Abrir no Editor`** para continuar ajustando visualmente.
+
+---
+
 ## Equivalentes em linha de comando (opcional)
 
 Todos os botões do painel usam os comandos abaixo no PowerShell:
@@ -92,6 +104,9 @@ npm.cmd run world:preview -- --region adventure
 npm.cmd run world:apply -- --region adventure
 npm.cmd run world:status -- --region adventure
 npm.cmd run world:undo -- --region adventure
+npm.cmd run world:add -- --region adventure tree 10 -20
+npm.cmd run world:duplicate -- --region adventure house-0 20 0
+npm.cmd run world:remove -- --region adventure tree-a1b2c3d4
 # Regenerar explicitamente a cena a partir do JSON (arquivando a cena anterior):
 npm.cmd run world:edit -- --region adventure --from-source
 ```

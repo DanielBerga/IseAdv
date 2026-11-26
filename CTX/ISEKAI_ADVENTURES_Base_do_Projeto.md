@@ -40,14 +40,15 @@ AdventureQuest Worlds é referência de acessibilidade e comunidade duradoura, s
 
 ## Raças, chegada ao mundo e profissões
 
-- Raças são escolhidas pelo jogador, não sorteadas.
-- Raças mais raras podem ser desbloqueadas por conteúdo in-game.
-- Haverá vantagens em manter mais de um personagem na conta, incentivando novos personagens com as raças desbloqueadas. Benefícios, compartilhamento entre personagens e alcance dos desbloqueios ainda serão detalhados.
-- Cada grupo de raças começa em uma região própria, com introdução focada em mecânicas diferentes.
-- Após as primeiras missões, os percursos convergem para uma cidade central.
-- O mundo terá diversas profissões nas quais o jogador pode se especializar.
-- A composição dos grupos de raças, suas regiões e mecânicas introdutórias não está detalhada neste documento; não inventar essas associações.
-- Lista de profissões, limites de especialização e vínculos com a economia ainda serão definidos.
+- Cosmogonia e mapa macro canônicos detalhados em [docs/WORLDBUILDING.md](../docs/WORLDBUILDING.md) (`Convergência dos Ecos`, sem Faróis de Eco — chegada direta pelos **Portais de Convergência**).
+- Raças são escolhidas pelo jogador, não sorteadas: **5 raças iniciais jogáveis** (`Humano`, `Celestino`, `Bestial`, `Ogro`, `Anão`) e **1 Raça Rara desbloqueável** (`Draconiano`, liberada para toda a conta após pelo menos 1 personagem concluir a etapa 4). Regiões exclusivas de despertar ficam reservadas para raças **Únicas ou acima** no futuro.
+- Manter múltiplos personagens que concluem a etapa 4 eleva a **Ressonância da Conta** (`resonanceLevel`, exibida na interface da conta; efeitos numéricos de combate permanecem adiados para etapa futura).
+- O primeiro continente (**Continente dos Ecos**) é um gigantesco continente terrestre com **8 territórios** (**Convergenia** no centro + **7 grandes regiões** com biomas extremamente destoantes e grandes distâncias entre centros para eventos, monumentos, segredos e uso incentivado de **montarias**), enfrentando a ameaça crescente dos **Ecos Corrompidos** vazando da colisão:
+  - **Núcleo contínuo inicial (`content/regions/continent.json`):** **Convergenia** (`0, 0`) + **Planalto da Alvorada** (`Humano`, `Celestino` · NE, foco em Dash e Poder Espiritual à distância), **Mata das Feras e Espíritos** (`Bestial`, `Draconiano` · NW, foco em mobilidade, perseguição e golpes rápidos) e **Bastilha da Forja e Cânions** (`Ogro`, `Anão` · S/SE, foco em impacto corpo a corpo e leitura de área/defesa).
+  - **Grandes regiões externas (planejadas para os próximos marcos):** **Salina dos Espelhos e Miragens** (Oeste/SW), **Bosques Micóticos de Umbria** (Extremo NW), **Geleira do Relógio Parado** (Extremo NE) e **Cicatriz da Colisão** (Extremo SE, endgame do continente).
+- `Jardim do Eco` é mantido apenas como região técnica de testes nesta fase e não fará parte do mapa definitivo do jogo final.
+- O mundo terá diversas profissões nas quais o jogador pode se especializar a partir de **Convergenia**.
+- Lista de profissões, recursos por região, limites de especialização e vínculos com a economia serão definidos futuramente.
 
 ## Combate
 

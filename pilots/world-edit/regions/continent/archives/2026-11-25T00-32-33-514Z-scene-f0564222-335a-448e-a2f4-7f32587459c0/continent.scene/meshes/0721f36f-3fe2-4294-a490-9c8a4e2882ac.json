@@ -1,0 +1,109 @@
+{
+  "meshes": [
+    {
+      "name": "isekai:forest-tree-1",
+      "id": "0721f36f-3fe2-4294-a490-9c8a4e2882ac",
+      "uniqueId": 7842399469538,
+      "type": "Mesh",
+      "position": [
+        -3600,
+        509.99999999999994,
+        3800
+      ],
+      "rotationQuaternion": [
+        0,
+        0.5646424733950354,
+        0,
+        0.8253356149096783
+      ],
+      "scaling": [
+        114.99999999999999,
+        125,
+        114.99999999999999
+      ],
+      "localMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "isEnabled": true,
+      "isVisible": true,
+      "infiniteDistance": false,
+      "pickable": true,
+      "receiveShadows": true,
+      "billboardMode": 0,
+      "visibility": 1,
+      "alwaysSelectAsActiveMesh": false,
+      "checkCollisions": false,
+      "ellipsoid": [
+        0.5,
+        1,
+        0.5
+      ],
+      "ellipsoidOffset": [
+        0,
+        0,
+        0
+      ],
+      "doNotSyncBoundingInfo": false,
+      "isBlocker": false,
+      "sideOrientation": 1,
+      "isUnIndexed": false,
+      "materialId": "default material",
+      "metadata": {
+        "scripts": []
+      },
+      "instances": [],
+      "animations": [],
+      "ranges": [],
+      "layerMask": 268435455,
+      "alphaIndex": 1.7976931348623157e+308,
+      "hasVertexAlpha": false,
+      "overlayAlpha": 1,
+      "overlayColor": [
+        0,
+        0,
+        0
+      ],
+      "applyFog": true
+    }
+  ],
+  "transformNodes": [],
+  "cameras": [],
+  "lights": [],
+  "materials": [],
+  "metadata": {
+    "scripts": []
+  },
+  "basePoseMatrix": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+  ]
+}

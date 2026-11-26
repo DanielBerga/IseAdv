@@ -1,4 +1,4 @@
-import { MOVEMENT, movePosition, type MoveInput, type RegionDefinition } from './index.js';
+import { CONTINENT_SPEED_TIERS, MOVEMENT, movePosition, type MoveInput, type RegionDefinition } from './index.js';
 export interface AdventureTuning {
   dashDistance: number; dashCooldownMs: number; powerRange: number; powerCooldownMs: number;
   maxHP: number; enemyHP: number; powerDamage: number; attackDamage: number;
@@ -20,7 +20,8 @@ export function movementStep(position: { x: number; z: number }, input: MoveInpu
     const length = Math.hypot(input.x, input.z);
     return movePosition(position, { x: input.x / length, z: input.z / length }, region.adventure.tuning.dashDistance / MOVEMENT.speed, region);
   }
-  return movePosition(position, input, MOVEMENT.stepMs / 1000, region);
+  const mult = region.id === 'echoes-continent' && input.speed && (CONTINENT_SPEED_TIERS as readonly number[]).includes(input.speed) ? input.speed : 1;
+  return movePosition(position, input, (MOVEMENT.stepMs / 1000) * mult, region);
 }
 export function lineClear(from: { x: number; z: number }, to: { x: number; z: number }, region: RegionDefinition) {
   // Segmento/AABB no plano, sem confiar em raycast do cliente.

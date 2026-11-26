@@ -5,6 +5,7 @@ import { homedir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { randomUUID } from 'node:crypto';
 import { WorldWorkspace, type RegionKey } from './world-workspace.ts';
+import { ADVENTURE_ADD_KINDS, type AddObjectKind } from './world-edit.ts';
 
 function assertEditorClosed() {
   if (process.platform !== 'win32') throw new Error('A abertura segura M2/M3 foi validada no Windows. Preparação em outro SO ainda não suportada.');
@@ -19,7 +20,7 @@ function option(name: string): string | undefined {
   for (let i = 0; i < args.length; i++) {
     if (args[i] === name) {
       const val = args[i + 1];
-      if (!val || val.startsWith('--')) throw new Error(`Informe o valor de ${name} (technical ou adventure)`);
+      if (!val || val.startsWith('--')) throw new Error(`Informe o valor de ${name} (technical, adventure ou continent)`);
       args.splice(i, 2);
       return val;
     }
@@ -63,10 +64,10 @@ try {
   else if (command === 'apply' && !args.length && !fromSource && !noOpen && !dryRun) result = await workspace.apply();
   else if (command === 'status' && !args.length) result = workspace.status();
   else if (command === 'undo' && args.length <= 1 && !fromSource && !noOpen) result = await workspace.undo(args[0], dryRun);
-  else if (command === 'add' && args.length === 3 && ['box', 'marker'].includes(args[0]!) && !fromSource && !noOpen) result = await workspace.author({ kind: args[0] as 'box' | 'marker', id: `${args[0]}-${randomUUID().slice(0, 8)}`, x: coordinate(args[1]), z: coordinate(args[2]) }, dryRun);
+  else if (command === 'add' && args.length === 3 && (['box', 'marker', ...ADVENTURE_ADD_KINDS] as readonly string[]).includes(args[0]!) && !fromSource && !noOpen) result = await workspace.author({ kind: args[0] as AddObjectKind, id: `${args[0]}-${randomUUID().slice(0, 8)}`, x: coordinate(args[1]), z: coordinate(args[2]) }, dryRun);
   else if (command === 'duplicate' && args.length === 3 && !fromSource && !noOpen) result = await workspace.author({ kind: 'duplicate', id: args[0]!, newId: `copy-${randomUUID().slice(0, 8)}`, x: coordinate(args[1]), z: coordinate(args[2]) }, dryRun);
   else if (command === 'remove' && args.length === 1 && !fromSource && !noOpen) result = await workspace.author({ kind: 'remove', id: args[0]! }, dryRun);
-  else throw new Error('Comandos: world:edit | world:preview | world:apply | world:status | world:undo [-- --region technical|adventure] [--dry-run] | world:add -- box|marker X Z | world:duplicate -- ID X Z | world:remove -- ID [--dry-run]');
+  else throw new Error(`Comandos: world:edit | world:preview | world:apply | world:status | world:undo [-- --region technical|adventure|continent] [--dry-run] | world:add -- box|marker|${ADVENTURE_ADD_KINDS.join('|')} X Z | world:duplicate -- ID X Z | world:remove -- ID [--dry-run]`);
   const measurement = { elapsedMs: performance.now() - started, memoryBytes: process.memoryUsage(), scope: 'Processo curto deste comando de autoria; não é memória do Editor, navegador ou orçamento do jogo.' };
   if (jsonOnly) console.info(JSON.stringify({ result, measurement }, null, 2));
   else {

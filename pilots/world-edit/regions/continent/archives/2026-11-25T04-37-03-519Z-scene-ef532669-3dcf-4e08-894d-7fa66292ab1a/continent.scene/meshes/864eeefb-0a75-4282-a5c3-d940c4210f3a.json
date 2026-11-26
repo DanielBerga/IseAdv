@@ -1,0 +1,109 @@
+{
+  "meshes": [
+    {
+      "name": "isekai:dawn-rock-0",
+      "id": "864eeefb-0a75-4282-a5c3-d940c4210f3a",
+      "uniqueId": 147673575000693,
+      "type": "Mesh",
+      "position": [
+        7800,
+        940,
+        2400
+      ],
+      "rotationQuaternion": [
+        0,
+        0.19866933079506122,
+        0,
+        0.9800665778412416
+      ],
+      "scaling": [
+        120,
+        120,
+        120
+      ],
+      "localMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "isEnabled": true,
+      "isVisible": true,
+      "infiniteDistance": false,
+      "pickable": true,
+      "receiveShadows": true,
+      "billboardMode": 0,
+      "visibility": 1,
+      "alwaysSelectAsActiveMesh": false,
+      "checkCollisions": false,
+      "ellipsoid": [
+        0.5,
+        1,
+        0.5
+      ],
+      "ellipsoidOffset": [
+        0,
+        0,
+        0
+      ],
+      "doNotSyncBoundingInfo": false,
+      "isBlocker": false,
+      "sideOrientation": 1,
+      "isUnIndexed": false,
+      "materialId": "default material",
+      "metadata": {
+        "scripts": []
+      },
+      "instances": [],
+      "animations": [],
+      "ranges": [],
+      "layerMask": 268435455,
+      "alphaIndex": 1.7976931348623157e+308,
+      "hasVertexAlpha": false,
+      "overlayAlpha": 1,
+      "overlayColor": [
+        0,
+        0,
+        0
+      ],
+      "applyFog": true
+    }
+  ],
+  "transformNodes": [],
+  "cameras": [],
+  "lights": [],
+  "materials": [],
+  "metadata": {
+    "scripts": []
+  },
+  "basePoseMatrix": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+  ]
+}

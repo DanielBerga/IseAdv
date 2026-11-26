@@ -7,11 +7,11 @@
     <title>ISEKAI ADVENTURES · Expedição local</title>
   </head>
   <body>
-    <header><p class="eyebrow">EXPEDIÇÃO LOCAL · PROTÓTIPO</p><h1>ISEKAI ADVENTURES</h1><button id="toggle-diagnostics" type="button">Diagnóstico</button></header>
+    <header><p class="eyebrow">EXPEDIÇÃO LOCAL · PROTÓTIPO</p><h1>ISEKAI ADVENTURES</h1><div class="header-actions"><a class="nav-link" href="/play.html">Interface do Jogador</a><button id="toggle-diagnostics" type="button">Diagnóstico</button></div></header>
     <main>
       <section class="panel" aria-label="Acesso de visitante">
         <h2 id="region-title">Jardim do Eco</h2>
-        <label for="region-select">Destino</label><select id="region-select"><option value="adventure">Protótipo de aventura</option><option value="technical">Área técnica preservada</option></select>
+        <label for="region-select">Destino</label><select id="region-select"><option value="continent">Continente dos Ecos (Convergenia)</option><option value="adventure">Protótipo de aventura</option><option value="technical">Área técnica preservada</option></select>
         <p id="region-intro">Entre como visitante. Descubra o Eco, supere a sentinela e volte ao átrio.</p>
         <form id="join-form">
           <label for="nickname">Apelido provisório</label>
@@ -22,6 +22,11 @@
           <input id="access-key" type="password" maxlength="128" autocomplete="off" placeholder="Vazio para teste local aberto" />
           <button id="join" type="submit">Entrar na região</button>
         </form>
+        <div class="profile-box" aria-label="Conta local">
+          <p id="profile-status">Modo: Visitante temporário (progresso apenas nesta sessão)</p>
+          <button id="save-profile" type="button">Vincular conta local (salvar progresso)</button>
+          <button id="clear-profile" type="button" hidden>Desvincular conta local</button>
+        </div>
         <button id="leave" type="button" hidden>Sair da região</button>
         <details><summary>Teste de conexão</summary><button id="test-drop" type="button" disabled>Testar reconexão</button><p>Interrompe sua conexão e tenta restaurar a mesma sessão.</p></details>
         <p id="status" role="status" aria-live="polite">Desconectado.</p>

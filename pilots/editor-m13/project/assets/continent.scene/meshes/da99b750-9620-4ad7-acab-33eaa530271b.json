@@ -1,0 +1,109 @@
+{
+  "meshes": [
+    {
+      "name": "isekai:forge-rock-3",
+      "id": "da99b750-9620-4ad7-acab-33eaa530271b",
+      "uniqueId": 240353740363296,
+      "type": "Mesh",
+      "position": [
+        522800,
+        16981,
+        -203800
+      ],
+      "rotationQuaternion": [
+        0,
+        0.43496553411123023,
+        0,
+        0.9004471023526769
+      ],
+      "scaling": [
+        145,
+        150,
+        145
+      ],
+      "localMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "isEnabled": true,
+      "isVisible": true,
+      "infiniteDistance": false,
+      "pickable": true,
+      "receiveShadows": true,
+      "billboardMode": 0,
+      "visibility": 1,
+      "alwaysSelectAsActiveMesh": false,
+      "checkCollisions": false,
+      "ellipsoid": [
+        0.5,
+        1,
+        0.5
+      ],
+      "ellipsoidOffset": [
+        0,
+        0,
+        0
+      ],
+      "doNotSyncBoundingInfo": false,
+      "isBlocker": false,
+      "sideOrientation": 1,
+      "isUnIndexed": false,
+      "materialId": "default material",
+      "metadata": {
+        "scripts": []
+      },
+      "instances": [],
+      "animations": [],
+      "ranges": [],
+      "layerMask": 268435455,
+      "alphaIndex": 1.7976931348623157e+308,
+      "hasVertexAlpha": false,
+      "overlayAlpha": 1,
+      "overlayColor": [
+        0,
+        0,
+        0
+      ],
+      "applyFog": true
+    }
+  ],
+  "transformNodes": [],
+  "cameras": [],
+  "lights": [],
+  "materials": [],
+  "metadata": {
+    "scripts": []
+  },
+  "basePoseMatrix": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+  ]
+}

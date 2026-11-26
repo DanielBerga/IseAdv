@@ -7,7 +7,7 @@ import { guardedWrite, decideWrite, readEditorSnapshot, sha256, type EditorEntry
 import { authorObject, generateWorld, snapshotHash, validateBaseline, worldPatch, type AuthorOperation, type Templates, type WorldBaseline } from './world-edit.ts';
 import { compileContent } from './content-compiler.ts';
 
-export type RegionKey = 'technical' | 'adventure';
+export type RegionKey = 'technical' | 'adventure' | 'continent';
 const json = (v: unknown) => JSON.stringify(v, null, 2) + '\n';
 export function treeHash(directory: string): string {
   const files: [string, string][] = [];
@@ -26,8 +26,8 @@ interface Receipt { id: string; region?: RegionKey; kind: string; before: string
 export class WorldWorkspace {
   readonly source: string; readonly scene: string; readonly sceneName: string; readonly project: string; readonly state: string;
   constructor(readonly root: string, readonly assertClosed: () => void, readonly region: RegionKey = 'technical') {
-    if (region !== 'technical' && region !== 'adventure') {
-      throw new Error(`Região inválida: ${String(region)}. Regiões válidas: technical, adventure.`);
+    if (region !== 'technical' && region !== 'adventure' && region !== 'continent') {
+      throw new Error(`Região inválida: ${String(region)}. Regiões válidas: technical, adventure, continent.`);
     }
     this.sceneName = `${region}.scene`;
     this.source = join(root, `content/regions/${region}.json`);
@@ -98,12 +98,12 @@ export class WorldWorkspace {
       guardedWrite(projectFile, oldProject, json(settings));
     }
   }
-  async edit(fromSource = false) {
+  async edit(fromSource = false, options?: { skipSelectProject?: boolean }) {
     this.assertClosed();
     const sourceText = readFileSync(this.source, 'utf8'); await this.compile(sourceText);
     const active = this.active();
     if (active && existsSync(this.scene) && !fromSource) {
-      if (sha256(sourceText) === sha256(active.baseline.sourceText)) { this.selectScene(); return { region: this.region, scene: this.sceneName, action: 'reabrir cena existente; trabalho salvo preservado', id: active.id }; }
+      if (sha256(sourceText) === sha256(active.baseline.sourceText)) { if (!options?.skipSelectProject) this.selectScene(); return { region: this.region, scene: this.sceneName, action: 'reabrir cena existente; trabalho salvo preservado', id: active.id }; }
       if (treeHash(this.scene) !== active.treeHash) throw new Error('CONFLITO: JSON e cena mudaram. Nada substituído. Aplique/resolva a edição ou use world:edit -- --from-source para arquivar a cena e regenerar explicitamente do JSON.');
     } else if (!active && existsSync(this.scene) && !fromSource) throw new Error('Cena existente sem baseline. Preservada; use --from-source para arquivar e regenerar explicitamente.');
     const { fixture, hashes, templates } = this.templates();
@@ -114,7 +114,7 @@ export class WorldWorkspace {
       templates,
       hashes,
       assetHash,
-      this.region === 'adventure' ? { sceneName: this.sceneName, glbByPath, generatedGeometries } : { sceneName: this.sceneName }
+      this.region !== 'technical' ? { sceneName: this.sceneName, glbByPath, generatedGeometries } : { sceneName: this.sceneName }
     );
     const id = randomUUID(), stage = join(this.project, `assets/.${this.region}-${id}.scene`);
     mkdirSync(this.state, { recursive: true });
@@ -134,6 +134,8 @@ export class WorldWorkspace {
     const camera = config.editorCamera as Record<string, unknown>;
     if (this.region === 'adventure') {
       camera.position = [1800, 3800, -5600]; camera.rotation = [.54, -.32, 0];
+    } else if (this.region === 'continent') {
+      camera.position = [0, 18000, -28000]; camera.rotation = [.52, 0, 0]; camera.speed = 12000; camera.minZ = 50; camera.maxZ = 6000000;
     } else {
       camera.position = [1700, 1800, -2200]; camera.rotation = [.575, -.65, 0];
     }
@@ -152,7 +154,7 @@ export class WorldWorkspace {
     renameSync(stage, this.scene);
     const next: Active = { id, baseline, treeHash: treeHash(this.scene) };
     this.store(join(this.state, 'active.json'), next);
-    this.selectScene();
+    if (!options?.skipSelectProject) this.selectScene();
     return { region: this.region, scene: this.sceneName, action: 'região gerada do JSON atual', id, objects: baseline.objects.length };
   }
   private proposal() {

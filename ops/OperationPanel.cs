@@ -15,22 +15,39 @@ class OperationPanel : Form {
   ProgressBar progress;
   Button btnAdventure;
   Button btnTechnical;
+  Button btnContinent;
+  ComboBox composeKind;
+  TextBox composeX;
+  TextBox composeZ;
+  TextBox composeId;
   bool closing = false, allowClose = false;
   string currentRegion = "adventure";
   JavaScriptSerializer json = new JavaScriptSerializer();
 
+  Button MakeButton(string text, int width, int height, Padding margin) {
+    return new Button {
+      Text = text,
+      Width = width,
+      Height = height,
+      BackColor = Color.FromArgb(166, 219, 199),
+      ForeColor = Color.FromArgb(20, 43, 40),
+      FlatStyle = FlatStyle.Flat,
+      Margin = margin
+    };
+  }
+
   OperationPanel(string root) {
     Text = "ISEKAI ADVENTURES · Operação e Autoria Local";
-    ClientSize = new Size(680, 690);
+    ClientSize = new Size(680, 710);
     MinimumSize = new Size(620, 560);
     Font = new Font("Segoe UI", 10);
     BackColor = Color.FromArgb(23, 40, 52);
     ForeColor = Color.White;
 
     var layout = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 1, RowCount = 3 };
-    layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 82));
+    layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 80));
     layout.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
-    layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 175));
+    layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 150));
     Controls.Add(layout);
 
     var headerPanel = new Panel { Dock = DockStyle.Fill, Padding = new Padding(18, 10, 12, 4) };
@@ -51,12 +68,13 @@ class OperationPanel : Form {
     headerPanel.Controls.Add(heading);
     layout.Controls.Add(headerPanel, 0, 0);
 
-    var content = new FlowLayoutPanel { Dock = DockStyle.Fill, Padding = new Padding(16, 8, 16, 8), AutoScroll = true };
+    var content = new FlowLayoutPanel { Dock = DockStyle.Fill, Padding = new Padding(16, 6, 16, 6), AutoScroll = true };
     layout.Controls.Add(content, 0, 1);
 
     var actions = new[] {
       new[] { "Região: Jardim do Eco", "select-adventure" },
       new[] { "Região: Área técnica", "select-technical" },
+      new[] { "Região: Continente", "select-continent" },
       new[] { "Abrir no Editor", "edit" },
       new[] { "Conferir alterações", "preview" },
       new[] { "Aplicar alterações", "apply" },
@@ -68,24 +86,57 @@ class OperationPanel : Form {
     };
 
     foreach (var pair in actions) {
-      var button = new Button {
-        Text = pair[0],
-        Width = 198,
-        Height = 44,
-        BackColor = Color.FromArgb(166, 219, 199),
-        ForeColor = Color.FromArgb(20, 43, 40),
-        FlatStyle = FlatStyle.Flat,
-        Margin = new Padding(5)
-      };
+      var button = MakeButton(pair[0], 198, 38, new Padding(4));
       string command = pair[1];
       if (command == "select-adventure") btnAdventure = button;
       if (command == "select-technical") btnTechnical = button;
+      if (command == "select-continent") btnContinent = button;
       button.Click += (s, e) => Send(command);
       content.Controls.Add(button);
     }
     UpdateRegionButtons();
 
-    state = new Label { Text = "Abrindo supervisor local…", Width = 620, Height = 58, Margin = new Padding(5, 12, 5, 4) };
+    var composePanel = new FlowLayoutPanel { Width = 620, Height = 82, Margin = new Padding(4, 6, 4, 2) };
+    composePanel.Controls.Add(new Label { Text = "Tipo:", AutoSize = true, Margin = new Padding(0, 6, 4, 4) });
+    composeKind = new ComboBox { Width = 104, DropDownStyle = ComboBoxStyle.DropDownList, Margin = new Padding(0, 2, 10, 4) };
+    composeKind.Items.AddRange(new object[] { "tree", "rock", "banner", "paving", "house", "arch", "box", "marker" });
+    composeKind.SelectedIndex = 0;
+    composePanel.Controls.Add(composeKind);
+    composePanel.Controls.Add(new Label { Text = "X (m):", AutoSize = true, Margin = new Padding(0, 6, 4, 4) });
+    composeX = new TextBox { Text = "0", Width = 58, Margin = new Padding(0, 2, 10, 4) };
+    composePanel.Controls.Add(composeX);
+    composePanel.Controls.Add(new Label { Text = "Z (m):", AutoSize = true, Margin = new Padding(0, 6, 4, 4) });
+    composeZ = new TextBox { Text = "0", Width = 58, Margin = new Padding(0, 2, 10, 4) };
+    composePanel.Controls.Add(composeZ);
+    composePanel.Controls.Add(new Label { Text = "ID:", AutoSize = true, Margin = new Padding(0, 6, 4, 4) });
+    composeId = new TextBox { Width = 166, Margin = new Padding(0, 2, 0, 4) };
+    composePanel.Controls.Add(composeId);
+    composePanel.SetFlowBreak(composeId, true);
+
+    var addBtn = MakeButton("Adicionar em X,Z", 198, 34, new Padding(0, 4, 8, 2));
+    addBtn.Click += (s, e) => Send("add", new Dictionary<string, string> {
+      { "kind", Convert.ToString(composeKind.SelectedItem) },
+      { "x", composeX.Text },
+      { "z", composeZ.Text }
+    });
+    composePanel.Controls.Add(addBtn);
+
+    var dupBtn = MakeButton("Duplicar ID p/ X,Z", 198, 34, new Padding(0, 4, 8, 2));
+    dupBtn.Click += (s, e) => Send("duplicate", new Dictionary<string, string> {
+      { "targetId", composeId.Text },
+      { "x", composeX.Text },
+      { "z", composeZ.Text }
+    });
+    composePanel.Controls.Add(dupBtn);
+
+    var remBtn = MakeButton("Remover ID", 198, 34, new Padding(0, 4, 0, 2));
+    remBtn.Click += (s, e) => Send("remove", new Dictionary<string, string> {
+      { "targetId", composeId.Text }
+    });
+    composePanel.Controls.Add(remBtn);
+    content.Controls.Add(composePanel);
+
+    state = new Label { Text = "Abrindo supervisor local…", Width = 620, Height = 44, Margin = new Padding(4, 6, 4, 4) };
     content.Controls.Add(state);
 
     progress = new ProgressBar { Width = 620, Height = 9, Style = ProgressBarStyle.Continuous };
@@ -156,13 +207,18 @@ class OperationPanel : Form {
     if (btnTechnical != null) {
       btnTechnical.BackColor = currentRegion == "technical" ? Color.FromArgb(233, 186, 101) : Color.FromArgb(140, 182, 175);
     }
+    if (btnContinent != null) {
+      btnContinent.BackColor = currentRegion == "continent" ? Color.FromArgb(233, 186, 101) : Color.FromArgb(140, 182, 175);
+    }
   }
 
   void UI(Action action) { try { if (IsHandleCreated && !IsDisposed) BeginInvoke(action); } catch { } }
-  void Send(string action) {
+  void Send(string action, Dictionary<string, string> extra = null) {
     try {
       if (!worker.HasExited) {
-        worker.StandardInput.WriteLine(json.Serialize(new Dictionary<string, string> { { "action", action }, { "region", currentRegion } }));
+        var payload = new Dictionary<string, string> { { "action", action }, { "region", currentRegion } };
+        if (extra != null) foreach (var kv in extra) payload[kv.Key] = kv.Value;
+        worker.StandardInput.WriteLine(json.Serialize(payload));
         worker.StandardInput.Flush();
       }
     } catch (Exception e) { Append(e.Message); }

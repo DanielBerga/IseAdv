@@ -345,4 +345,107 @@ test('M3 rejeição de edições inválidas na aventura e reversão isolada por 
   } finally { t.cleanup(); }
 });
 
+test('M4A composição completa na aventura e giro de 90° em colisores AABB', async () => {
+  const t = tempDualWorkspace(), w = t.adventure, wTech = t.technical;
+  try {
+    await w.edit();
+    await w.author({ kind: 'tree', id: 'tree-m4a', x: 10, z: -20 });
+    await w.author({ kind: 'house', id: 'house-m4a', x: 20, z: -20 });
+    await w.author({ kind: 'arch', id: 'arch-m4a', x: 10, z: 12 });
+    await w.author({ kind: 'duplicate', id: 'house-0', newId: 'house-dup', x: 20, z: 0 });
+
+    const composed = parseRegionContent(JSON.parse(readFileSync(w.source, 'utf8')), 'adventure', w.assetExists);
+    assert(composed.presentation.objects.some(o => o.id === 'tree-m4a'));
+    assert(composed.colliders.some(c => c.id === 'house-m4a-body' && c.x === 20 && c.z === -20));
+    assert(composed.colliders.some(c => c.id === 'arch-m4a-left' && c.x === 5.5 && c.z === 12));
+    assert(composed.colliders.some(c => c.id === 'arch-m4a-right' && c.x === 14.5 && c.z === 12));
+    assert(composed.colliders.some(c => c.id === 'house-dup-body' && c.x === 20 && c.z === 0));
+    assert.equal((await w.preview()).noOp, true);
+
+    await assert.rejects(w.author({ kind: 'remove', id: 'discovery' }), /ponto essencial da aventura/);
+    await assert.rejects(w.author({ kind: 'remove', id: 'house-body-0' }), /pertence a house-0/);
+
+    await w.author({ kind: 'remove', id: 'house-dup' });
+    await w.author({ kind: 'remove', id: 'arch-m4a' });
+    await w.author({ kind: 'remove', id: 'house-m4a' });
+    await w.author({ kind: 'remove', id: 'tree-m4a' });
+    assert.equal(readFileSync(w.source, 'utf8'), adventureSource);
+
+    // Giro de 90° em casa e arcada da aventura (+pi/2)
+    editFile(w, 'isekai:house-0', node => { node.rotationQuaternion = [0, Math.sin(Math.PI / 4), 0, Math.cos(Math.PI / 4)]; });
+    editFile(w, 'isekai:trail-arch', node => { node.rotationQuaternion = [0, Math.sin(Math.PI / 4), 0, Math.cos(Math.PI / 4)]; });
+    const prev = await w.preview();
+    assert.equal(prev.noOp, false);
+    await w.apply();
+
+    const rotated = parseRegionContent(JSON.parse(readFileSync(w.source, 'utf8')), 'adventure', w.assetExists);
+    const houseBody0 = rotated.colliders.find(c => c.id === 'house-body-0')!;
+    assert.equal(houseBody0.width, 4.6);
+    assert.equal(houseBody0.depth, 5.7);
+
+    const archLeft = rotated.colliders.find(c => c.id === 'arch-left')!;
+    const archRight = rotated.colliders.find(c => c.id === 'arch-right')!;
+    assert.equal(archLeft.x, -5); assert.equal(archLeft.z, 6.5);
+    assert.equal(archLeft.width, 2); assert.equal(archLeft.depth, 1.8);
+    assert.equal(archRight.x, -5); assert.equal(archRight.z, -2.5);
+    assert.equal(archRight.width, 2); assert.equal(archRight.depth, 1.8);
+
+    const rules = regionRules(rotated);
+    let walkThrough = { x: -8, z: 2 };
+    for (let i = 0; i < 40; i++) walkThrough = movePosition(walkThrough, { x: 1, z: 0 }, 0.05, rules);
+    assert(walkThrough.x > -2.5, 'passagem da arcada rotacionada 90° continua livre ao longo de X');
+    let walkCol = { x: -8, z: 6.5 };
+    for (let i = 0; i < 40; i++) walkCol = movePosition(walkCol, { x: 1, z: 0 }, 0.05, rules);
+    assert(walkCol.x <= -5 - archLeft.width / 2 - MOVEMENT.radius + 1e-6, 'coluna girada bloqueia avanço em Z = 6.5');
+
+    // Regenerar cena após giro 90° mantém noOp e ajusta guias locais
+    await w.edit(true);
+    assert.equal((await w.preview()).noOp, true);
+    const rotSnap = readEditorSnapshot(w.scene);
+    const guideLeft = n(rotSnap, 'guia:colisor:arch-left (segue trail-arch - nao exportar)');
+    assert(Math.abs((guideLeft.position as number[])[0]! - (-4.5 / 0.9)) < 1e-6);
+    assert(Math.abs((guideLeft.position as number[])[2]!) < 1e-6);
+    assert(Math.abs((guideLeft.scaling as number[])[0]! - 1.8 / 0.9) < 1e-6);
+    assert(Math.abs((guideLeft.scaling as number[])[2]! - 2 / 0.9) < 1e-6);
+
+    // Novo giro de +90° (total 180°) e rejeição fora de múltiplos de 90°
+    editFile(w, 'isekai:house-0', node => { node.rotationQuaternion = [0, 1, 0, 0]; });
+    await w.apply();
+    const rot180 = parseRegionContent(JSON.parse(readFileSync(w.source, 'utf8')), 'adventure', w.assetExists);
+    assert.equal(rot180.colliders.find(c => c.id === 'house-body-0')!.width, 5.7);
+    await w.undo();
+
+    editFile(w, 'isekai:house-0', node => { node.rotationQuaternion = [0, Math.sin(0.3), 0, Math.cos(0.3)]; });
+    await assert.rejects(w.preview(), /múltiplos de 90°/);
+
+    // Giro de 90° em caixa AABB isolada na área técnica
+    await wTech.edit();
+    editFile(wTech, 'isekai:block-east', node => { node.rotationQuaternion = [0, Math.sin(Math.PI / 4), 0, Math.cos(Math.PI / 4)]; });
+    await wTech.apply();
+    const techRot = parseRegionContent(JSON.parse(readFileSync(wTech.source, 'utf8')), 'technical');
+    assert.equal(techRot.colliders.find(c => c.id === 'block-east')!.width, 2);
+    assert.equal(techRot.colliders.find(c => c.id === 'block-east')!.depth, 3.5);
+  } finally { t.cleanup(); }
+});
+
+test('Continente dos Ecos: gera continent.scene com continent-base.glb e round-trip neutro (noOp)', async () => {
+  const t = tempDualWorkspace();
+  try {
+    cpSync(join(root, 'apps/client/public/assets/continent'), join(t.dir, 'apps/client/public/assets/continent'), { recursive: true });
+    writeFileSync(join(t.dir, 'content/regions/continent.json'), readFileSync(join(root, 'content/regions/continent.json'), 'utf8'));
+    const wCont = new WorldWorkspace(t.dir, () => {}, 'continent');
+    const res = await wCont.edit();
+    assert.equal(res.scene, 'continent.scene');
+    assert(existsSync(wCont.scene));
+    const snap = readEditorSnapshot(wCont.scene);
+    const contNode = snap.entries.find(e => e.node.name === 'isekai:continent-base')?.node;
+    const floorNode = snap.entries.find(e => e.node.name === 'referencia:piso (nao exportar)')?.node;
+    assert(contNode);
+    assert(floorNode);
+    assert.deepEqual(contNode.scaling, [10000, 3500, 10000]);
+    assert.equal((floorNode.position as number[])[1], -6300);
+    assert.equal((await wCont.preview()).noOp, true);
+  } finally { t.cleanup(); }
+});
+
 

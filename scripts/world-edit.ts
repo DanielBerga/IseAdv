@@ -63,10 +63,11 @@ function extractGlbPrimitives(glb: Buffer, regionId: string, assetId: string, as
     meshes?: { name?: string; primitives?: { attributes?: { POSITION?: number; NORMAL?: number }; indices?: number; material?: number }[] }[];
     materials?: { name?: string; pbrMetallicRoughness?: { baseColorFactor?: number[]; metallicFactor?: number; roughnessFactor?: number } }[];
     accessors?: { bufferView: number; byteOffset?: number; componentType: number; count: number; type: string }[];
-    bufferViews?: { byteOffset?: number; byteLength: number }[];
+    bufferViews?: { byteOffset?: number; byteLength: number; byteStride?: number }[];
   };
   const binStart = 28 + jsonLen;
   const bin = glb.subarray(binStart);
+  const view = new DataView(bin.buffer, bin.byteOffset, bin.byteLength);
   const flipZ = assetPath.startsWith('assets/night/');
   const out: GlbPrimitiveData[] = [];
   for (const [mi, mesh] of (gltf.meshes ?? []).entries()) {
@@ -75,31 +76,42 @@ function extractGlbPrimitives(glb: Buffer, regionId: string, assetId: string, as
       if (pIdx === undefined || nIdx === undefined || iIdx === undefined) throw new Error(`GLB sem POSITION/NORMAL/indices: ${assetPath}`);
       const pAcc = gltf.accessors?.[pIdx]!, nAcc = gltf.accessors?.[nIdx]!, iAcc = gltf.accessors?.[iIdx]!;
       const pView = gltf.bufferViews?.[pAcc.bufferView]!, nView = gltf.bufferViews?.[nAcc.bufferView]!, iView = gltf.bufferViews?.[iAcc.bufferView]!;
-      const pOff = bin.byteOffset + (pView.byteOffset ?? 0) + (pAcc.byteOffset ?? 0);
-      const nOff = bin.byteOffset + (nView.byteOffset ?? 0) + (nAcc.byteOffset ?? 0);
-      const iOff = bin.byteOffset + (iView.byteOffset ?? 0) + (iAcc.byteOffset ?? 0);
-      const srcP = new Float32Array(bin.buffer, pOff, pAcc.count * 3);
-      const srcN = new Float32Array(bin.buffer, nOff, nAcc.count * 3);
-      const srcI = iAcc.componentType === 5123
-        ? new Uint16Array(bin.buffer, iOff, iAcc.count)
-        : new Uint32Array(bin.buffer, iOff, iAcc.count);
-      const pos = new Float32Array(srcP.length), norm = new Float32Array(srcN.length);
+      const pOff = (pView.byteOffset ?? 0) + (pAcc.byteOffset ?? 0);
+      const nOff = (nView.byteOffset ?? 0) + (nAcc.byteOffset ?? 0);
+      const iOff = (iView.byteOffset ?? 0) + (iAcc.byteOffset ?? 0);
+      const pStride = pView.byteStride ?? 12;
+      const nStride = nView.byteStride ?? 12;
+      const pos = new Float32Array(pAcc.count * 3), norm = new Float32Array(nAcc.count * 3);
       const min: [number, number, number] = [Infinity, Infinity, Infinity];
       const max: [number, number, number] = [-Infinity, -Infinity, -Infinity];
-      for (let i = 0; i < srcP.length; i += 3) {
-        pos[i] = (flipZ ? srcP[i]! : -srcP[i]!) + 0;
-        pos[i + 1] = srcP[i + 1]! + 0;
-        pos[i + 2] = (flipZ ? -srcP[i + 2]! : srcP[i + 2]!) + 0;
-        norm[i] = (flipZ ? srcN[i]! : -srcN[i]!) + 0;
-        norm[i + 1] = srcN[i + 1]! + 0;
-        norm[i + 2] = (flipZ ? -srcN[i + 2]! : srcN[i + 2]!) + 0;
+      for (let vi = 0; vi < pAcc.count; vi++) {
+        const pb = pOff + vi * pStride;
+        const nb = nOff + vi * nStride;
+        const px = view.getFloat32(pb, true), py = view.getFloat32(pb + 4, true), pz = view.getFloat32(pb + 8, true);
+        const nx = view.getFloat32(nb, true), ny = view.getFloat32(nb + 4, true), nz = view.getFloat32(nb + 8, true);
+        const dst = vi * 3;
+        pos[dst] = (flipZ ? px : -px) + 0;
+        pos[dst + 1] = py + 0;
+        pos[dst + 2] = (flipZ ? -pz : pz) + 0;
+        norm[dst] = (flipZ ? nx : -nx) + 0;
+        norm[dst + 1] = ny + 0;
+        norm[dst + 2] = (flipZ ? -nz : nz) + 0;
         for (let k = 0; k < 3; k++) {
-          const v = pos[i + k]! + 0;
+          const v = pos[dst + k]! + 0;
           if (v < min[k]!) min[k] = v;
           if (v > max[k]!) max[k] = v;
         }
       }
-      const ind = Int32Array.from(srcI);
+      const ind = new Int32Array(iAcc.count);
+      const iStride = iView.byteStride ?? (iAcc.componentType === 5121 ? 1 : iAcc.componentType === 5123 ? 2 : 4);
+      for (let ii = 0; ii < iAcc.count; ii++) {
+        const off = iOff + ii * iStride;
+        ind[ii] = iAcc.componentType === 5121
+          ? view.getUint8(off)
+          : iAcc.componentType === 5123
+            ? view.getUint16(off, true)
+            : view.getUint32(off, true);
+      }
       const sub = new Int32Array([0, 0, pAcc.count, 0, iAcc.count]);
       const geometryBuffer = Buffer.concat([
         Buffer.from(pos.buffer, pos.byteOffset, pos.byteLength),
@@ -186,7 +198,7 @@ export function generateWorld(
   const sceneName = options?.sceneName ?? (content.formatVersion === 2 ? 'adventure.scene' : 'technical.scene');
   const allowedPaths = new Set(['assets/test-marker-flat.glb']);
   if (content.formatVersion === 2) {
-    for (const a of content.assets) if (/^assets\/night\/[a-z0-9_-]+\.glb$/.test(a.path)) allowedPaths.add(a.path);
+    for (const a of content.assets) if (/^assets\/(?:night|continent)\/[a-z0-9_-]+\.glb$/.test(a.path)) allowedPaths.add(a.path);
   }
   for (const o of content.presentation.objects) {
     if (o.kind === 'asset') {
@@ -285,9 +297,12 @@ export function generateWorld(
       }
     }
 
+    const cRot = Math.round(Math.cos(t.rotationY)), sRot = Math.round(Math.sin(t.rotationY));
     const linkedColliders: LinkedColliderOffset[] | undefined = o.colliders?.length
       ? o.colliders.map(cid => {
           const box = content.colliders.find(c => c.id === cid)!;
+          const wx = box.x - t.position.x, wz = box.z - t.position.z;
+          const swapped = Math.abs(sRot) === 1;
           entries.push(
             configureGuideMesh(
               templates.child,
@@ -296,8 +311,8 @@ export function generateWorld(
               `guia:colisor:${cid} (segue ${o.id} - nao exportar)`,
               id.uniqueId,
               sceneName,
-              [(box.x - t.position.x) / t.scale.x + 0, -t.position.y / t.scale.y + 0, (box.z - t.position.z) / t.scale.z + 0],
-              [box.width / t.scale.x, (box.height * 2) / t.scale.y, box.depth / t.scale.z],
+              [(wx * cRot - wz * sRot) / t.scale.x + 0, -t.position.y / t.scale.y + 0, (wx * sRot + wz * cRot) / t.scale.z + 0],
+              [(swapped ? box.depth : box.width) / t.scale.x, (box.height * 2) / t.scale.y, (swapped ? box.width : box.depth) / t.scale.z],
               [0.95, 0.65, 0.2],
               0.25
             )
@@ -386,7 +401,9 @@ export function generateWorld(
   const floor = clone(templates.floor);
   identify(floor, stableId(content.id, 'reference', 'floor'), 'referencia:piso (nao exportar)');
   floor.node.rotation = [0, 0, 0]; delete floor.node.rotationQuaternion;
-  floor.node.position = [0, 0, 0]; floor.node.scaling = [content.bounds.width / 1024, 1, content.bounds.depth / 1024];
+  const continentObj = content.presentation.objects.find(o => o.id === 'continent-base' && o.kind === 'asset');
+  const continentScaleY = continentObj && continentObj.kind === 'asset' ? continentObj.transform.scale.y : 1;
+  floor.node.position = [0, content.id === 'echoes-continent' ? -180 * continentScaleY : 0, 0]; floor.node.scaling = [content.bounds.width / 1024, 1, content.bounds.depth / 1024];
   floor.node.delayLoadingFile = String(floor.node.delayLoadingFile).replace('assets/example.scene/', `assets/${sceneName}/`);
   entries.push(floor);
   if (options?.glbByPath) {
@@ -426,38 +443,54 @@ export function worldPatch(baseline: WorldBaseline, saved: EditorSnapshot, asset
     const oldTRS = rootTransform(old), trs = rootTransform(edited);
     if (equal(oldTRS, trs)) continue;
     if (object.kind === 'box') {
-      if (!near(Math.sin(trs.rotationY / 2), 0)) throw new Error(`${object.sourceId}: caixa de colisão AABB não aceita rotação`);
+      const q = Math.round(trs.rotationY / (Math.PI / 2));
+      if (Math.abs(trs.rotationY - q * (Math.PI / 2)) > 1e-4) throw new Error(`${object.sourceId}: caixa de colisão AABB não aceita rotação fora de múltiplos de 90°`);
       const box = target.colliders.find(c => c.id === object.sourceId)!;
-      const height = preserveNumber(trs.scale[1]!, box.height);
+      const height = preserveNumber(trs.scale[1]!, box.height), swap = Math.abs(q) % 2 === 1;
       if (!near(trs.position[1]!, 0)) throw new Error(`${object.sourceId}: caixa AABB precisa manter Position Y = 0; Scale Y redimensiona a altura mantendo a base`);
-      Object.assign(box, { x: preserveNumber(trs.position[0]! / 100, box.x), z: preserveNumber(trs.position[2]! / 100, box.z), width: preserveNumber(trs.scale[0]!, box.width), height, depth: preserveNumber(trs.scale[2]!, box.depth) });
+      Object.assign(box, {
+        x: preserveNumber(trs.position[0]! / 100, box.x),
+        z: preserveNumber(trs.position[2]! / 100, box.z),
+        width: preserveNumber((swap ? trs.scale[2] : trs.scale[0])!, box.width),
+        height,
+        depth: preserveNumber((swap ? trs.scale[0] : trs.scale[2])!, box.depth),
+      });
     } else {
       const o = target.presentation.objects.find(o => o.id === object.sourceId)!;
-      if (o.kind !== 'asset') throw new Error('Baseline: tipo incompatível');
-      const t = o.transform;
+      const srcObj = source.presentation.objects.find(item => item.id === object.sourceId);
+      if (o.kind !== 'asset' || srcObj?.kind !== 'asset') throw new Error('Baseline: tipo incompatível');
+      const t = o.transform, t0 = srcObj.transform;
       const px = preserveNumber(trs.position[0]! / 100, t.position.x);
       const py = preserveNumber(trs.position[1]! / 100, t.position.y);
       const pz = preserveNumber(trs.position[2]! / 100, t.position.z);
       const sx = preserveNumber(trs.scale[0]! / 100, t.scale.x);
       const sy = preserveNumber(trs.scale[1]! / 100, t.scale.y);
       const sz = preserveNumber(trs.scale[2]! / 100, t.scale.z);
-      const delta = Math.atan2(Math.sin(trs.rotationY - t.rotationY), Math.cos(trs.rotationY - t.rotationY));
-      const ry = near(delta, 0) ? t.rotationY : trs.rotationY;
+      const delta = Math.atan2(Math.sin(trs.rotationY - t0.rotationY), Math.cos(trs.rotationY - t0.rotationY));
 
       if (object.linkedColliders?.length) {
         const colNames = object.linkedColliders.map(c => c.id).join(', ');
-        if (ry !== t.rotationY) throw new Error(`${object.sourceId}: obstáculo com colisor AABB vinculado (${colNames}) não aceita rotação; mantenha Rotation Y original e mova apenas Position X/Z`);
+        const quarterTurns = Math.round(delta / (Math.PI / 2));
+        if (Math.abs(delta - quarterTurns * (Math.PI / 2)) > 1e-4) {
+          throw new Error(`${object.sourceId}: obstáculo com colisor AABB vinculado (${colNames}) não aceita rotação fora de múltiplos de 90°`);
+        }
         if (sx !== t.scale.x || sy !== t.scale.y || sz !== t.scale.z) throw new Error(`${object.sourceId}: obstáculo com colisor AABB vinculado (${colNames}) não aceita escala; mantenha Scaling original e mova apenas Position X/Z`);
         if (!near(py, t.position.y)) throw new Error(`${object.sourceId}: obstáculo com colisor AABB vinculado (${colNames}) precisa manter Position Y = ${t.position.y * 100} no piso; mova apenas Position X/Z`);
         t.position.x = px;
         t.position.z = pz;
+        t.rotationY = quarterTurns === 0 ? t0.rotationY : Math.atan2(Math.sin(t0.rotationY + quarterTurns * (Math.PI / 2)), Math.cos(t0.rotationY + quarterTurns * (Math.PI / 2)));
+        const angle = quarterTurns * (Math.PI / 2), c = Math.round(Math.cos(angle)), s = Math.round(Math.sin(angle)), swap = Math.abs(s) === 1;
         for (const lc of object.linkedColliders) {
-          const box = target.colliders.find(c => c.id === lc.id);
-          if (!box) throw new Error(`${object.sourceId}: colisor vinculado inexistente ${lc.id}`);
-          box.x = preserveNumber(px + lc.dx, box.x);
-          box.z = preserveNumber(pz + lc.dz, box.z);
+          const origBox = source.colliders.find(col => col.id === lc.id), box = target.colliders.find(col => col.id === lc.id);
+          if (!origBox || !box) throw new Error(`${object.sourceId}: colisor vinculado inexistente ${lc.id}`);
+          const dx0 = origBox.x - t0.position.x, dz0 = origBox.z - t0.position.z;
+          box.x = preserveNumber(px + dx0 * c + dz0 * s, origBox.x);
+          box.z = preserveNumber(pz - dx0 * s + dz0 * c, origBox.z);
+          box.width = swap ? origBox.depth : origBox.width;
+          box.depth = swap ? origBox.width : origBox.depth;
         }
       } else {
+        const ry = near(delta, 0) ? t.rotationY : trs.rotationY;
         if (object.adventureRole && !near(py, t.position.y)) {
           throw new Error(`${object.sourceId}: ponto interativo da aventura (${object.adventureRole}) precisa manter Position Y = ${t.position.y * 100} no piso; mova apenas Position X/Z`);
         }
@@ -496,14 +529,27 @@ export function describeChanges(before: RegionContent, after: RegionContent): st
   }
   return lines;
 }
-export type AuthorOperation = { kind: 'box' | 'marker'; id: string; x: number; z: number } | { kind: 'duplicate'; id: string; newId: string; x: number; z: number } | { kind: 'remove'; id: string };
+export const ADVENTURE_ADD_KINDS = ['house', 'arch', 'tree', 'rock', 'banner', 'paving'] as const;
+export type AddObjectKind = 'box' | 'marker' | (typeof ADVENTURE_ADD_KINDS)[number];
+export type AuthorOperation = { kind: AddObjectKind; id: string; x: number; z: number } | { kind: 'duplicate'; id: string; newId: string; x: number; z: number } | { kind: 'remove'; id: string };
 /** Alternativa estreita à duplicação visual; não finge suportar Add/Duplicate do Editor. */
 export function authorObject(sourceText: string, op: AuthorOperation, assetExists: (path: string) => boolean) {
   const source = parseRegionContent(JSON.parse(sourceText), 'fonte', assetExists), target = clone(source);
+  const pushBox = (id: string, x: number, z: number, width: number, depth: number, height: number) => {
+    target.colliders.push({ id, x, z, width, depth, height });
+    target.presentation.objects.push({ id: `visual-${id}`, kind: 'collider', colliderId: id });
+  };
   if (op.kind === 'remove') {
+    if (target.prototype && [target.prototype.hubId, target.prototype.discoveryId, target.prototype.sentinelId].includes(op.id)) {
+      throw new Error(`Não é permitido remover ponto essencial da aventura: ${op.id}`);
+    }
     const box = target.colliders.find(c => c.id === op.id), visual = target.presentation.objects.find(o => o.id === op.id);
     if (!box && !visual) throw new Error(`ID inexistente: ${op.id}`);
     if (visual?.kind === 'collider') throw new Error('Remova o ID do colisor; o par visual é removido junto');
+    if (box) {
+      const owner = target.presentation.objects.find(o => o.kind === 'asset' && o.colliders?.includes(box.id));
+      if (owner) throw new Error(`Colisor ${op.id} pertence a ${owner.id}; remova ${owner.id} para excluir o obstáculo completo`);
+    }
     const removedColliders = new Set<string>(box ? [box.id] : visual?.kind === 'asset' && visual.colliders ? visual.colliders : []);
     target.colliders = target.colliders.filter(c => !removedColliders.has(c.id));
     target.presentation.objects = target.presentation.objects.filter(o => o.id !== op.id && !(o.kind === 'collider' && removedColliders.has(o.colliderId)));
@@ -516,8 +562,7 @@ export function authorObject(sourceText: string, op: AuthorOperation, assetExist
   } else if (op.kind === 'duplicate') {
     const box = source.colliders.find(c => c.id === op.id), marker = source.presentation.objects.find(o => o.id === op.id);
     if (box) {
-      target.colliders.push({ ...box, id: op.newId, x: op.x, z: op.z });
-      target.presentation.objects.push({ id: `visual-${op.newId}`, kind: 'collider', colliderId: op.newId });
+      pushBox(op.newId, op.x, op.z, box.width, box.depth, box.height);
     } else if (marker?.kind === 'asset') {
       const copy = clone(marker);
       copy.id = op.newId;
@@ -528,20 +573,34 @@ export function authorObject(sourceText: string, op: AuthorOperation, assetExist
         copy.colliders = marker.colliders.map((cid, idx) => {
           const origCol = source.colliders.find(c => c.id === cid)!;
           const newColId = marker.colliders!.length === 1 ? `${op.newId}-body` : `${op.newId}-col-${idx}`;
-          target.colliders.push({ ...origCol, id: newColId, x: origCol.x + dx, z: origCol.z + dz });
-          target.presentation.objects.push({ id: `visual-${newColId}`, kind: 'collider', colliderId: newColId });
+          pushBox(newColId, origCol.x + dx, origCol.z + dz, origCol.width, origCol.depth, origCol.height);
           return newColId;
         });
       }
       target.presentation.objects.push(copy);
     } else throw new Error(`Objeto duplicável inexistente: ${op.id}`);
   } else if (op.kind === 'box') {
-    target.colliders.push({ id: op.id, x: op.x, z: op.z, width: 1, depth: 1, height: 1 });
-    target.presentation.objects.push({ id: `visual-${op.id}`, kind: 'collider', colliderId: op.id });
-  } else {
+    pushBox(op.id, op.x, op.z, 1, 1, 1);
+  } else if (op.kind === 'marker') {
     const asset = target.assets.find(a => a.path === 'assets/test-marker-flat.glb') ?? target.assets.find(a => a.path === 'assets/night/rock.glb') ?? target.assets[0];
     if (!asset) throw new Error('GLB local ausente na região');
     target.presentation.objects.push({ id: op.id, kind: 'asset', assetId: asset.id, transform: { position: { x: op.x, y: 0, z: op.z }, rotationY: 0, scale: { x: 1, y: 1, z: 1 } } });
+  } else {
+    const path = `assets/night/${op.kind}.glb`;
+    const asset = target.assets.find(a => a.path === path);
+    if (!asset) throw new Error(`Asset local ${op.kind} (${path}) ausente nesta região`);
+    if (op.kind === 'house') {
+      const colId = `${op.id}-body`;
+      pushBox(colId, op.x, op.z, 5.7, 4.6, 4.5);
+      target.presentation.objects.push({ id: op.id, kind: 'asset', assetId: asset.id, transform: { position: { x: op.x, y: 0, z: op.z }, rotationY: 0, scale: { x: 1, y: 1, z: 1 } }, colliders: [colId] });
+    } else if (op.kind === 'arch') {
+      const leftId = `${op.id}-left`, rightId = `${op.id}-right`;
+      pushBox(leftId, op.x - 4.5, op.z, 1.8, 2, 7.2);
+      pushBox(rightId, op.x + 4.5, op.z, 1.8, 2, 7.2);
+      target.presentation.objects.push({ id: op.id, kind: 'asset', assetId: asset.id, transform: { position: { x: op.x, y: 0, z: op.z }, rotationY: 0, scale: { x: 0.9, y: 0.9, z: 0.9 } }, colliders: [leftId, rightId] });
+    } else {
+      target.presentation.objects.push({ id: op.id, kind: 'asset', assetId: asset.id, transform: { position: { x: op.x, y: 0, z: op.z }, rotationY: 0, scale: { x: 1, y: 1, z: 1 } } });
+    }
   }
   parseRegionContent(target, 'composição completa', assetExists);
   return { targetText: JSON.stringify(target, null, 2) + '\n', changes: describeChanges(source, target) };

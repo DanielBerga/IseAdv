@@ -2,7 +2,7 @@
   "plugins": [],
   "version": "5.5.3",
   "packageManager": "npm",
-  "lastOpenedScene": "/assets/adventure.scene",
+  "lastOpenedScene": "/assets/continent.scene",
   "compressedTextureSoftware": "PVRTexTool",
   "compressedTexturesEnabled": false,
   "compressedTexturesEnabledInPreview": false,

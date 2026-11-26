@@ -1,7 +1,8 @@
 import { CloseCode, Room, ServerError, type Client } from '@colyseus/core';
-import { CHAT, MAX_VISITORS, MOVEMENT, RegionState, Visitor, parseNickname, isMoveInput, movementStep, type MoveInput, type ChatMessage } from '@isekai/shared';
+import { CHAT, MAX_VISITORS, MOVEMENT, RegionState, Visitor, continentSectorName, isContinentEvalCommand, isMoveInput, movementStep, parseNickname, parseProfileToken, selectSpawnSlot, type ChatMessage, type MoveInput, type PlayableRaceId } from '@isekai/shared';
 import { loadRegion } from './region.js';
 import { AdventureSession } from './AdventureSession.js';
+import type { ProfileStore } from './profile-store.js';
 import { timingSafeEqual } from 'node:crypto';
 
 function readNickname(options: unknown): string {
@@ -13,7 +14,7 @@ function readNickname(options: unknown): string {
 
 export class TechnicalRoom extends Room<{ state: RegionState }> {
   override state = new RegionState();
-  protected regionKey: 'technical' | 'adventure' = 'technical';
+  protected regionKey: 'technical' | 'adventure' | 'continent' = 'technical';
   private world = loadRegion('technical');
   private adventures = new Map<string, AdventureSession>();
   override maxClients = MAX_VISITORS;
@@ -27,14 +28,44 @@ export class TechnicalRoom extends Room<{ state: RegionState }> {
   private pingTimes = new Map<string, number>();
   private accessKey = '';
   private inputTimeoutMs: number = MOVEMENT.staleMs;
+  private profileStore?: ProfileStore;
+  private profileTokens = new Map<string, string>();
+  private profileCharacterIds = new Map<string, string | undefined>();
   private shuttingDown = false;
 
-  override onCreate(options: { reconnectSeconds: number; inputTimeoutMs: number; accessKey: string }): void {
+  private readProfileToken(options: unknown): string | undefined {
+    const raw = options && typeof options === 'object' && 'profileToken' in options ? options.profileToken : undefined;
+    try { return parseProfileToken(raw); }
+    catch (error) { throw new ServerError(400, (error as Error).message); }
+  }
+
+  private persistVisitor(sessionId: string, visitor: Visitor): void {
+    const token = this.profileTokens.get(sessionId);
+    if (!token || !this.profileStore) return;
+    const saved = this.profileStore.save(token, {
+      nickname: visitor.nickname,
+      race: visitor.race,
+      quest: visitor.quest,
+      returns: visitor.returns,
+      characterId: this.profileCharacterIds.get(sessionId),
+    });
+    if (saved.characterId) this.profileCharacterIds.set(sessionId, saved.characterId);
+    if (saved.accountEmail) visitor.nickname = saved.nickname;
+    if (saved.race) visitor.race = saved.race;
+    if (this.world.region.adventure) {
+      visitor.quest = saved.quest;
+      visitor.returns = saved.returns;
+      if (saved.quest >= 3) { visitor.enemyHP = 0; visitor.telegraphAt = 0; }
+    }
+  }
+
+  override onCreate(options: { reconnectSeconds: number; inputTimeoutMs: number; accessKey: string; profileStore?: ProfileStore }): void {
     this.world = loadRegion(this.regionKey);
     this.state.regionId = this.world.region.id; this.state.regionRevision = this.world.regionRevision;
     this.state.reconnectSeconds = options.reconnectSeconds;
     this.accessKey = options.accessKey;
     this.inputTimeoutMs = options.inputTimeoutMs;
+    this.profileStore = options.profileStore;
     this.maxMessagesPerSecond = 120;
     this.seatReservationTimeout = 5;
     this.patchRate = MOVEMENT.stepMs;
@@ -57,8 +88,41 @@ export class TechnicalRoom extends Room<{ state: RegionState }> {
         if (!queue.length) visitor.lastSeq = value.seq;
         return;
       }
-      queue.push({ input: { seq: value.seq, x: value.x, z: value.z, ...(value.dash ? { dash: true } : {}) }, receivedAt: now });
+      const speed = this.regionKey === 'continent' && value.speed && value.speed > 1 ? value.speed : undefined;
+      queue.push({ input: { seq: value.seq, x: value.x, z: value.z, ...(value.dash ? { dash: true } : {}), ...(speed ? { speed } : {}) }, receivedAt: now });
       this.intentions.set(client.sessionId, queue);
+    });
+    this.onMessage('eval', (client, value: unknown) => {
+      if (this.regionKey !== 'continent') return;
+      const visitor = this.state.visitors.get(client.sessionId);
+      if (!visitor?.connected || !isContinentEvalCommand(value)) return;
+      if (value.kind === 'teleport') {
+        const region = this.world.region;
+        const limitX = region.width / 2 - MOVEMENT.radius;
+        const limitZ = region.depth / 2 - MOVEMENT.radius;
+        let targetX = Math.max(-limitX, Math.min(limitX, value.x));
+        let targetZ = Math.max(-limitZ, Math.min(limitZ, value.z));
+        for (const box of region.obstacles) {
+          const halfW = box.width / 2 + MOVEMENT.radius;
+          const halfD = box.depth / 2 + MOVEMENT.radius;
+          if (Math.abs(targetX - box.x) < halfW && Math.abs(targetZ - box.z) < halfD) {
+            const pushZ = targetZ >= box.z ? box.z + halfD + 0.5 : box.z - halfD - 0.5;
+            targetZ = Math.max(-limitZ, Math.min(limitZ, pushZ));
+          }
+        }
+        this.intentions.delete(client.sessionId);
+        visitor.x = targetX;
+        visitor.z = targetZ;
+        visitor.lastSeq = this.receivedSequences.get(client.sessionId) ?? visitor.lastSeq;
+        client.send('eval-ack', { kind: 'teleport', x: targetX, z: targetZ });
+        client.send('notice', `Viagem rápida: ${continentSectorName(targetX, targetZ)} (${targetX.toFixed(0)}, ${targetZ.toFixed(0)})`);
+        return;
+      }
+      visitor.hp = this.world.region.adventure?.tuning.maxHP ?? 100;
+      visitor.dashReadyAt = 0;
+      visitor.powerReadyAt = 0;
+      visitor.hurtAt = 0;
+      client.send('notice', 'Avaliação: vida e recargas restauradas.');
     });
     this.onMessage('chat', (client, value: unknown) => {
       const visitor = this.state.visitors.get(client.sessionId);
@@ -82,7 +146,38 @@ export class TechnicalRoom extends Room<{ state: RegionState }> {
     });
     this.onMessage('action', (client, value: unknown) => {
       const encounter = this.adventures.get(client.sessionId);
-      if (encounter) client.send('notice', encounter.action(value, Date.now()));
+      if (!encounter) return;
+      const beforeQuest = encounter.visitor.quest;
+      client.send('notice', encounter.action(value, Date.now()));
+      if (encounter.visitor.saved && encounter.visitor.quest !== beforeQuest) {
+        this.persistVisitor(client.sessionId, encounter.visitor);
+      }
+    });
+    this.onMessage('claim', (client, rawToken: unknown) => {
+      const visitor = this.state.visitors.get(client.sessionId);
+      if (!visitor?.connected || !this.profileStore) return;
+      let token: string | undefined;
+      try { token = parseProfileToken(rawToken); }
+      catch { this.notice(client, 'Token de conta local inválido.'); return; }
+      if (!token) { this.notice(client, 'Token de conta local inválido.'); return; }
+      const prev = this.profileStore.get(token);
+      if (prev?.accountEmail) visitor.nickname = prev.nickname;
+      if (prev?.race) visitor.race = prev.race;
+      if (this.world.region.adventure && prev) {
+        const bestQuest = Math.max(visitor.quest, prev.quest);
+        if (bestQuest > visitor.quest) {
+          visitor.quest = bestQuest;
+          if (visitor.quest >= 3) { visitor.enemyHP = 0; visitor.telegraphAt = 0; }
+        }
+        visitor.returns = Math.max(visitor.returns, prev.returns);
+      }
+      visitor.saved = true;
+      this.profileTokens.set(client.sessionId, token);
+      this.profileCharacterIds.set(client.sessionId, prev?.characterId);
+      this.persistVisitor(client.sessionId, visitor);
+      client.send('notice', prev?.accountEmail
+        ? 'Conta vinculada! Seu progresso agora é salvo automaticamente.'
+        : 'Conta local vinculada! Seu progresso agora é salvo automaticamente.');
     });
     this.setSimulationInterval(deltaMs => {
       this.accumulator += Math.min(deltaMs, 250);
@@ -110,7 +205,11 @@ export class TechnicalRoom extends Room<{ state: RegionState }> {
         for (const [id, encounter] of this.adventures) {
           const returns=encounter.visitor.returns;
           const message = encounter.tick(this.state.serverTime);
-          if(encounter.visitor.returns!==returns){this.intentions.delete(id);encounter.visitor.lastSeq=this.receivedSequences.get(id)??encounter.visitor.lastSeq;}
+          if(encounter.visitor.returns!==returns){
+            this.intentions.delete(id);
+            encounter.visitor.lastSeq=this.receivedSequences.get(id)??encounter.visitor.lastSeq;
+            if(encounter.visitor.saved) this.persistVisitor(id, encounter.visitor);
+          }
           if (message) this.clients.find(c => c.sessionId === id)?.send('notice', message);
         }
         this.accumulator -= MOVEMENT.stepMs;
@@ -149,6 +248,7 @@ export class TechnicalRoom extends Room<{ state: RegionState }> {
 
   override onAuth(_client: Client, options: unknown): boolean {
     readNickname(options);
+    this.readProfileToken(options);
     if (this.accessKey) {
       const supplied = options && typeof options === 'object' && 'accessKey' in options && typeof options.accessKey === 'string' ? options.accessKey : '';
       const expected = Buffer.from(this.accessKey), actual = Buffer.from(supplied);
@@ -160,15 +260,27 @@ export class TechnicalRoom extends Room<{ state: RegionState }> {
   override onJoin(client: Client, options: unknown): void {
     const region = this.world.region;
     const used = new Set([...this.state.visitors.values()].map(visitor => visitor.slot));
-    const slot = region.spawns.findIndex((_, index) => !used.has(index));
+    // sessionId, slot e posição pertencem ao servidor. Campos extras do cliente são ignorados.
+    const token = this.readProfileToken(options);
+    const saved = token && this.profileStore ? this.profileStore.get(token) : undefined;
+    const race = (saved?.race ?? 'humano') as PlayableRaceId;
+    const slot = selectSpawnSlot(region.spawns.length, used, race, this.regionKey === 'continent');
     const spawn = region.spawns[slot];
     if (!spawn) throw new ServerError(503, 'Região sem ponto de entrada disponível.');
-    // sessionId, slot e posição pertencem ao servidor. Campos extras do cliente são ignorados.
+    const restoredQuest = region.adventure ? (saved?.quest ?? 0) : 0;
+    const restoredReturns = region.adventure ? (saved?.returns ?? 0) : 0;
+    const restoredEnemyHP = region.adventure ? (restoredQuest >= 3 ? 0 : region.adventure.tuning.enemyHP) : 0;
     const visitor = new Visitor({
-      nickname: readNickname(options), slot, x: spawn.x, z: spawn.z,
-      hp: region.adventure?.tuning.maxHP ?? 100, enemyHP: region.adventure?.tuning.enemyHP ?? 0,
+      nickname: saved?.accountEmail ? saved.nickname : readNickname(options), race, slot, x: spawn.x, z: spawn.z,
+      hp: region.adventure?.tuning.maxHP ?? 100, enemyHP: restoredEnemyHP,
+      quest: restoredQuest, returns: restoredReturns, saved: !!(token && this.profileStore),
     });
     this.state.visitors.set(client.sessionId, visitor);
+    if (token && this.profileStore) {
+      this.profileTokens.set(client.sessionId, token);
+      this.profileCharacterIds.set(client.sessionId, saved?.characterId);
+      this.persistVisitor(client.sessionId, visitor);
+    }
     if (region.adventure) this.adventures.set(client.sessionId, new AdventureSession(visitor, region));
     console.info(`[sala ${this.roomId}] entrou ${client.sessionId}`);
   }
@@ -176,6 +288,8 @@ export class TechnicalRoom extends Room<{ state: RegionState }> {
   override onLeave(client: Client): void {
     this.state.visitors.delete(client.sessionId);
     this.adventures.delete(client.sessionId);
+    this.profileTokens.delete(client.sessionId);
+    this.profileCharacterIds.delete(client.sessionId);
     this.intentions.delete(client.sessionId);
     this.inputRates.delete(client.sessionId);
     this.receivedSequences.delete(client.sessionId);
@@ -189,3 +303,4 @@ export class TechnicalRoom extends Room<{ state: RegionState }> {
 }
 
 export class AdventureRoom extends TechnicalRoom { protected override regionKey = 'adventure' as const; }
+export class ContinentRoom extends TechnicalRoom { protected override regionKey = 'continent' as const; }

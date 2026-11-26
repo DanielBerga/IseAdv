@@ -1,6 +1,6 @@
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { compileContent } from './content-compiler.ts';
-for (const name of ['technical','adventure']) {
+for (const name of ['technical','adventure','continent']) {
   const source = new URL('../content/regions/'+name+'.json', import.meta.url);
   const serialized = await compileContent(await readFile(source, 'utf8'), new URL('../apps/client/public/', import.meta.url));
   const compiled = JSON.parse(serialized), content = compiled.content;

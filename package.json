@@ -24,6 +24,7 @@
     "package:local": "npm run typecheck && npm run build && node scripts/package.mjs",
     "start:server": "npm run start -w @isekai/server",
     "preview:client": "npm run preview -w @isekai/client",
+    "tunnel": "node scripts/tunnel-local.mjs",
     "content:build": "npm run build -w @isekai/shared && node --import tsx scripts/content-build.ts",
     "asset:test": "node scripts/create-test-glb.mjs",
     "editor:prepare": "node --import tsx scripts/editor-pilot-cli.ts prepare",

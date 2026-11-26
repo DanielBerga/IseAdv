@@ -4,3 +4,7 @@ pilots/editor-m13/**/*.json text eol=lf
 pilots/world-edit/**/*.json text eol=lf
 *.babylonbinarymeshdata binary
 *.glb binary
+*.bin binary
+*.blend binary
+*.png binary
+*.jpg binary

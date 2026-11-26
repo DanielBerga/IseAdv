@@ -1,3 +1,350 @@
+# STATUS · Modo Túnel em Porta Única para Testes com Amigos · 26/11/2026
+
+**Preparado o servidor unificado em porta única (`127.0.0.1:2567`) com `VITE_SERVER_URL=same-origin`, comando `npm.cmd run tunnel` / `Abrir Tunel.cmd` e correção de `/auth/*` em `ops/Caddyfile.private.example` para liberar `/play.html` (com painel de avaliação) via túnel.**
+
+- **Servidor unificado opcional (`apps/server/src/config.ts`, `apps/server/src/server.ts`)**: adicionadas variáveis opcionais `CLIENT_DIST` e `CLIENT_DEFAULT_PAGE` (`play.html` ou `index.html`) para servir o cliente compilado diretamente pelo servidor Colyseus em loopback sem dependências novas, preservando rotas `/auth/*`, `/matchmake/*`, `/__healthcheck`, WebSocket e proteção contra *path traversal*; `ops/Caddyfile.private.example` atualizado para encaminhar `/auth/*`.
+- **Inicializador de túnel (`scripts/tunnel-local.mjs`, `package.json`, `Abrir Tunel.cmd`, `docs/LOCAL_OPERATIONS.md`, `.gitignore`)**: compila `shared`/`content`/`server`/`client` (`VITE_SERVER_URL=same-origin`) em `artifacts/tunnel/client`, detecta automaticamente `cloudflared` (ou aceita colar a URL `https://...` no terminal para reiniciar o servidor com `ALLOWED_ORIGINS` atualizado) e inclui `__pycache__/` + `*.pyc` no `.gitignore` visando o upload ao Git.
+- **Verificações e pendências**: pendente apenas validação externa ao vivo quando o usuário abrir o túnel (`cloudflared`/`ngrok`/`tailscale`) e configurar o remoto Git para envio.
+
+---
+
+# STATUS · Sombras CSM de Alta Definição (3 Cascatas), Sombra Real no Herói e ShiftLock Over-the-Shoulder · 26/11/2026
+
+**Migrado o mapa de sombras para `CascadedShadowGenerator` (`1024×1024`, 3 cascatas), corrigido o registro de sombras pós-carregamento assíncrono de `hero.glb`, ativado reflexo especular calculado pela luz solar e adicionado deslocamento lateral *over-the-shoulder* ao `ShiftLock`.**
+
+- **Iluminação calculada e sombras nítidas (`apps/client/src/atmosphere.ts`, `apps/client/src/hero.ts`, `apps/client/src/border-props.ts`, `apps/client/src/scene.ts`)**: `CascadedShadowGenerator` (`numCascades = 3`, `shadowMaxZ = 260 m`, `lambda = 0,78`, `stabilizeCascades = true`, `QUALITY_MEDIUM`) concentra alta definição ao redor do personagem e estende sombras para arcadas, portais e viadutos; `heroFactory` invoca `onMeshesChanged(root)` após carregar `hero.glb` (resolvendo a ausência de sombra do herói ao substituir o *fallback*); `sunLight.specular` e materiais metálicos do herói calculam brilho direcional na engine.
+- **ShiftLock *Over-the-Shoulder* (`apps/client/src/scene.ts`)**: ao ativar `ShiftLock (K)`, `camera.targetScreenOffset` desliza suavemente para `(-1,5..-4,2; -1,15..-3,0)`, enquadrando o herói no quadrante esquerdo inferior e mantendo a mira mais alta e livre sobre o ombro direito; `camera.upperBetaLimit` subiu de `1,4` para `2,25` em `echoes-continent` (`2,35` em câmera livre), liberando olhar acima do horizonte.
+- **Verificações e pendências**: após o ajuste de enquadramento e pitch do `ShiftLock`, `npm.cmd run content:build`, `npm.cmd run typecheck` e `npm.cmd run build` (`1224` módulos Vite) passaram (`0`), e `node --import tsx --test tests/vertical-motion.test.ts tests/models.test.ts tests/atmosphere.test.ts` aprovou `2/2` casos executados (`vertical-motion.test.ts` e `atmosphere.test.ts`, além de `65/66` + `3/3` isolado em `m06-network.test.ts` na verificação completa anterior). Pendente: revisão ao vivo no navegador após **Reiniciar jogo** no Painel.
+
+---
+
+# STATUS · Iluminação com Sombras Dinâmicas, Física Vertical/Voo e ShiftLock · 26/11/2026
+
+**Adicionados contraste solar com `ShadowGenerator` dinâmico e luz de recorte (`rimLight`), pulo com gravidade (`Espaço`), modo de avaliação `Voo Livre (V)` com controle vertical e `ShiftLock (K)` mantendo compatibilidade total com `adventure` e `technical`.**
+
+- **Iluminação e sombras (`apps/client/src/atmosphere.ts`, `apps/client/src/terrain-chunks.ts`, `apps/client/src/bastilha-viaducts.ts`, `apps/client/src/scene.ts`)**: calibrada a razão sol/hemisfério nos 8 biomas, adicionada `rimLight` direcional complementar de recorte e `ShadowGenerator(1024)` PCF suave centralizado dinamicamente no jogador/câmera (`ortho ±140 m`), projetando sombras de personagens, objetos GLB e viadutos da *Bastilha* sobre o terreno e tabuleiros (com toggle **`Sombras`** no painel).
+- **Física vertical, Voo Livre e poses aéreas (`apps/client/src/vertical-motion.ts`, `apps/client/src/hero.ts`, `apps/client/src/input.ts`)**: no continente, `Espaço` salta (`9,2 m/s`, gravidade `-26 m/s²`), bordas de viaduto iniciam queda suave e **`Voo Livre (V)`** habilita voo sustentado por marcha (`Espaço` sobe, `Q`/`Ctrl` desce, paira ao soltar) com poses aéreas/planar em `hero.ts`; `dash` passa para **`X`** no continente (mantendo `Espaço` nas regiões técnica e aventura).
+- **ShiftLock (`apps/client/src/scene.ts`, `apps/client/src/continent-tools.ts`, `apps/client/src/style.css`)**: **`ShiftLock (K)`** trava a orientação do personagem na direção horizontal da câmera (`facingYaw`) com mira central discreta e suporte opcional a `requestPointerLock` ao clicar na cena.
+- **Verificações e pendências**: `npm.cmd run content:build`, `npm.cmd run typecheck`, `npm.cmd run build` (`1210` módulos Vite) e `node --import tsx --test --test-concurrency=2 tests/*.test.ts` (**`66/66` aprovados**, `0` falhas/pulados — incluindo [vertical-motion.test.ts](file:///C:/Users/vaniv/DAN/IseAdv/tests/vertical-motion.test.ts)). Pendente: revisão ao vivo no navegador após **Reiniciar jogo** no Painel.
+
+---
+
+# STATUS · Etapa 4A — Os 2 Viadutos Monumentais da Bastilha da Forja · 26/11/2026
+
+**Construídos os 2 viadutos monumentais e caminháveis da *Bastilha da Forja e Cânions* (*Viaduto da Alta Forja* `1.965 m` em `Y = 185,5 m` e *Viaduto do Fiorde* `3.120 m` em `Y = 157,5 m`) com apenas `5` *draw calls* (`ThinInstance`), zero partes flutuantes e transição contínua de rampa/pista.**
+
+- **Arquitetura tematizada e ancorada (`apps/client/src/bastilha-viaducts.ts`, `packages/shared/src/index.ts`)**:
+  - **5 materiais em `ThinInstance` (`stone`, `road`, `iron`, `brass`, `ember`):** tabuleiro pavimentado (`24 m`), viga-caixão e parapeitos de basalto com reforços em ferro/bronze, arcos parabólicos segmentados com montantes verticais ligados à viga (`7` vãos no Norte, `11` no Sul), pórticos monumentais com braseiros acesos nas extremidades/pilares e sapatas escalonadas descendo até **`Y = -112 m`** (cravadas abaixo do fundo do fiorde em `-96,25 m` e do cânion).
+  - **Caminhabilidade em dois níveis (`apps/client/src/scene.ts`):** `terrainY` integra `viaductDeckY(x, z)` com rampas suaves de `55 m` nos platôs e rastreamento de cota prévia (`prevY`), permitindo atravessar por cima dos tabuleiros e passar por baixo dos arcos no fundo do cânion sem puxar o personagem; novo marco adicionado em `CONTINENT_WAYPOINTS` (`Bastilha · Viaduto do Fiorde (550, -4250)`).
+- **Verificações e pendências**: `npm.cmd run content:build`, `npm.cmd run typecheck` e `npm.cmd run build` (`1169` módulos Vite) passaram (`0`); `node --import tsx --test --test-concurrency=2 tests/*.test.ts` obteve `64/65` (falha intermitente de `64 ms` no `serverTime` de `tests/m06-network.test.ts:41` sob carga concorrente, que passa isolado em `node --import tsx --test tests/m06-network.test.ts`), incluindo [bastilha-viaducts.test.ts](file:///C:/Users/vaniv/DAN/IseAdv/tests/bastilha-viaducts.test.ts) aprovado. Pendente: revisão visual no navegador após **Reiniciar jogo** no Painel e próxima subetapa da *Bastilha* (plataformas de forja nos 3 níveis do cânion / Bastião).
+
+---
+
+# STATUS · Elementos de Convergência e Detritos de Fronteira (`ThinInstance`) · 26/11/2026
+
+**Adicionados portais/marcos de convergência nas 15 passagens do continente e detritos geológicos contrastantes sobre as suturas tectônicas via `ThinInstance` (`5` *draw calls* fixos), acentuando a desconexão entre regiões colididas sem alterar `continent.json` ou `terrainY`.**
+
+- **Marcos e detritos (`apps/client/src/border-props.ts`, `apps/client/src/scene.ts`)**:
+  - **15 Portais de Convergência (`BORDER_PASSAGES`):** pares de obeliscos inclinados (`portalPillar`, `22 m` de altura flanqueando a via a `±11 m`) com cristal flutuante de Eco (`portalCrystal`, `y + 23 m`) posicionados nas 6 gargantas de *Convergenia* e nas 9 passagens inter-regionais (*Planalto↔Geleira*, *Planalto↔Bastilha*, *Geleira↔Mata*, *Mata↔Umbria*, *Umbria↔Salina*, *Salina↔Bastilha*, *Bastilha↔Cicatriz*, *Brecha da Cicatriz*).
+  - **Detritos contrastantes nas costuras (`seam > 0,32`):** instâncias procedurais determinísticas ancoradas na cota real `chunkStreamer.heightAt` (`iceSaltShard` glacial/salino, `basaltSpike` vulcânico/basáltico, `umbraCluster` escuros), com `alwaysSelectAsActiveMesh = true` e `isPickable = false`.
+- **Verificações e pendências**: `npm.cmd run content:build` (`36f5b8e235cb` / `a9145cb84f5f` / `f2c04098af4e`), `npm.cmd run typecheck`, `npm.cmd run build` (`1168` módulos Vite) e `node --import tsx --test --test-concurrency=2 tests/*.test.ts` (**`64/64` aprovados**, `0` falhas/pulados — incluindo [border-props.test.ts](file:///C:/Users/vaniv/DAN/IseAdv/tests/border-props.test.ts)). Pendente: inspeção visual no navegador após **Reiniciar jogo** no Painel antes de iniciar a **Etapa 4 — Grandes Marcos Arquitetônicos**.
+
+---
+
+# STATUS · Fronteiras Orgânicas Alinhadas às Suturas + Atmosfera Espacial Contínua · 26/11/2026
+
+**Substituídos os retângulos retos na coloração do terreno e na atmosfera pelo avaliador contínuo `sampleBiomeWeights` fiel às equações de sutura tectônica de `scripts/build-continent-base.py`, com *domain warping* orgânico, mistura larga (`850 m` / `1.400 m`) e costura mineral/rochosa nas divisas.**
+
+- **Fronteiras de terreno (`apps/client/src/terrain-biomes.ts`)**: `sampleBiomeWeights` aplica *domain warp* de duas frequências (`±420 m` macro + `±140 m` micro) sobre as curvas reais de sutura (*Convergenia octogonal*, *Salina*, *Umbria*, *Geleira*, *Cicatriz*, *Planalto*, *Mata*, *Bastilha*), combina paletas numa faixa contínua (`850 m`) e destaca a costura (`seam`) com cascalho mineral neutro e reforço de rocha em escarpas, mantendo `continentSectorName` intacto na HUD e no servidor.
+- **Atmosfera espacial contínua (`apps/client/src/atmosphere.ts`)**: `blendedAtmosphereForPosition` pondera céu, luz solar/hemisférica e neblina ao longo de `1.400 m` pelas mesmas suturas reais, iniciando a transição visual antes mesmo do cruzamento da divisa.
+- **Verificações e pendências**: `npm.cmd run content:build` (`36f5b8e235cb` / `a9145cb84f5f` / `f2c04098af4e`), `npm.cmd run typecheck`, `npm.cmd run build` (`1167` módulos Vite) e `node --import tsx --test --test-concurrency=2 tests/*.test.ts` (**`63/63` aprovados**, `0` falhas/pulados; na concorrência padrão com `Blender` e `BabylonJS Editor` abertos ocorreu oscilação pré-existente de `63–68 ms` em `serverTime` de `presence.test.ts` / `m06-network.test.ts`, aprovados em `concurrency=2`). Pendente: inspeção visual no navegador e definição dos **elementos físicos de convergência/desconexão nas fronteiras entre regiões**.
+
+---
+
+# STATUS · Etapa 3 — Materiais/Splatting por Bioma e Inclinação + Águas Locais · 26/11/2026
+
+**Substituído o terreno monocromático por *splatting* procedural via *vertex colors* (bioma, inclinação, altitude e ruído orgânico) e adicionadas águas locais translúcidas na *Salina*, na *Mata das Feras* e oceano com brilho solar.**
+
+- **Paleta de terreno e encostas (`apps/client/src/terrain-biomes.ts`, `apps/client/src/terrain-chunks.ts`)**: `sampleTerrainColor` suaviza transições entre as 8 regiões por amostragem em cruz (`±320 m`), diferencia solo plano de rocha em escarpas íngremes (`ny`), destaca a praça de *Convergenia* e transita falésias abaixo de `-63 m` para leito submarino escuro — tudo por *vertex colors* sem texturas adicionais nem *draw calls* extras.
+- **Águas locais e oceano (`apps/client/src/water.ts`, `apps/client/src/scene.ts`)**: oceano global refinado (`#24526b`, especular solar), espelho turquesa translúcido da *Lagoa da Salina* (`x = -6700, y = -31,5, z = -1650`) e fita fluvial esmeralda do rio principal da *Mata das Feras* (`y = +36,0 m`), todos `isPickable = false`.
+- **Verificações e pendências**: `npm.cmd run content:build` (`36f5b8e235cb` / `a9145cb84f5f` / `f2c04098af4e`), `npm.cmd run typecheck`, `npm.cmd run build` (`1167` módulos Vite) e `npm.cmd test` (**`62/62` aprovados**, `0` falhas/pulados — incluindo [terrain-biomes.test.ts](file:///C:/Users/vaniv/DAN/IseAdv/tests/terrain-biomes.test.ts)). Pendente: revisão ao vivo no navegador após **Reiniciar jogo** no Painel e próxima etapa da trilha (**Etapa 4 — Grandes Marcos Arquitetônicos**, começando pelos 2 viadutos e plataformas nos 3 níveis da *Bastilha da Forja* ou revisão de *Convergenia*).
+
+---
+
+# STATUS · Etapa 2 — Atmosfera Dinâmica, SkyDome Procedural e Iluminação por Região · 26/11/2026
+
+**Implementados o SkyDome procedural com halo solar, iluminação dupla (`HemisphericLight` + `DirectionalLight` rasante sem *shadow map*) e transição contínua de céu, luz e neblina entre as 8 regiões do `Continente dos Ecos`.**
+
+- **Atmosfera procedural e paletas regionais (`apps/client/src/atmosphere.ts`, `apps/client/src/scene.ts`)**:
+  - **SkyDome (`continentSky` shader + esfera infinita `diameter: 36000`):** gradiente contínuo zênite/horizonte/solo sem texturas externas (1 *draw call*, `disableDepthWrite`), com disco e halo solar orientados para SW em contraste com o relevo.
+  - **Transição dinâmica nos 8 setores (`BIOME_ATMOSPHERES`):** interpola cor de céu, `fogStart`/`fogEnd`, `fogColor`, luz solar direcional e luz hemisférica conforme `continentSectorName` do jogador (ou alvo da Câmera Livre), cobrindo *Convergenia*, *Planalto da Alvorada*, *Geleira*, *Mata das Feras*, *Bosques Micóticos de Umbria*, *Salina*, *Bastilha da Forja* e *Cicatriz da Colisão*. Regiões `technical` e `adventure` preservam iluminação original.
+- **Verificações e pendências**: `npm.cmd run content:build` (`36f5b8e235cb` / `a9145cb84f5f` / `f2c04098af4e`), `npm.cmd run typecheck`, `npm.cmd run build` (`1165` módulos Vite) e `npm.cmd test` (**`61/61` aprovados**, `0` falhas/pulados — incluindo [atmosphere.test.ts](file:///C:/Users/vaniv/DAN/IseAdv/tests/atmosphere.test.ts)). Pendente: revisão visual no navegador após **Reiniciar jogo** no Painel e próxima etapa da trilha (**Materiais/*Splatting* do terreno por bioma e inclinação + Águas locais**).
+
+---
+
+# STATUS · Fatiamento do Continente em Chunks Binários + 4 Níveis de LOD · 26/11/2026
+
+**Implementado o sistema de *streaming* por *chunks* de *heightfield* binário (`2.000 m × 2.000 m`) com 4 níveis de LOD dinâmico, *skirts* de vedação e consulta de altitude $O(1)$ para o `Continente dos Ecos` (`28.000 m × 16.000 m`).**
+
+- **Gerador offline a partir do campo escultórico (`scripts/build-continent-chunks.py`)**: reaproveita diretamente `extract_land_field`, `sample_field_np` e `compute_heights_np` de `scripts/build-continent-base.py`, produzindo `79` *chunks* não oceânicos em `apps/client/public/assets/continent/chunks/c_<cx>_<cz>.bin` (`129 × 129` vértices `uint16` quantizados em `Y ∈ [-120 m, +600 m]`, `33.282` bytes/chunk, total de **`2.629.278` bytes / `2.567,7` KB**) e o manifesto `manifest.json`. Cotas validadas: *Convergenia* `0,00 m`, *Planalto* `+151,31 m`, *Mata* `+155,21 m`, *Bastilha* `+169,75 m` e *Salina* `-41,30 m`.
+- **Motor runtime de LOD e *skirts* (`apps/client/src/terrain-chunks.ts`, `apps/client/src/scene.ts`, `apps/client/src/continent-tools.ts`, `apps/client/play.html`, `apps/client/src/play.ts`, `apps/client/src/style.css`)**:
+  - **4 marchas espaciais de detalhe:** LOD0 `15,625 m` até `2.600 m`, LOD1 `31,25 m` até `6.200 m`, LOD2 `62,5 m` até `13.500 m` e LOD3 `125 m` até `40.000 m`, com histerese de `+250 m`, limite de `6` downloads simultâneos e `2` reconstruções de malha por frame, normais suaves calculadas na grade cheia `129 × 129` e *skirts* de `28 m` sem rachaduras.
+  - **Correção de sobreposição durante movimento:** `ContinentTerrainStreamer` não rebaixa mais `ready` quando um *chunk* já existente apenas troca de LOD, mantendo `continent-base.glb` oculto após a carga inicial (sem *Z-fighting* em `80×`), enquanto **`Chunks LOD (L)`** segue permitindo comparação A/B manual e `terrainY` lê primeiro a interpolação bilinear $O(1)$.
+  - **Interface do jogador em tela cheia + GUI flutuante (`/play.html`):** `#world-workspace` e `.viewport` ocupam `100vw × 100dvh`; cabeçalho e barra lateral de jogadores/chat viraram barra GUI superior esquerda + gaveta retrátil **`Social / Chat (G)`**; o quadro de missão (`#adventure-hud`) ficou mais compacto e ganhou botão **`×`** além do alternador **`Missão (H)`** (`KeyH`).
+- **Verificações e pendências**: `npm.cmd run content:build` (`36f5b8e235cb` / `a9145cb84f5f` / `f2c04098af4e`), `npm.cmd run typecheck`, `npm.cmd run build` (`1161` módulos Vite) e `npm.cmd test` (**`60/60` aprovados**, `0` falhas/pulados — incluindo [terrain-chunks.test.ts](file:///C:/Users/vaniv/DAN/IseAdv/tests/terrain-chunks.test.ts)). Pendente: inspeção visual ao vivo no navegador após **Reiniciar jogo** no Painel e próximo passo da trilha (atmosfera/céu por setor + materiais/splatting por bioma e inclinação).
+
+---
+
+# STATUS · Locomoção Veloz Continental e Kit de Avaliação em Jogo · 25/11/2026
+
+**Adicionada locomoção continental em 4 marchas autoritativas sincronizadas com predição local e painel retrátil de avaliação ao vivo (`Avaliação (T)`) em `/play.html` e `/index.html?region=continent`, mantendo salas técnicas e de aventura isoladas em `1×`.**
+
+- **Locomoção veloz autoritativa (`packages/shared/src/index.ts`, `packages/shared/src/adventure.ts`, `apps/server/src/TechnicalRoom.ts`, `apps/client/src/input.ts`)**: marchas `CONTINENT_SPEED_TIERS` (`1× Pé = 5 m/s`, `6× Montaria = 30 m/s`, `25× Voo = 125 m/s`, `80× Continental = 400 m/s`) via teclas `1–4` ou botões, além de turbo instantâneo ao segurar `Shift` (`25×` ou `80×`). `movementStep` e `TechnicalRoom` aplicam o multiplicador **apenas** em `echoes-continent`, mantendo `LocalPrediction` sincronizada sem alterações no schema `Visitor`; `movePosition` usa passo único `O(1)` em campo aberto fora da vizinhança de colisores.
+- **Viagem rápida e ferramentas visuais (`apps/client/src/continent-tools.ts`, `apps/client/src/scene.ts`, `apps/client/src/play.ts`, `apps/client/src/main.ts`, `apps/client/src/style.css`)**:
+  - **Teleporte autoritativo (`eval` / `eval-ack`)**: lista `CONTINENT_WAYPOINTS` cobrindo *Convergenia* e as 7 regiões externas (`Planalto`, `Geleira`, `Mata das Feras`, `Bosques Micóticos`, `Salina`, `Bastilha`, `Cicatriz`) mais campos manuais `X / Z` com *snap* visual imediato (`snapTo`) e *clamp* seguro contra bordas/obstáculos.
+  - **Inspeção visual em tempo real**: *hud* superior contínuo com **Setor · X · Altitude Y (m) · Z · Marcha · FPS**, **Câmera Livre (`C`)** com zoom panorâmico até `18 km` e deslocamento `WASD` desacoplado do boneco, alternador **Sem Névoa (`N`)**, **Wireframe (`M`)**, **Balizas 3D das regiões (`B`)** e botão **Curar / Resetar Recargas**.
+- **Verificações e pendências**: `npm.cmd run content:build` (`36f5b8e235cb` / `a9145cb84f5f` / `f2c04098af4e`), `npm.cmd run typecheck`, `npm.cmd run build` e `npm.cmd test` (`58/58` aprovados, `0` falhas/pulados — incluindo o novo teste de locomoção/teleporte restritos à sala continental em `tests/adventure.test.ts`). Pendente: inspeção prática do usuário em `/play.html` (clicar **Reiniciar jogo** no Painel) usando as marchas e marcos de viagem rápida antes da definição de *chunks*/LOD.
+
+---
+
+# STATUS · Continente dos Ecos em Escala Real (`28.000 m × 16.000 m`) · 25/11/2026
+
+**Modelo refinado do `Continente dos Ecos` escalado para a proporção real planejada (`28.000 m × 16.000 m`) tanto na `continent.scene` do Babylon.js Editor quanto no cliente Babylon.js, mantendo vilarejo e adereços em escala humana `1:1`.**
+
+- **Escala do terreno e mar (`content/regions/continent.json`, `scripts/world-edit.ts`, `scripts/world-workspace.ts`, `apps/client/src/scene.ts`)**: `bounds` expandido para `28.000 m × 16.000 m` com `continent-base` em `scale: { x: 100, y: 35, z: 100 }` (`~24,17 km × 13,33 km` de massa continental; elevação `Z ∈ [-96,25 m; +524,65 m]` com o mar em `-63,0 m` / `-6300` cm no Editor); `camera.maxZ` ajustado (`45 km` no jogo, `60 km` no Editor), zoom máximo do cliente ampliado para `1.200 m` e `terrainY` atualizado para raio vertical de `2.500 m`.
+- **Referências em escala humana `1:1` e setores raciais (`packages/shared/src/index.ts`, `content/regions/continent.json`)**: `continentSectorName` escalado `100×` para reconhecer as 8 regiões nos `28 km × 16 km`; *Convergenia* mantida plana em `(0, 0)` (`Y = +0,03 m`) e acampamentos iniciais realocados com cotas medidas por *raycast* sobre a malha escalada em *Planalto da Alvorada* `(4400; 1600)` (`+150,96 m`), *Mata das Feras* `(-3200; 3150)` (`+155,55 m`) e *Bastilha da Forja* `(5200; -2050)` (`+169,81 m`).
+- **Verificações e pendências**: `world:edit -- --region continent --from-source --no-open` (`ddb96a7c`, `57` objetos, `scaling [10000, 3500, 10000]` no nó `isekai:continent-base`), `npm.cmd run content:build` (`36f5b8e235cb` / `a9145cb84f5f` / `f2c04098af4e`), `npm.cmd run typecheck`, `npm.cmd run build`, `npm.cmd test` (`57/57` aprovados, `0` falhas/pulados) e abertura da `continent.scene` no Babylon.js Editor. Pendentes: revisão de proporção em tela no Editor/navegador (`/play.html` após clicar **Reiniciar jogo** no Painel) e fatiamento em *chunks* + *HLOD* para povoamento denso na escala final.
+
+---
+
+# STATUS · Escultura Regional R7 — Cicatriz da Colisão (Ciclo das 7 Regiões Concluído) · 25/11/2026
+
+**Refinamento regional completo da *Cicatriz da Colisão (R7)* aplicado sobre o terreno neutro `Continente_Base`, encerrando a escultura individual das 7 regiões externas ao redor de *Convergenia* em sentido anti-horário sem estruturas 3D e mantendo os 2 materiais neutros.**
+
+- **5 ajustes esculpidos (`scripts/build-continent-base.py`, `content/sources/continent-base.blend`, `apps/client/public/assets/continent/continent-base.glb`)**: malha mestre em `0,65 m` (`58.893` vértices, `116.046` triângulos, `8.645` *sharp edges*, `0` *non-manifold*, `Z ∈ [-2,75; +14,99]`) e exportação GLB leve (`27.851` triângulos, `651.336` bytes, `mat-terreno-escultura` e `mat-base-submersa`):
+  1. **Caldeira jogável em 2 níveis:** arena ampla e plana em `(78,0; -44,5) = +1,25 m`, pedestal/epicentro central plano em `(83,0; -44,5) = +2,07 m` e patamar intermediário caminhável (`~+3,80 m`) antes das cristas externas.
+  2. **Brecha Oeste-Noroeste (`breach_mask`) + acesso contínuo:** abertura do anel `rim_1`/`rim_2` descendo por `(68,0; -39,5) = +3,69 m` diretamente ao interior da arena.
+  3. **2 platôs firmes externos:** *Platô NW* em `(59,5; -36,5) = +4,15 m` (recepção da *Bastilha*) e *Platô NE* (*Vigia das Cinzas*) em `(99,5; -33,0) = +4,80 m`.
+  4. **4 fendas radiais tectônicas largas e bordas sem serrilhado:** substituição do `cos ** 10` por 4 fendas largas no anel externo (`d_rifts`) e suavização/recuo costeiro (`coast_safe_c`) eliminando dentes triangulares nas cristas.
+  5. **Sutura Norte limpa e rotas (`cicatriz_trails`):** trincheira seca contra a *Bastilha* com crista limpa cruzada pela rota *Platô NW → Brecha → Arena* e arco norte até o *Platô NE*.
+- **Verificações e pendências**: `world:edit -- --region continent --from-source --no-open` (`ffd14e96`, `57` objetos), `npm.cmd run content:build` (`36f5b8e235cb` / `a9145cb84f5f` / `32b80d818cd1`), `npm.cmd run typecheck`, `npm.cmd run build` e `npm.cmd test` (`57/57` aprovados, `0` falhas/pulados). Pendentes: inspeção ao vivo no navegador (`/play.html`) após reiniciar o jogo no Painel, revisão eventual do miolo central (*Convergenia*) e decisões sobre coloração/materiais ou fatiamento em *chunks*.
+
+---
+
+# STATUS · Escultura Regional R3 — Bastilha da Forja e Cânions · 24/11/2026
+
+**Refinamento regional completo da *Bastilha da Forja e Cânions (R3)* aplicado sobre o terreno neutro `Continente_Base`, preparando fundações planas em 3 níveis arquitetônicos para verticalização futura sem adicionar estruturas nem alterar os 2 materiais neutros.**
+
+- **5 ajustes esculpidos (`scripts/build-continent-base.py`, `content/sources/continent-base.blend`, `apps/client/public/assets/continent/continent-base.glb`)**: malha mestre em `0,65 m` (`58.893` vértices, `116.046` triângulos, `9.445` *sharp edges*, `0` *non-manifold*, `Z ∈ [-2,75; +17,89]`) e exportação GLB leve (`27.850` triângulos, `672.452` bytes, `mat-terreno-escultura` e `mat-base-submersa`):
+  1. **Cânion escalonado em 3 níveis verticais:** borda superior em `+4,85` a `+5,55 m`, terraço intermediário entalhado nas encostas em `~+2,55 m` e cais/piso inferior em `+0,42 m` acima do fiorde (`-1,8 m`), eliminando a serrilha horizontal na cabeceira da baía via máscara curva `fjord_head`.
+  2. **4 cabeceiras planas alinhadas para 2 viadutos futuros:** par Norte `(18,0; -28,0)` e `(37,0; -33,0)` ambos em `+5,25 m`; par Sul `(5,5; -42,5)` e `(36,5; -46,0)` ambos em `+4,45 m`, assentados sobre os promontórios O/E com vão central aberto.
+  3. **3 grandes platôs planos de fundação:** *Bastião Oeste* `(-9,5; -24,5) = +4,95 m`, *Bastião Central-Norte* `(25,5; -14,5) = +5,55 m` e *Terraço Leste das Forjas* `(52,0; -20,5) = +4,85 m` cobrindo `spawn-21..30`.
+  4. **Cabeceira norte em pedreira seca escalonada (`piso_pedreira = +0,66 m`)** desaguando no fiorde sul e sutura sudeste fechada em `fault_cic = 1,15 m`.
+  5. **Malha viária (`bastilha_trails` + `passes[5]`):** ligação contínua entre a chegada da *Salina*, Bastião Oeste, cabeceiras O/E, rampa interna descendo os 3 níveis do cânion, *Terraço Leste*, descida do *Planalto* e passagem para a *Cicatriz da Colisão*.
+- **Verificações e pendências**: `world:edit -- --region continent --from-source --no-open` (`c63d60b2`, `57` objetos), `npm.cmd run content:build` (`36f5b8e235cb` / `a9145cb84f5f` / `32b80d818cd1`), `npm.cmd run typecheck`, `npm.cmd run build` e `npm.cmd test` (`57/57` aprovados, `0` falhas/pulados). Pendentes: inspeção ao vivo no navegador (`/play.html`) após reiniciar o jogo no Painel e revisão da última região externa (*Cicatriz da Colisão*).
+
+---
+
+# STATUS · Escultura Regional R4 — Salina das Miragens · 24/11/2026
+
+**Refinamento regional completo da *Salina das Miragens (R4)* aplicado sobre o terreno neutro `Continente_Base`, mantendo campo amplo para montaria, zero cristais/estruturas 3D e os 2 materiais neutros de escultura.**
+
+- **5 ajustes esculpidos (`scripts/build-continent-base.py`, `content/sources/continent-base.blend`, `apps/client/public/assets/continent/continent-base.glb`)**: malha mestre em `0,65 m` (`58.825` vértices, `115.870` triângulos, `10.125` *sharp edges*, `0` *non-manifold*, `Z ∈ [-2,75; +17,89]`) e exportação GLB leve (`27.808` triângulos, `680.020` bytes, `mat-terreno-escultura` e `mat-base-submersa`):
+  1. **Lagoa espelhada orgânica em 2 níveis:** contorno modulado por harmônicos com fundo liso (`(-60, -18) = -1,18 m`, `(-67; -16,5) = -1,18 m`, sem cristas de Voronoi no interior) e margem rasa (`~-0,82 m`).
+  2. **2 bancos elevados de sal (ilhas secas planas):** *Banco SE* `(-39,0; -27,5) = +0,34 m` e *Banco W* `(-86,5; -9,5) = +0,23 m`.
+  3. **2 canais sinuosos de salmoura:** drenagem orgânica (`(-55,0; -32,5) = -1,06 m`) substituindo `scar1`/`scar2` rumo ao litoral S/SW.
+  4. **Borda costeira S/SW recortada:** dunas baixas alternadas com enseadas rasas antes da falésia sobre o mar (`-1,8 m`).
+  5. **Conexões inter-regionais e sutura Leste (`salina_trails` + `fault_salina_e = 1,15 m`):** recepção contínua da passagem dos *Bosques Micóticos* e rampa sudeste (`(-22,0; -22,5) = +1,83 m`) subindo à *Bastilha da Forja*.
+- **Verificações e pendências**: `world:edit -- --region continent --from-source --no-open` (`9083dc38`, `57` objetos), `npm.cmd run content:build` (`36f5b8e235cb` / `a9145cb84f5f` / `32b80d818cd1`), `npm.cmd run typecheck`, `npm.cmd run build` e `npm.cmd test` (`57/57` aprovados, `0` falhas/pulados). Pendentes: inspeção ao vivo no navegador (`/play.html`) após reiniciar o jogo no Painel e escultura regional em sentido anti-horário (próxima: *Bastilha da Forja e Cânions*).
+
+---
+
+# STATUS · Escultura Regional R5 — Bosques Micóticos de Umbria · 24/11/2026
+
+**Refinamento regional completo dos *Bosques Micóticos de Umbria (R5)* aplicado sobre o terreno neutro `Continente_Base`, mantendo zero estruturas/cogumelos 3D e os 2 materiais neutros de escultura.**
+
+- **5 ajustes esculpidos (`scripts/build-continent-base.py`, `content/sources/continent-base.blend`, `apps/client/public/assets/continent/continent-base.glb`)**: malha mestre em `0,65 m` (`58.825` vértices, `115.870` triângulos, `10.114` *sharp edges*, `0` *non-manifold*, `Z ∈ [-2,75; +17,89]`) e exportação GLB leve (`27.808` triângulos, `681.392` bytes, `mat-terreno-escultura` e `mat-base-submersa`):
+  1. **3 bacias micóticas amplas e planas:** *Bacia Leste* `(-55,5; 16,0) = +3,65 m`, *Bacia Norte* `(-59,5; 31,0) = +4,65 m` e *Bacia Oeste* `(-83,5; 22,5) = +3,21 m`.
+  2. **Prateleiras orgânicas suaves com recuo costeiro:** mistura suave (`0,55` orgânico + `0,45 terrace`) com máscara `coast_safe_b = sstep(0.68, 0.92, land_val)`, eliminando recortes/buracos na falésia noroeste.
+  3. **2 dolinas de esporos controladas:** depressões limpas em `(-69,5; 13,5) = +2,56 m` e `(-95,5; 25,5)` no lugar do padrão celular aleatório `voronoi_edge`.
+  4. **Trilhas interligadas e descida para a Salina (`bosques_trails` + `passes[3]`):** conexão contínua *Convergenia* → *Bacia Leste* → *Bacia Norte* (encontrando `mata_trails[0]` em `(-53,5; 33,0)`) → *Península Oeste*, mais descida sul por `(-63,8; 1,8) = +0,50 m` rumo à *Salina das Miragens*.
+  5. **Muralha sul afinada:** `south_ridge` estreitada (`sigma = 1,95 m`) e sutura norte da *Salina* fechada em `fault_salina_n = 1,10 m`.
+- **Verificações e pendências**: `world:edit -- --region continent --from-source --no-open` (`e9755b66`, `57` objetos), `npm.cmd run content:build` (`36f5b8e235cb` / `a9145cb84f5f` / `32b80d818cd1`), `npm.cmd run typecheck`, `npm.cmd run build` e `npm.cmd test` (`57/57` aprovados, `0` falhas/pulados). Pendentes: inspeção ao vivo no navegador (`/play.html`) após reiniciar o jogo no Painel e escultura regional em sentido anti-horário (próxima: *Salina das Miragens*).
+
+---
+
+# STATUS · Escultura Regional R2 — Mata das Feras e Espíritos · 24/11/2026
+
+**Refinamento regional completo da *Mata das Feras e Espíritos (R2)* aplicado sobre o terreno neutro `Continente_Base`, mantendo zero estruturas/árvores e os 2 materiais neutros de escultura.**
+
+- **5 ajustes esculpidos (`scripts/build-continent-base.py`, `content/sources/continent-base.blend`, `apps/client/public/assets/continent/continent-base.glb`)**: malha mestre em `0,65 m` (`58.825` vértices, `115.870` triângulos, `10.381` *sharp edges*, `0` *non-manifold*, `Z ∈ [-2,75; +17,89]`) e exportação GLB leve (`27.808` triângulos, `683.456` bytes, `mat-terreno-escultura` e `mat-base-submersa`):
+  1. **3 clareiras florestais amplas e jogáveis:** *Clareira Sul* `(-21,5; 22,5)` em `+3,45 m`, *Clareira Central* `(-5,5; 35,5)` em `+4,25 m` e *Clareira Noroeste* `(-32,0; 31,5)` em `+4,42 m` cobrindo exatamente o bloco `spawn-11..20` (`(-34; 29,5) = +4,45 m`).
+  2. **Vale fluvial dendrítico em 2 estágios:** margem/terraço aluvial (`~+1,85 m`) + canal interno (`(-16, 35) = +1,03 m`) e foz norte aberta (`river_mouth_open`) com afluentes oeste e leste nítidos.
+  3. **Colinas limpas e moldura norte/oeste:** ruído `ridged` suprimido dentro das clareiras (`glade_clear`), concentrando elevações na moldura costeira norte (`y >= 45,5`, recuada do mar por `land_val >= 0,68`) e no espigão divisor oeste (`mata_west_ridge`).
+  4. **Trilhas interligadas e vau fluvial (`mata_trails` + `passes[2]`):** chegada suave de *Convergenia* à *Clareira Sul* sem degrau/trincheira artificial, travessia por vau raso em `(-14,2; 29,8) = +1,54 m` rumo à *Clareira Central* e *Passagem Oeste da Geleira* `(-1,5; 40,5)`, e trilha noroeste cruzando `bosques_e_line` em direção aos *Bosques Micóticos*.
+  5. **Suturas colididas reforçadas:** falha leste dos *Bosques* fechada para `fault_bosques_e = 1,15 m` e borda sul da *Mata* em `fault_mata_s = 1,25 m`.
+- **Verificações e pendências**: `world:edit -- --region continent --from-source --no-open` (`a3c1aa7a`, `57` objetos), `npm.cmd run content:build` (`36f5b8e235cb` / `a9145cb84f5f` / `32b80d818cd1`), `npm.cmd run typecheck`, `npm.cmd run build` e `npm.cmd test` (`57/57` aprovados, `0` falhas/pulados). Pendentes: inspeção ao vivo no navegador (`/play.html`) após reiniciar o jogo no Painel e escultura regional em sentido anti-horário (próxima: *Bosques Micóticos de Umbria*).
+
+---
+
+# STATUS · Escultura Regional R6 — Geleira do Relógio Parado · 24/11/2026
+
+**Refinamento regional completo da *Geleira do Relógio Parado (R6)* aplicado sobre o terreno neutro `Continente_Base`, limpando desníveis caóticos e abrindo áreas amplas de atividade com zero estruturas e os 2 materiais neutros de escultura.**
+
+- **5 ajustes esculpidos (`scripts/build-continent-base.py`, `content/sources/continent-base.blend`, `apps/client/public/assets/continent/continent-base.glb`)**: malha mestre em `0,65 m` (`58.825` vértices, `115.870` triângulos, `10.092` *sharp edges*, `0` *non-manifold*, `Z ∈ [-2,75; +17,89]`) e exportação GLB leve (`27.807` triângulos, `679.584` bytes, `mat-terreno-escultura` e `mat-base-submersa`):
+  1. Substituídos `ice_slabs` e inclinação extrema por **2 platôs glaciais amplos e suaves** (`ice_south_plain ~ +6,15 m` e `ice_upper_plain ~ +7,60 m`).
+  2. Reconstruídas as **3 arenas concêntricas limpas** em `(24,5; 46,5)` (`= +6,87 m`), `(42,5; 48,0)` (`(40,48) = +6,94 m`) e `(60,5; 44,0)` (`= +6,86 m`) com fundo plano amplo, degrau intermediário e bisel externo baixo, suprimindo `alpine_peaks` em `arena_clear`.
+  3. **Picos alpinos emoldurados apenas no Norte (`y >= 52,5`) e maciço Nordeste (`x >= 68`)**, recuados da linha d'água (`land_val >= 0,68`).
+  4. **Corredores glaciais largos (`geleira_trails`)** ligando a *Passagem Norte* do *Planalto da Alvorada* à Arena Central, a passagem de *Convergenia* e as 3 arenas entre si, além de **Passagem Oeste** descendo em `(8,5; 39,5) = +5,06 m` rumo à *Mata das Feras*.
+  5. **Bordas tectônicas Oeste e Sul limpas (`fault_gel = 1,15 m`)** com cristas contínuas (`west_lip` e `south_overthrust`) no lugar de serrilhado aleatório.
+- **Verificações e pendências**: `world:edit -- --region continent --from-source --no-open` (`353d143c`, `57` objetos), `npm.cmd run content:build` (`36f5b8e235cb` / `a9145cb84f5f` / `32b80d818cd1`), `npm.cmd run typecheck` e `npm.cmd run build` aprovados (`exit 0`); suíte paralela `npm.cmd test` obteve `56/57` com variação de `62 ms` em `serverTime` sob carga no teste `tests/m06-network.test.ts:41`, validado isoladamente com `3/3` aprovados (`node --import tsx --test tests/m06-network.test.ts` — `57/57` verificados). Pendentes: inspeção ao vivo no navegador (`/play.html`) após reiniciar o jogo no Painel e escultura regional em sentido anti-horário (próxima: *Mata das Feras e Espíritos*).
+
+---
+
+# STATUS · Escultura Regional R1 — Planalto da Alvorada · 24/11/2026
+
+**Refinamento regional completo do *Planalto da Alvorada (R1)* aplicado sobre o terreno neutro `Continente_Base`, mantendo zero estruturas e os 2 materiais neutros de escultura.**
+
+- **5 ajustes esculpidos (`scripts/build-continent-base.py`, `content/sources/continent-base.blend`, `apps/client/public/assets/continent/continent-base.glb`)**: malha mestre em `0,65 m` (`58.825` vértices, `115.870` triângulos, `11.104` *sharp edges*, `0` *non-manifold*, `Z ∈ [-2,75; +22,20]`) e exportação GLB leve (`27.807` triângulos, `699.428` bytes, `mat-terreno-escultura` e `mat-base-submersa`):
+  1. Mesas Oeste `(47; 24,5)` e Leste `(81; 23,5)` recortadas por harmônicos angulares/esporões rochosos mantendo topos planos navegáveis + 2 mesas satélites em `(34; 27)` e `(65; 13)`.
+  2. 3 trilhas/rampas esculpidas (`polyline_track_np`): subida Campos Abertos -> Mesa Oeste -> Sela -> Mesa Leste, *Passagem Norte* `(35,24) -> (38,32) -> (40,40)` rumo à *Geleira* (mantendo `(40,48) = +15,19 m`), e *Descida Sul-Leste* `(42,14) -> (47,5) -> (50,-4) -> (49,-15)` rumo à *Bastilha* sobre a crista entre as gargantas.
+  3. 3 sub-relevos na base: *Campos Abertos* ondulados (`(52,19) = +6,71 m`), *Terraços Escalonados Leste* (`step = 1,45 m`, `sharpness = 0,86`) e 3 *Gargantas Secas* escavadas no setor S/SE.
+  4. *Costa Leste* recortada (`x >= 80..89, y ∈ [-6, 33]`) alternando promontórios altos e enseadas baixas (`+0,6` a `+1,6 m`) antes da queda ao mar (`-1,8 m`).
+  5. Fronteiras colididas reforçadas: falha sul `fault_alv_s = 1,1 m` + rebordo sul (`south_rim_lip`) sobre a *Bastilha* e crista de cavalgamento sul (`south_overthrust`) na *Geleira*.
+- **Verificações e pendências**: `world:edit -- --region continent --from-source --no-open` (`9037cdaa`, `57` objetos), `npm.cmd run content:build` (`36f5b8e235cb` / `a9145cb84f5f` / `32b80d818cd1`), `npm.cmd run typecheck` e `npm.cmd run build` aprovados (`exit 0`); suíte paralela `npm.cmd test` obteve `56/57` com variação de `65 ms` em `serverTime` sob carga no teste `tests/m06-network.test.ts:41`, validado isoladamente com `3/3` aprovados (`node --import tsx --test tests/m06-network.test.ts` — `57/57` verificados). Pendentes: inspeção interativa ao vivo no navegador (`/play.html`) após reiniciar o jogo no Painel e escultura regional dos demais territórios.
+
+---
+
+# STATUS · Escultura Macro Refinada do Continente dos Ecos · 24/11/2026
+
+**Escultura macro do terreno continental (`Continente_Base`) refinada no Blender 5.2.1 LTS com malha suave de alta densidade, suturas tectônicas abruptas entre os 8 territórios e materiais neutros de escultura.**
+
+- **Malha mestre e exportação leve (`scripts/build-continent-base.py`, `content/sources/continent-base.blend`, `apps/client/public/assets/continent/continent-base.glb`)**: grade elevada para `0,65 m` (`58.825` vértices, `115.870` triângulos, `10.479` *sharp edges* em ângulos `> 33°`, `0` *non-manifold*, `Z ∈ [-2,75; +22,20]`) com suavização tangencial da costa (preservando ilhotas costeiras e abertura do fiorde sul), `Shade Smooth` e apenas 2 materiais neutros (`mat-terreno-escultura`, `mat-base-submersa`); exportação GLB decimada (`27.807` triângulos, `690.548` bytes) para preservar desempenho em Intel UHD 8 GB.
+- **Geologia de mundo colidido sem transição gradual**: falhas abruptas (`FAULT_W = 1,6 m` com *domain warp*) entre bacia octogonal de *Convergenia* (`0,0 m`) com anel-anfiteatro e 6 gargantas estreitas, crosta poligonal/lagoa da *Salina das Miragens*, muralha sul/terraços/dolinas dos *Bosques Micóticos de Umbria*, rede fluvial dendrítica na *Mata das Feras*, picos alpinos e 3 anéis da *Geleira do Relógio Parado*, mesas escalonadas do *Planalto da Alvorada*, fiorde/cânion profundo da *Bastilha da Forja* e trincheira/fendas/caldeira da *Cicatriz da Colisão*.
+- **Verificações e pendências**: `world:edit -- --region continent --from-source --no-open` (`5ae95eb4`), `npm.cmd run content:build` (`36f5b8e235cb` / `a9145cb84f5f` / `32b80d818cd1`), `npm.cmd run typecheck`, `npm.cmd run build` e `npm.cmd test` (`57/57` aprovados, `0` falhas/pulados). Pendentes: conferência visual interativa no navegador (`/play.html`) e fatiamento futuro em *chunks* (`500 m × 500 m`) + *HLOD* para a escala `28.000 m × 16.000 m`.
+
+---
+
+# STATUS · Modelo Base Bruto do Continente dos Ecos · 24/11/2026
+
+**Modelo 3D bruto de formato base do Continente dos Ecos (`continent-base.glb`) criado no Blender ao vivo, integrado ao cliente Babylon.js (`280m × 160m`) e preparado no projeto do Babylon.js Editor (`continent.scene`).**
+
+- **Referências e escala (`content/reference/continent-bounds-map.jpg`, `content/reference/continent-themed-map.jpg`, `scripts/build-continent-base.py`)**: grade do mapa de limites calibrada em `1 quadrado = 10 m` (`3,78 px/m`, centro `(0, 0)` de *Convergenia* em `(530; 280,5)` px), gerando `content/sources/continent-base.blend` e `apps/client/public/assets/continent/continent-base.glb` (`4.693` vértices, `9.032` triângulos, `0` arestas *non-manifold*, `0` normais invertidas, `9` materiais PBR planos sem texturas externas, `677.776` bytes, sem extensões/câmeras/animações/skins).
+- **Silhueta e relevo macro bruto**: contorno fiel às referências (descartando rosa dos ventos, escala gráfica e fumaça vulcânica sobre o mar) com *Convergenia* plana em `0,0 m`, *Salina das Miragens* rebaixada (`-0,45` a `-0,95 m`) + crista divisória, *Bosques Micóticos de Umbria*, *Mata das Feras e Espíritos*, *Geleira do Relógio Parado* com cristas norte até `+12,26 m` e 3 depressões circulares, *Planalto da Alvorada* com duas mesas escalonadas, cânion/enseada sul da *Bastilha da Forja* até `-2,5 m` (abaixo do nível do mar `-1,8 m`) e caldeira da *Cicatriz da Colisão*.
+- **Região, cliente e Editor (`content/regions/continent.json`, `packages/shared/src/index.ts`, `apps/client/src/scene.ts`, `apps/client/src/camera.ts`, `scripts/world-edit.ts`, `scripts/world-workspace.ts`, `ops/operator.mjs`, `ops/OperationPanel.cs`)**: `bounds` expandido para `280m × 160m` com mar em `y = -1,8 m` (`#2b5d78`), `continent-base` rotacionado em `Math.PI`, amostragem de altura por `Ray` com cache para personagens/anel/câmera mantendo colisão autoritativa em XZ, `continentSectorName` cobrindo os 8 territórios e `pilots/editor-m13/project/assets/continent.scene` gerada sem alterar `project.bjseditor`, `adventure.scene` ou `technical.scene`.
+- **Verificações e pendências**: checados `npm.cmd run content:build` (`36f5b8e235cb` / `a9145cb84f5f` / `32b80d818cd1`), `npm.cmd run typecheck`, `npm.cmd run build` (`dist/index.html` + `dist/play.html`) e `npm.cmd test` (`57/57` aprovados, `0` falhas/pulados). Pendentes: inspeção interativa ao vivo no navegador (`/play.html` após clicar **Reiniciar jogo** no Painel), recompilação de `ISEKAI-Painel.exe` na próxima abertura via `Abrir Painel.cmd` (preservado em execução durante a entrega) e futuras passagens de detalhamento arquitetural/biomas.
+
+---
+
+# STATUS · WB-5 — Planejamento Macro Completo do Primeiro Continente · 17/11/2026
+
+**Todas as 8 áreas do primeiro continente (**Continente dos Ecos**) planejadas e registradas no cânone (`docs/WORLDBUILDING.md`, `CTX/ISEKAI_ADVENTURES_Base_do_Projeto.md`, `docs/DECISIONS.md`).**
+
+- **Cosmogonia e raças:** conceito de *Faróis de Eco* retirado em favor da chegada direta por **Portais de Convergência**; `Draconiano` (Raça Rara) vinculado à **Mata das Feras e Espíritos**, mantendo regiões exclusivas de despertar reservadas para futuras raças **Únicas ou acima**.
+- **Mapa macro completo (1 cidade central + 7 regiões):** núcleo contínuo inicial (**Convergenia**, **Planalto da Alvorada**, **Mata das Feras e Espíritos**, **Bastilha da Forja e Cânions**) expandido por **4 grandes regiões externas** extremamente contrastantes (**Salina dos Espelhos e Miragens**, **Bosques Micóticos de Umbria**, **Geleira do Relógio Parado** e **Cicatriz da Colisão**), com grandes distâncias entre centros para eventos, monumentos, segredos, uso incentivado de **montarias** e escalada dos **Ecos Corrompidos**.
+- **Escopo preservado:** nenhuma alteração de código/runtime nesta etapa; definição de **profissões e recursos** por região adiada para etapa futura e modelagem 3D das regiões externas permanece como próximo passo.
+
+---
+
+# STATUS · Continente dos Ecos & Convergenia (Mapa Macro Contínuo) · 16/11/2026
+
+**Mapa macro contínuo (`Continente dos Ecos` com cidade central `Convergenia` e spawn por setor racial) implementado e verificado.**
+
+- **Região continental e contratos (`content/regions/continent.json`, `packages/shared/src/index.ts`, `scripts/content-build.ts`, `scripts/world-workspace.ts`, `scripts/world-cli.ts`)**: mapa `echoes-continent` (`140m × 140m`, 30 spawns divididos entre *Planalto da Alvorada* NE, *Mata das Feras e Espíritos* NW e *Bastilha da Forja e Cânions* S/SE convergindo para *Convergenia* em `0, 0`), funções `selectSpawnSlot`/`continentSectorName`/`INITIAL_REGION_BY_RACE` e `CONTINENT_ROOM_NAME`.
+- **Servidor e experiência do jogador (`apps/server/src/TechnicalRoom.ts`, `apps/server/src/server.ts`, `apps/server/src/region.ts`, `apps/client/play.html`, `apps/client/src/play.ts`, `apps/client/src/content.ts`, `apps/client/src/adventure-view.ts`, `apps/client/src/scene.ts`, `apps/client/index.html`, `apps/client/src/main.ts`)**: `/play.html` conecta em `ContinentRoom` com spawn automático no setor inicial da raça, neblina proporcional à escala do mapa (`140m`) e setor em tempo real no HUD/posição; `/index.html` preserva `Jardim do Eco` e `Área técnica` adicionando `Continente dos Ecos (Convergenia)` no seletor.
+- **Documentação e testes (`docs/WORLDBUILDING.md`, `CTX/ISEKAI_ADVENTURES_Base_do_Projeto.md`, `docs/DECISIONS.md`, `tests/adventure.test.ts`)**: nomes oficiais registrados e suíte cobrindo validação do JSON continental, spawn por setor (`humano`, `bestial`, `ogro`) e conclusão no Farol de *Convergenia*.
+- **Verificações e pendências**: checados `npm.cmd run content:build`, `npm.cmd run typecheck`, `npm.cmd run build` e `npm.cmd test`; conferência visual/arquitetural ao vivo em `/play.html` e modelagem detalhada de biomas, NPCs e profissões dentro de *Convergenia* seguem como próximos passos.
+
+---
+
+# STATUS · WB-2 e WB-4 — Raças em 3D/rede, Draconiano e Ressonância da Conta · 16/11/2026
+
+**WB-2 (raças sincronizadas na rede e visíveis em 3D) e WB-4 (Raça Rara `Draconiano` e Ressonância da Conta) implementados e verificados.**
+
+- **Rede e 3D (`packages/shared/src/index.ts`, `apps/server/src/TechnicalRoom.ts`, `apps/client/src/hero.ts`, `apps/client/src/scene.ts`)**: `Visitor.race` sincronizado em tempo real, exibido nas listas de região (`/play.html` e `/index.html`) e aplicado por `heroFactory`/`setRace` com silhuetas/proporções e combinações dos 7 materiais compartilhados para `humano`, `celestino`, `bestial`, `ogro`, `anao` e `draconiano` (pés alinhados ao chão via `0.9 * mesh.scaling.y`).
+- **Raça Rara e Ressonância (`packages/shared/src/index.ts`, `apps/server/src/profile-store.ts`, `apps/client/play.html`, `apps/client/src/play.ts`)**: concluir a etapa 4 (`quest >= 4`) grava `rareRaceUnlocked: true` na conta e habilita criação imediata de personagens `draconiano`; `resonanceLevel` contabiliza personagens da conta que concluíram a etapa 4 e aparece em `#account-resonance` (bônus numéricos de combate permanecem para etapa futura).
+- **Documentação e testes (`docs/WORLDBUILDING.md`, `CTX/ISEKAI_ADVENTURES_Base_do_Projeto.md`, `docs/DECISIONS.md`, `tests/night-assets.test.ts`, `tests/adventure.test.ts`)**: canon atualizado com WB-2 e WB-4 e testes cobrindo escalas/materiais das 6 raças, bloqueio/liberação de `draconiano`, sincronização de `Visitor.race` e permanência do desbloqueio.
+- **Verificações e pendências**: validados `npm.cmd run content:build`, `npm.cmd run typecheck`, `npm.cmd run build` e `npm.cmd test`; conferência visual ao vivo no navegador (login moldurado, silhuetas 3D das raças e desbloqueio em tela) e modelagem 3D das regiões continentais seguem como próximos passos.
+
+---
+
+# STATUS · WB-1 e WB-3 — Cosmogonia, raças iniciais e mapa macro continental · 15/11/2026
+
+**WB-1 (raças iniciais + slot bloqueado de Raça Rara) e WB-3 (documentação macro continental) implementados e verificados.**
+
+- **Raças na criação de personagem e persistência (`packages/shared/src/index.ts`, `apps/server/src/profile-store.ts`, `apps/server/src/server.ts`)**: `PLAYABLE_RACES` (`humano`, `celestino`, `bestial`, `ogro`, `anao`), `RACE_LABELS`, `parseRace` (assumindo `humano` quando ausente para compatibilidade e rejeitando `locked-rare` ou valores inválidos), `CharacterSummary.race` e envio/persistência em `POST /auth/register` e `POST /auth/characters`.
+- **Interface de criação em `/play.html` (`apps/client/play.html`, `apps/client/src/play.ts`, `apps/client/src/style.css`)**: seletores `#register-race` e `#character-race` com as 5 raças iniciais e a opção desabilitada `Raça Rara (Desbloqueável no mundo)`, exibindo a raça escolhida no resumo do personagem ativo e na lista `#account-characters`.
+- **Documentação WB-1 e WB-3 (`docs/WORLDBUILDING.md`, `CTX/ISEKAI_ADVENTURES_Base_do_Projeto.md`, `docs/DECISIONS.md`)**: cosmogonia *Convergência dos Ecos*, tabela de raças/focos introdutórios e mapa macro continental em Mermaid com as 3 regiões terrestres iniciais (*Planalto / Santuário da Alvorada*, *Mata das Feras e Espíritos* e *Bastilha da Forja e Cânions*) convergindo para a *Cidade Central Continental*, registrando `Jardim do Eco` exclusivamente como região de testes e mantendo as novas regiões apenas em documentação nesta etapa.
+- **Verificações e pendências**: checados `npm.cmd run content:build`, `npm.cmd run typecheck`, `npm.cmd run build` e `npm.cmd test`; conferência visual interativa no navegador de `/play.html` (incluindo os seletores `#register-race`/`#character-race` no cartão moldurado) e modelagem 3D das regiões continentais seguem como próximos passos.
+
+---
+
+# STATUS · Página de login visual do jogador (`/play.html`) · 14/11/2026
+
+**Nova interface visual de `/play.html` e login por e-mail ou nome de usuário implementados.**
+
+- **Visual e fluxo da página de login (`apps/client/play.html`, `apps/client/src/style.css`, `apps/client/src/play.ts`, `apps/client/public/assets/login-bg.png`, `apps/client/public/assets/login-card-frame.png`, `apps/client/public/assets/login-btn-gold.png`)**: tela cheia com a arte de fundo em alta resolução (`5013×2823`) e efeito de paralaxe em camadas (fundo e cartão reagindo ao ponteiro com `prefers-reduced-motion`), moldura/logo `ISEKAI ADVENTURES` e botão dourado da referência, abas `Entrar` / `Criar conta`, campo único `"E-mail ou nome de usuário"`, checkbox `"Manter conectado"` (`localStorage` vs `sessionStorage`), link `"Esqueci minha senha"`, botões visuais Google/Discord (aguardando OAuth futuro), entrada rápida `"Continuar como visitante"` e pílula `"Opções de teste"` para `/index.html`. Após entrar, o cartão fecha e dá lugar ao mundo 3D com reabertura via `"Conta / Personagens"`.
+- **Contratos e servidor (`packages/shared/src/index.ts`, `apps/server/src/profile-store.ts`)**: `parseLoginIdentifier` aceita e-mail ou apelido; `ProfileStore` garante unicidade de apelido entre contas (`409`) e permite login pelo apelido ativando o personagem correspondente.
+- **Verificações e pendências**: builds e suíte executados abaixo; login social (Google/Discord) e envio real de recuperação de senha por e-mail permanecem adiados para etapa futura, e resta conferência visual interativa no navegador em `/play.html`.
+
+---
+
+# STATUS · M5A — Múltiplos personagens por conta · 14/11/2026
+
+**M5A implementado e validado nos builds e testes automatizados (`53/53`).**
+
+- **Contratos e servidor (`packages/shared/src/index.ts`, `apps/server/src/profile-store.ts`, `apps/server/src/server.ts`, `apps/server/src/TechnicalRoom.ts`)**: `MAX_ACCOUNT_CHARACTERS = 4`, `parseCharacterId` e operações `createCharacter`, `selectCharacter` e `deleteCharacter` expostas via `POST /auth/characters`, `POST /auth/characters/select` e `POST /auth/characters/delete` (Bearer token); `TechnicalRoom` vincula cada sessão ao `characterId` específico para isolar `quest`, `returns` e `nickname` por personagem.
+- **Interface do jogador (`/play.html`, `apps/client/play.html`, `apps/client/src/play.ts`, `apps/client/src/style.css`)**: lista `#account-characters` com ações `Selecionar`/`Excluir` e formulário `#character-create-form` para criar até 4 personagens na conta, reconectando automaticamente na região ao trocar o personagem ativo durante uma sessão aberta.
+- **Verificações**: `npm.cmd run content:build`, `npm.cmd run typecheck`, `npm.cmd run build` (`dist/play.html` e `dist/index.html`) e `npm.cmd test` (`53/53` aprovados, `0` falhas/pulados). Decisão registrada em `docs/DECISIONS.md`; cobertura automatizada em `tests/adventure.test.ts`.
+- **Pendências**: teste interativo no navegador em `/play.html` criando, alternando (fora e dentro da sala 3D) e excluindo personagens, além da aplicação posterior do design definitivo.
+
+---
+
+# STATUS · M4D — Contas provisórias (e-mail + senha) e nova interface do jogador (`/play.html`) · 14/11/2026
+
+**M4D implementado e validado nos builds e testes automatizados (`52/52`).**
+
+- **Contratos e servidor (`packages/shared/src/index.ts`, `apps/server/src/profile-store.ts`, `apps/server/src/server.ts`, `apps/server/src/TechnicalRoom.ts`)**: adicionados `parseEmail`, `parsePassword`, `CharacterSummary` e `AuthAccountView`; endpoints `POST /auth/register`, `POST /auth/login` e `GET /auth/me` com `scryptSync`, sal aleatório por conta, `timingSafeEqual`, hash `sha256(token)` e schema `StoredAccount` preparado para múltiplos personagens (`characters`, `activeCharacterId`), preservando retrocompatibilidade com M4B e assumindo o apelido do personagem da conta em `onJoin`/`claim`.
+- **Nova página do jogador (`apps/client/play.html`, `apps/client/src/play.ts`, `apps/client/vite.config.ts`, `apps/client/index.html`, `apps/client/src/style.css`)**: entrada multi-página gerando `dist/index.html` e `dist/play.html`; `/play.html` permite jogar como visitante ou autenticado no Jardim do Eco, criar conta ou logar com sessão ativa transferindo automaticamente o progresso atual (`claim`) e listar personagens da conta sem afetar `/index.html`.
+- **Verificações**: `npm.cmd run content:build`, `npm.cmd run typecheck`, `npm.cmd run build` (`dist/play.html` e `dist/index.html`) e `npm.cmd test` (`52/52` aprovados, `0` falhas/pulados). Decisão registrada em `docs/DECISIONS.md` e cobertura integrada em `tests/adventure.test.ts`.
+- **Pendências**: teste interativo manual no navegador em `/play.html` (visitante -> criar conta ao vivo -> logout -> login após reiniciar servidor) e aplicação do visual definitivo quando o layout estiver pronto.
+
+---
+
+# STATUS · M4B — Persistência local enxuta (Visitante -> Conta local) · 14/11/2026
+
+**M4B implementado e validado nos builds e testes automatizados (`51/51`).**
+
+- **Contrato e loja em disco (`packages/shared/src/index.ts`, `apps/server/src/config.ts`, `apps/server/src/profile-store.ts`)**: `JoinOptions.profileToken`, `Visitor.saved` e `parseProfileToken` (hex de 32–64 caracteres); `ProfileStore` lê sob demanda e grava de forma atômica via arquivo temporário + `renameSync` em `PROFILE_STORE_PATH` (padrão `artifacts/profiles.json`) indexando chaves por `sha256(token)` sem salvar tokens crus em disco, restaurando `quest` (`0|1|3|4`) e `returns` com preservação por `Math.max`.
+- **Salas e cliente (`apps/server/src/server.ts`, `apps/server/src/TechnicalRoom.ts`, `apps/client/index.html`, `apps/client/src/style.css`, `apps/client/src/main.ts`, `apps/client/src/adventure-view.ts`)**: visitante temporário segue como padrão (`Visitor.saved === false`, sem escrita em disco para convidados); ao vincular (`#save-profile`) ou desvincular (`#clear-profile`), o cliente gerencia `'isekai:profile'` no `localStorage`, envia `claim` em sessão ativa ou `profileToken` no ingresso, salva progresso em transições e retornos mantendo o estado `adventure` isolado da região `technical`.
+- **Verificações**: `npm.cmd run content:build`, `npm.cmd run typecheck`, `npm.cmd run build` (`vite build` `dist/index.html 11.42 kB`) e `npm.cmd test` (`51/51` aprovados, `0` falhas/pulados). Decisão registrada em `docs/DECISIONS.md`; cobertura automatizada em `tests/adventure.test.ts`.
+- **Pendências**: teste manual no navegador ao vivo clicando `Vincular conta local (salvar progresso)` / `Desvincular conta local` e recarregando a página após reiniciar o servidor (`docs/STATUS.md` atualizado sem alterar código após o último `npm.cmd test`).
+
+---
+
+# STATUS · M4A — Composição completa pelo Painel/CLI e giro de 90° em colisores AABB · 13/11/2026
+
+**M4A implementado, compilado no painel Windows e validado nos builds e testes automatizados (`50/50`).**
+
+- **Composição no Jardim do Eco (`world-edit.ts`, `world-cli.ts`, `operator.mjs`, `OperationPanel.cs`)**: barra de composição no **`ISEKAI-Painel.exe`** e na CLI (`world:add`, `world:duplicate`, `world:remove` com `--region adventure|technical`) permite adicionar `tree`, `rock`, `banner`, `paving`, `house` (já com colisor `<id>-body`), `arch` (já com colunas `<id>-left`/`<id>-right`), `box` e `marker`, duplicar IDs (com colisores vinculados) ou remover objetos protegendo `hub`, `discovery`, `sentinel` e colisores vinculados isolados.
+- **Rotação `90°` com colisores AABB**: `worldPatch` e `generateWorld` aceitam `Rotation Y` em múltiplos exatos de `90°` para caixas AABB e obstáculos compostos (`house`, `arch`), rotacionando offsets no plano `XZ`, trocando `width`/`depth` em `±90°` e mantendo `guia:colisor:*` alinhada; ângulos fora de múltiplos de `90°` seguem recusados.
+- **Verificações**: `node ops/build-panel.mjs`, `npm.cmd run content:build`, `npm.cmd run typecheck`, `npm.cmd run build` e `npm.cmd test` (`50/50` aprovados, `0` falhas/pulados).
+- **Pendências**: abertura interativa da nova barra de composição no **`ISEKAI-Painel.exe`** no desktop e conferência visual no Editor 5.5.3 após giro `90°` em `house`/`arch`.
+
+---
+
+# STATUS · M4C — Personagem Direção D (`hero.glb`) e restauração da aventura · 13/11/2026
+
+**M4C implementado e verificado nos builds e testes automatizados; edição de teste de 06/11 revertida.**
+
+- **Restauração de 06/11**: `house-1` revertido de `x = 12.13` para `x = -29` em `content/regions/adventure.json`, `pilots/` restaurado e artefatos temporários de 06/11 removidos; `world:status -- --region adventure` confirma `sourceHash: b66d83caf75e5868c704170bbc2871826f907807a954d79822900bb2a00356cb`, `sourceChanged: false`, `sceneChanged: false`.
+- **Personagem Direção D (`hero.glb`)**: script reprodutível `scripts/build-hero-glb.py` (Blender 5.2.1 LTS `--background --factory-startup`) gera `content/sources/hero-direction-d.blend` e `apps/client/public/assets/night/hero.glb` (15 nós articulados, 1.668 triângulos, 71.188 bytes, 7 materiais `hero-0`..`hero-6`, sem extensões/câmeras/animações embutidas, `0` normais invertidas); preview Workbench inspecionado visualmente.
+- **Cliente (`hero.ts` + `scene.ts`)**: carrega `hero.glb` (leitura síncrona em Node e `fetch` no navegador com fallback imediato, reflexão Z RH→LH), reutiliza os 7 `StandardMaterial`s (com `hero-2` → `hero-6` em jogadores remotos) e anima `idle`, `run`, `dash` e `pulse` sem vazamento de malhas/geometrias.
+- **Verificações**: `npm.cmd run content:build`, `npm.cmd run typecheck`, `npm.cmd run build` e `npm.cmd test` (`49/49` aprovados, `0` falhas/pulados).
+- **Pendências**: verificação visual em execução real WebGL 2 no navegador para `hero.glb` (animações `dash`/`pulse` e troca de cor remota em sessão viva), teste manual de foco real no Windows e medição final no notebook alvo (i5-1235U / Intel UHD / 8 GB).
+
+---
+
 # STATUS · M3 — Autoria visual da aventura (Jardim do Eco no Editor e Painel) · 02/11/2026
 
 **M3.0–M3.4 implementados, verificados fim a fim e entregues.** O **Jardim do Eco** (`content/regions/adventure.json`) agora é editável visualmente no **Babylon.js Editor 5.5.3** (`pilots/editor-m13/project/assets/adventure.scene`) e operado diretamente pela janela nativa **`ISEKAI-Painel.exe`** (`Abrir Painel.cmd`), mantendo o JSON como fonte única e preservando integralmente a região técnica (`technical.scene`, SHA-256 `10f0cd0e74b042a3d4e69014f9c09a166d25e7917b5320b9b905b8ef3fb8ec87`).

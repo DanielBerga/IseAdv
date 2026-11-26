@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#14212c" />
+    <title>ISEKAI ADVENTURES · Entrar no Mundo</title>
+  </head>
+  <body class="adventure player-fullscreen">
+    <div id="login-screen" class="login-screen" role="dialog" aria-modal="true" aria-labelledby="login-brand-title">
+      <div class="login-backdrop" aria-hidden="true"></div>
+      <a id="test-options-link" class="test-options-pill" href="/index.html">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor">
+          <path d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.06-.94l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.6-.22l-2.39.96a7.2 7.2 0 0 0-1.63-.94l-.36-2.54a.5.5 0 0 0-.49-.42h-3.84a.5.5 0 0 0-.49.42l-.36 2.54c-.58.23-1.12.54-1.63.94l-2.39-.96a.5.5 0 0 0-.6.22L2.71 8.84a.5.5 0 0 0 .12.64l2.03 1.58c-.04.31-.06.63-.06.94s.02.63.06.94L2.83 14.52a.5.5 0 0 0-.12.64l1.92 3.32c.13.22.39.31.6.22l2.39-.96c.51.4 1.05.72 1.63.94l.36 2.54c.05.24.25.42.49.42h3.84c.24 0 .44-.18.49-.42l.36-2.54c.58-.23 1.12-.54 1.63-.94l2.39.96c.22.09.47 0 .6-.22l1.92-3.32a.5.5 0 0 0-.12-.64l-2.03-1.58ZM12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z"/>
+        </svg>
+        <span>Opções de teste</span>
+      </a>
+
+      <section class="login-card" aria-label="Acesso ao mundo">
+        <button id="close-login-overlay" type="button" class="overlay-close-btn" aria-label="Voltar ao jogo" hidden>&times;</button>
+        <h1 id="login-brand-title" class="sr-only">ISEKAI ADVENTURES</h1>
+
+        <div class="login-card-body">
+          <div id="auth-guest-view">
+            <div class="account-tabs" role="tablist" aria-label="Acesso à conta">
+              <button id="tab-login" type="button" role="tab" aria-selected="true" aria-controls="login-form" class="login-tab tab-active">Entrar</button>
+              <button id="tab-register" type="button" role="tab" aria-selected="false" aria-controls="register-form" class="login-tab">Criar conta</button>
+            </div>
+
+            <form id="login-form" aria-labelledby="tab-login" method="POST">
+              <label for="login-email" class="sr-only">E-mail ou nome de usuário</label>
+              <input id="login-email" name="email" type="text" autocomplete="username" spellcheck="false" autocorrect="off" autocapitalize="none" enterkeyhint="next" required maxlength="120" placeholder="E-mail ou nome de usuário" />
+              <label for="login-password" class="sr-only">Senha</label>
+              <input id="login-password" name="password" type="password" autocomplete="current-password" enterkeyhint="done" required minlength="6" maxlength="128" placeholder="Senha" />
+              <div class="login-options-row">
+                <label class="keep-connected-label" for="keep-connected">
+                  <input id="keep-connected" name="keepConnected" type="checkbox" checked />
+                  <span>Manter conectado</span>
+                </label>
+                <button id="forgot-password-link" type="button" class="link-btn">Esqueci minha senha</button>
+              </div>
+              <button id="login-submit" type="submit" class="gold-cta-btn">Entrar no Mundo</button>
+            </form>
+
+            <form id="register-form" aria-labelledby="tab-register" method="POST" hidden>
+              <label for="register-email" class="sr-only">E-mail</label>
+              <input id="register-email" name="email" type="email" autocomplete="username" spellcheck="false" enterkeyhint="next" required maxlength="120" placeholder="E-mail" />
+              <label for="register-password" class="sr-only">Senha</label>
+              <input id="register-password" name="password" type="password" autocomplete="new-password" enterkeyhint="next" required minlength="6" maxlength="128" placeholder="Senha (mínimo 6 caracteres)" />
+              <label for="register-nickname" class="sr-only">Nome de usuário ou apelido do personagem</label>
+              <input id="register-nickname" name="nickname" type="text" autocomplete="nickname" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" required maxlength="20" placeholder="Nome de usuário / personagem" />
+              <label for="register-race" class="sr-only">Raça inicial</label>
+              <select id="register-race" name="race" required>
+                <option value="humano">Raça: Humano</option>
+                <option value="celestino">Raça: Celestino</option>
+                <option value="bestial">Raça: Bestial</option>
+                <option value="ogro">Raça: Ogro</option>
+                <option value="anao">Raça: Anão</option>
+                <option value="draconiano" disabled>Raça Rara: Draconiano (Conclua a etapa 4)</option>
+              </select>
+              <button id="register-submit" type="submit" class="gold-cta-btn">Criar conta e Entrar</button>
+            </form>
+
+            <p id="auth-feedback" role="status" aria-live="polite"></p>
+
+            <div class="social-divider" aria-hidden="true">
+              <span class="divider-line"></span>
+              <span class="divider-diamond"></span>
+              <span class="divider-text">ou entre com</span>
+              <span class="divider-diamond"></span>
+              <span class="divider-line"></span>
+            </div>
+
+            <div class="social-buttons" aria-label="Login social em preparação">
+              <button id="social-google" type="button" class="social-circle-btn" aria-label="Entrar com Google" title="Login com Google (em breve)">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                  <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.51h6.44a5.5 5.5 0 0 1-2.39 3.61v3h3.87c2.26-2.08 3.57-5.15 3.57-8.85Z"/>
+                  <path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.94-2.9l-3.87-3a7.17 7.17 0 0 1-10.67-3.76H1.41v3.09A12 12 0 0 0 12 24Z"/>
+                  <path fill="#FBBC05" d="M5.4 14.34A7.2 7.2 0 0 1 5.02 12c0-.81.14-1.6.38-2.34V6.57H1.41A12 12 0 0 0 0 12c0 1.93.46 3.76 1.41 5.43l3.99-3.09Z"/>
+                  <path fill="#EA4335" d="M12 4.75c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.41 6.57L5.4 9.66A7.16 7.16 0 0 1 12 4.75Z"/>
+                </svg>
+              </button>
+              <button id="social-discord" type="button" class="social-circle-btn" aria-label="Entrar com Discord" title="Login com Discord (em breve)">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="#5865F2">
+                  <path d="M20.32 4.37a19.8 19.8 0 0 0-4.93-1.51c-.21.38-.45.88-.62 1.28a18.3 18.3 0 0 0-5.54 0 13 13 0 0 0-.62-1.28A19.7 19.7 0 0 0 3.68 4.37C.56 9.01-.28 13.54.14 18a20 20 0 0 0 6.06 3.05c.49-.66.93-1.37 1.3-2.11-.71-.27-1.4-.6-2.05-.99.17-.13.34-.26.5-.39a14.2 14.2 0 0 0 12.1 0c.16.14.33.27.5.39-.65.39-1.34.72-2.06.99.38.74.81 1.45 1.3 2.11A20 20 0 0 0 23.86 18c.5-5.17-.84-9.66-3.54-13.63ZM8.02 15.33c-1.18 0-2.15-1.08-2.15-2.41 0-1.33.95-2.41 2.15-2.41s2.17 1.08 2.15 2.41c0 1.33-.95 2.41-2.15 2.41Zm7.96 0c-1.18 0-2.15-1.08-2.15-2.41 0-1.33.95-2.41 2.15-2.41s2.17 1.08 2.15 2.41c0 1.33-.95 2.41-2.15 2.41Z"/>
+                </svg>
+              </button>
+            </div>
+
+            <div class="guest-footer">
+              <button id="continue-guest" type="button" class="guest-link-btn">Continuar como visitante</button>
+            </div>
+          </div>
+
+          <div id="auth-user-view" hidden>
+            <p class="account-badge"><strong>Conta:</strong> <span id="account-email"></span></p>
+            <p id="account-character"></p>
+            <p id="account-resonance" class="account-resonance"></p>
+            <h3 class="card-section-title">Personagens da conta</h3>
+            <ul id="account-characters" aria-label="Personagens da conta"></ul>
+            <form id="character-create-form" method="POST">
+              <label for="character-nickname" class="sr-only">Novo personagem (até 4)</label>
+              <input id="character-nickname" name="characterNickname" type="text" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" required maxlength="20" placeholder="Apelido do novo personagem (até 4)" />
+              <label for="character-race" class="sr-only">Raça do personagem</label>
+              <select id="character-race" name="characterRace" required>
+                <option value="humano">Raça: Humano</option>
+                <option value="celestino">Raça: Celestino</option>
+                <option value="bestial">Raça: Bestial</option>
+                <option value="ogro">Raça: Ogro</option>
+                <option value="anao">Raça: Anão</option>
+                <option value="draconiano" disabled>Raça Rara: Draconiano (Conclua a etapa 4)</option>
+              </select>
+              <button id="character-create-submit" type="submit" class="card-secondary-btn">Criar personagem</button>
+            </form>
+            <p id="character-feedback" role="status" aria-live="polite"></p>
+            <button id="logout-button" type="button" class="card-secondary-btn">Sair da conta</button>
+          </div>
+
+          <section id="play-controls" aria-label="Entrada na região" hidden>
+            <form id="play-form">
+              <div id="guest-entry-fields">
+                <label for="guest-nickname" class="sr-only">Apelido de visitante</label>
+                <input id="guest-nickname" name="guestNickname" type="text" autocomplete="off" maxlength="20" placeholder="Apelido de visitante" />
+              </div>
+              <button id="join-game" type="submit" class="gold-cta-btn">Entrar como visitante</button>
+              <button id="back-to-login" type="button" class="guest-link-btn">Voltar para Entrar / Criar conta</button>
+            </form>
+          </section>
+
+          <p id="status" role="status" aria-live="polite" class="card-status">Pronto para entrar no Continente dos Ecos.</p>
+          <p id="error" role="alert" hidden></p>
+        </div>
+      </section>
+    </div>
+
+    <div id="world-workspace">
+      <main>
+        <section class="viewport" aria-label="Visualização do Continente dos Ecos">
+          <canvas id="scene" aria-label="Continente dos Ecos em 3D" tabindex="0"></canvas>
+
+          <div class="player-gui-bar" role="toolbar" aria-label="Menu do jogador">
+            <span id="rendered" class="gui-pill">0 personagens na cena</span>
+            <button id="toggle-social-drawer" type="button" class="gui-btn">Social / Chat (G)</button>
+            <button id="toggle-mission-hud" type="button" class="gui-btn is-on">Missão (H)</button>
+            <button id="toggle-account-modal" type="button" class="gui-btn">Conta</button>
+            <button id="leave-game" type="button" class="gui-btn" hidden>Sair</button>
+            <a class="gui-btn gui-link" href="/index.html">Testes</a>
+          </div>
+
+          <section id="social-drawer" class="panel gui-drawer" aria-label="Jogadores e chat da região" hidden>
+            <h2>Região ativa</h2>
+            <p id="world-connection-status" aria-live="polite">Aguardando entrada no mundo.</p>
+            <h3>Jogadores na região <span id="count">0</span></h3>
+            <ul id="visitors" aria-label="Jogadores na região"></ul>
+            <h3>Chat da região</h3>
+            <p id="content-status" aria-live="polite">Carregando objetos…</p>
+            <button id="retry-content" type="button" hidden>Tentar carregar objetos novamente</button>
+            <ol id="chat-messages" aria-label="Mensagens da sala" aria-live="polite"></ol>
+            <form id="chat-form">
+              <label for="chat-text">Mensagem</label>
+              <input id="chat-text" name="chatText" maxlength="240" autocomplete="off" disabled placeholder="Converse com os jogadores" />
+              <button id="chat-send" type="submit" disabled>Enviar</button>
+            </form>
+          </section>
+
+          <div class="scene-info" hidden><span id="graphics">Inicializando WebGL 2…</span><span id="position">Posição: —</span></div>
+          <div id="adventure-hud" hidden>
+            <button id="close-adventure-hud" type="button" class="hud-close-btn" aria-label="Ocultar aviso de missão">&times;</button>
+            <strong id="objective"></strong><p id="interaction"></p><div id="ability-status"></div><p id="attack-warning"></p><p id="adventure-notice" role="status" aria-live="polite">Desperte o Eco e avance até Convergenia.</p>
+          </div>
+          <p id="controls-hint" class="hint">WASD: mover · Mouse: câmera · Espaço: pular/subir · Q/Ctrl: descer · X: dash · E/F: Eco · K: ShiftLock · V: voo · T: avaliação</p>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="/src/play.ts"></script>
+  </body>
+</html>

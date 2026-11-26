@@ -24,6 +24,18 @@ Cliente: `apps/client/.env`, variáveis públicas incorporadas no build:
 | --- | --- | --- |
 | `VITE_SERVER_URL` | `http://127.0.0.1:2567` | URL do SDK. `same-origin` usa a origem HTTPS da página no proxy único. |
 | `VITE_CLIENT_PORT` | `5173` | Porta de dev/preview local, com falha explícita se ocupada. |
+| `CLIENT_DIST` | vazio | Quando definido no servidor, serve os arquivos compilados do cliente na mesma porta (`same-origin`). |
+| `CLIENT_DEFAULT_PAGE` | `index.html` | Página servida em `/` quando `CLIENT_DIST` está ativo (`index.html` ou `play.html`). |
+
+## Modo túnel em porta única (`npm.cmd run tunnel` / `Abrir Tunel.cmd`)
+
+Para testar com amigos via túnel (`cloudflared`, `ngrok` ou `tailscale serve`) sem precisar configurar Caddy manualmente:
+
+```powershell
+npm.cmd run tunnel
+```
+
+O comando compila o cliente com `VITE_SERVER_URL=same-origin` em `artifacts/tunnel/client` e sobe tudo na porta **`127.0.0.1:2567`** (interface `/play.html` com painel de avaliação, rotas `/auth/*`, matchmaking e WebSocket). Se `cloudflared` estiver instalado, o script abre o Quick Tunnel e libera a origem automaticamente; caso contrário, cole no terminal a URL `https://...` gerada pelo seu túnel e pressione **Enter** para liberar `ALLOWED_ORIGINS` e obter o link compartilhável. Encerre com **Q + Enter** ou **Ctrl+C**.
 
 Reiniciar após mudanças. Refazer build para mudar endpoint do cliente. Os exemplos `.env.example` e `.env.restricted.example` não incluem segredos reais. O exemplo restrito fica deliberadamente incompleto e falha até receber chave real. A chave digitada na UI permanece apenas na memória da página; visitantes não são contas e não há progresso salvo. Recarregar/fechar a página é saída consentida, não recuperação persistente.
 

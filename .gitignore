@@ -8,3 +8,5 @@ content/generated/
 pilots/editor-m13/project/.bjseditor/
 pilots/editor-m13/project/assets/.export-cache.json
 ISEKAI_TRANSICAO/
+__pycache__/
+*.pyc

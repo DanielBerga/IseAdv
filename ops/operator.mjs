@@ -9,7 +9,7 @@ const root = process.cwd(), url = 'http://127.0.0.1:5190', out = path.join(root,
 mkdirSync(path.dirname(out), { recursive: true });
 let child, client, busy = false, closing = false, current = Promise.resolve(), online = false;
 let selectedRegion = 'adventure';
-const regionLabel = (r = selectedRegion) => r === 'technical' ? 'Área técnica (technical.scene)' : 'Jardim do Eco (adventure.scene)';
+const regionLabel = (r = selectedRegion) => r === 'technical' ? 'Área técnica (technical.scene)' : r === 'continent' ? 'Continente dos Ecos (continent.scene)' : 'Jardim do Eco (adventure.scene)';
 const emit = (type, message, extra = {}) => process.stdout.write(JSON.stringify({
   type,
   message,
@@ -112,10 +112,29 @@ async function start() {
 }
 
 async function runWorldAuthoring(cmd, opts = {}) {
+  const cleanId = value => String(value ?? '').trim().replace(/^isekai:/, '');
+  const cleanCoord = (value, axis) => {
+    const normalized = String(value ?? '').trim().replace(',', '.');
+    if (!normalized || !Number.isFinite(Number(normalized))) throw Error(`Informe uma coordenada ${axis} válida em metros.`);
+    return normalized;
+  };
   const args = ['--import', 'tsx', 'scripts/world-cli.ts', cmd, '--region', selectedRegion, '--json'];
+  let targetId = '';
   if (cmd === 'edit') {
     if (opts.fromSource) args.push('--from-source');
     if (opts.noOpen) args.push('--no-open');
+  } else if (cmd === 'add') {
+    const kind = String(opts.kind ?? '').trim();
+    if (!kind) throw Error('Escolha o tipo do objeto.');
+    args.push(kind, cleanCoord(opts.x, 'X'), cleanCoord(opts.z, 'Z'));
+  } else if (cmd === 'duplicate') {
+    targetId = cleanId(opts.targetId);
+    if (!targetId) throw Error('Informe o ID do objeto para duplicar.');
+    args.push(targetId, cleanCoord(opts.x, 'X'), cleanCoord(opts.z, 'Z'));
+  } else if (cmd === 'remove') {
+    targetId = cleanId(opts.targetId);
+    if (!targetId) throw Error('Informe o ID do objeto para remover.');
+    args.push(targetId);
   }
   const raw = await run(args, {}, true);
   const parsed = JSON.parse(raw).result;
@@ -136,6 +155,17 @@ async function runWorldAuthoring(cmd, opts = {}) {
     return parsed.changes?.length
       ? `Alterações aplicadas em ${regionLabel()} (${parsed.changes.length} item(ns), transação ${parsed.transaction.slice(0, 8)}). Clique em "Reiniciar jogo" para carregar.`
       : `Aplicação (${regionLabel()}): nenhuma escrita na fonte (no-op).`;
+  }
+  const tx = String(parsed.transaction ?? '').slice(0, 8);
+  const createdId = parsed.changes?.map(l => /^ADICIONAR (?:visual|colisor) ([^:]+):/.exec(l)?.[1]).find(Boolean);
+  if (cmd === 'add') {
+    return `Objeto ${createdId ?? opts.kind} adicionado em ${regionLabel()} e cena atualizada (transação ${tx}).${online ? ' Clique em "Reiniciar jogo" para carregar.' : ''}`;
+  }
+  if (cmd === 'duplicate') {
+    return `Objeto ${targetId} duplicado como ${createdId ?? 'cópia'} em ${regionLabel()} e cena atualizada (transação ${tx}).${online ? ' Clique em "Reiniciar jogo" para carregar.' : ''}`;
+  }
+  if (cmd === 'remove') {
+    return `Objeto ${targetId} removido de ${regionLabel()} e cena atualizada (transação ${tx}).${online ? ' Clique em "Reiniciar jogo" para carregar.' : ''}`;
   }
   if (cmd === 'undo') {
     let regenNote = 'Se o Editor estiver fechado, clique em "Abrir no Editor" ou use --from-source.';
@@ -159,16 +189,16 @@ async function action(name, opts = {}) {
     process.exit(0);
   }
   if (busy) { emit('error', 'Outra operação está em andamento. Aguarde o resultado.'); return; }
-  if (opts.region === 'technical' || opts.region === 'adventure') selectedRegion = opts.region;
-  if (name === 'select-adventure' || name === 'select-technical') {
-    selectedRegion = name === 'select-technical' ? 'technical' : 'adventure';
+  if (opts.region === 'technical' || opts.region === 'adventure' || opts.region === 'continent') selectedRegion = opts.region;
+  if (name === 'select-adventure' || name === 'select-technical' || name === 'select-continent') {
+    selectedRegion = name === 'select-technical' ? 'technical' : name === 'select-continent' ? 'continent' : 'adventure';
     log(`Região ativa alterada para ${regionLabel()}.`);
     emit('state', (online ? 'Jogo pronto · ' + url : 'Jogo parado') + ' · Região: ' + regionLabel());
     return;
   }
   if (name === 'select-region') {
-    if (opts.region !== 'technical' && opts.region !== 'adventure') {
-      emit('error', 'Região inválida. Escolha technical ou adventure.');
+    if (opts.region !== 'technical' && opts.region !== 'adventure' && opts.region !== 'continent') {
+      emit('error', 'Região inválida. Escolha technical, adventure ou continent.');
       return;
     }
     selectedRegion = opts.region;
@@ -191,9 +221,9 @@ async function action(name, opts = {}) {
       else if (name === 'open') {
         if (!online) throw Error('Inicie o jogo primeiro.');
         if (!(await fetch(url)).ok) throw Error('Jogo não respondeu ao healthcheck.');
-        const targetUrl = selectedRegion === 'technical' ? `${url}/?region=technical` : url;
+        const targetUrl = selectedRegion === 'technical' ? `${url}/?region=technical` : selectedRegion === 'continent' ? `${url}/play.html` : url;
         emit('open', targetUrl);
-      } else if (['edit', 'apply', 'preview', 'undo'].includes(name)) {
+      } else if (['edit', 'apply', 'preview', 'undo', 'add', 'duplicate', 'remove'].includes(name)) {
         customState = await runWorldAuthoring(name, opts);
         emit('status', customState);
       } else throw Error('Ação desconhecida.');

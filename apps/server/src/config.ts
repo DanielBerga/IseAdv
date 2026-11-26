@@ -1,6 +1,11 @@
+import { resolve } from 'node:path';
+
 export interface ServerConfig {
   port: number; host: string; allowedOrigins: string[]; accessKey: string;
   restricted: boolean; reconnectSeconds: number; inputTimeoutMs: number;
+  profileStorePath: string;
+  clientDist?: string;
+  clientDefaultPage?: 'index.html' | 'play.html';
 }
 export function loadConfig(env: NodeJS.ProcessEnv = process.env): ServerConfig {
   function integer(name: string, fallback: number, min: number, max: number) {
@@ -16,5 +21,13 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): ServerConfig {
   const restricted = env.RESTRICTED_MODE === 'true';
   const accessKey = env.ACCESS_KEY ?? '';
   if (restricted && (accessKey.length < 32 || allowedOrigins.some(value => !value.startsWith('https://')))) throw new Error('Modo restrito exige ACCESS_KEY de pelo menos 32 caracteres e origens HTTPS.');
-  return { host, allowedOrigins, restricted, accessKey, port: integer('PORT', 2567, 1, 65535), reconnectSeconds: integer('RECONNECT_SECONDS', 8, 1, 30), inputTimeoutMs: integer('INPUT_TIMEOUT_MS', 300, 100, 1000) };
+  const profileStorePath = env.PROFILE_STORE_PATH?.trim() || 'artifacts/profiles.json';
+  const rawDist = env.CLIENT_DIST?.trim();
+  const clientDist = rawDist ? resolve(rawDist) : undefined;
+  const rawDefaultPage = env.CLIENT_DEFAULT_PAGE?.trim();
+  if (rawDefaultPage && rawDefaultPage !== 'index.html' && rawDefaultPage !== 'play.html') {
+    throw new Error('CLIENT_DEFAULT_PAGE deve ser index.html ou play.html.');
+  }
+  const clientDefaultPage = (rawDefaultPage as 'index.html' | 'play.html' | undefined) ?? 'index.html';
+  return { host, allowedOrigins, restricted, accessKey, port: integer('PORT', 2567, 1, 65535), reconnectSeconds: integer('RECONNECT_SECONDS', 8, 1, 30), inputTimeoutMs: integer('INPUT_TIMEOUT_MS', 300, 100, 1000), profileStorePath, ...(clientDist ? { clientDist, clientDefaultPage } : {}) };
 }
